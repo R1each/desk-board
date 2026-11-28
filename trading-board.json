@@ -16,88 +16,88 @@
  "floating_gbp": 19.19,
  "log": [
   {
-   "text": "EXP-007 KarenBench 作废：价 $0.00008159（−59.1%），跌破止损 $0.00015960，不得追价",
+   "text": "EXP-007 KarenBench \u4f5c\u5e9f\uff1a\u4ef7 $0.00008159\uff08\u221259.1%\uff09\uff0c\u8dcc\u7834\u6b62\u635f $0.00015960\uff0c\u4e0d\u5f97\u8ffd\u4ef7",
    "time": "2026-11-28 22:37"
   },
   {
-   "text": "EXP-006 Artcoin 作废：价 $0.0003231（−27.6%），跌破止损 $0.00035704，不得追价",
+   "text": "EXP-006 Artcoin \u4f5c\u5e9f\uff1a\u4ef7 $0.0003231\uff08\u221227.6%\uff09\uff0c\u8dcc\u7834\u6b62\u635f $0.00035704\uff0c\u4e0d\u5f97\u8ffd\u4ef7",
    "time": "2026-11-28 19:03"
   },
   {
-   "text": "EXP-005 WLFI 作废：价 $0.0002875（+31.1%），超入场价 10% 上限，不得追价",
+   "text": "EXP-005 WLFI \u4f5c\u5e9f\uff1a\u4ef7 $0.0002875\uff08+31.1%\uff09\uff0c\u8d85\u5165\u573a\u4ef7 10% \u4e0a\u9650\uff0c\u4e0d\u5f97\u8ffd\u4ef7",
    "time": "2026-11-28 08:44"
   },
   {
-   "text": "EXP-005 WLFI 已批待触发（入场 $0.0002193，仓位 £4.35，止损 $0.00017544，目标 $0.00030702）",
+   "text": "EXP-005 WLFI \u5df2\u6279\u5f85\u89e6\u53d1\uff08\u5165\u573a $0.0002193\uff0c\u4ed3\u4f4d \u00a34.35\uff0c\u6b62\u635f $0.00017544\uff0c\u76ee\u6807 $0.00030702\uff09",
    "time": "2026-11-28 08:19"
   },
   {
-   "text": "侦察兵扫了 7 个新币，1 候选 WLFI 通过复核",
+   "text": "\u4fa6\u5bdf\u5175\u626b\u4e86 7 \u4e2a\u65b0\u5e01\uff0c1 \u5019\u9009 WLFI \u901a\u8fc7\u590d\u6838",
    "time": "2026-11-28 08:11"
   },
   {
-   "text": "EXP-004 Memeball 60 分钟时间止损离场 $0.0006233，实亏 −£1.82（试跑 1/5 完成）",
+   "text": "EXP-004 Memeball 60 \u5206\u949f\u65f6\u95f4\u6b62\u635f\u79bb\u573a $0.0006233\uff0c\u5b9e\u4e8f \u2212\u00a31.82\uff08\u8bd5\u8dd1 1/5 \u5b8c\u6210\uff09",
    "time": "2026-11-28 04:15"
   },
   {
-   "text": "EXP-004 Memeball 已成交 $0.0007356（7,370 个，£4.47），试跑 1/5",
+   "text": "EXP-004 Memeball \u5df2\u6210\u4ea4 $0.0007356\uff087,370 \u4e2a\uff0c\u00a34.47\uff09\uff0c\u8bd5\u8dd1 1/5",
    "time": "2026-11-28 03:15"
   },
   {
-   "text": "EXP-004 Memeball 已批待触发（入场 $0.0007291，仓位 £4.47）",
+   "text": "EXP-004 Memeball \u5df2\u6279\u5f85\u89e6\u53d1\uff08\u5165\u573a $0.0007291\uff0c\u4ed3\u4f4d \u00a34.47\uff09",
    "time": "2026-11-28 01:46"
   },
   {
-   "text": "EXP-003 MoonBoy 过期作废",
+   "text": "EXP-003 MoonBoy \u8fc7\u671f\u4f5c\u5e9f",
    "time": "2026-11-28 01:46"
   },
   {
-   "text": "侦察兵扫了 21 个新币，1 候选 Memeball 通过复核",
+   "text": "\u4fa6\u5bdf\u5175\u626b\u4e86 21 \u4e2a\u65b0\u5e01\uff0c1 \u5019\u9009 Memeball \u901a\u8fc7\u590d\u6838",
    "time": "2026-11-28 01:40"
   },
   {
-   "text": "EXP-003 MoonBoy 已批待触发（入场 $0.0005511，仓位 £4.40）",
+   "text": "EXP-003 MoonBoy \u5df2\u6279\u5f85\u89e6\u53d1\uff08\u5165\u573a $0.0005511\uff0c\u4ed3\u4f4d \u00a34.40\uff09",
    "time": "2026-11-27 21:30"
   },
   {
-   "text": "侦察兵扫了 6 个新币，2 候选；MAYA 看图员否决",
+   "text": "\u4fa6\u5bdf\u5175\u626b\u4e86 6 \u4e2a\u65b0\u5e01\uff0c2 \u5019\u9009\uff1bMAYA \u770b\u56fe\u5458\u5426\u51b3",
    "time": "2026-11-27 21:23"
   },
   {
-   "text": "周五收盘：SN $236.98，NVDA $150.49，浮盈 +£19.19",
+   "text": "\u5468\u4e94\u6536\u76d8\uff1aSN $236.98\uff0cNVDA $150.49\uff0c\u6d6e\u76c8 +\u00a319.19",
    "time": "2026-11-27 18:30"
   }
  ],
  "members": [
   {
    "name": "Muse",
-   "role": "组长·调度",
-   "status": "正在调度全队"
+   "role": "\u7ec4\u957f\u00b7\u8c03\u5ea6",
+   "status": "\u6b63\u5728\u8c03\u5ea6\u5168\u961f"
   },
   {
-   "name": "侦察兵",
-   "role": "扫描",
-   "status": "本轮 7 新币 1 候选"
+   "name": "\u4fa6\u5bdf\u5175",
+   "role": "\u626b\u63cf",
+   "status": "\u672c\u8f6e 7 \u65b0\u5e01 1 \u5019\u9009"
   },
   {
-   "name": "看图员",
-   "role": "看图",
-   "status": "通过 WLFI"
+   "name": "\u770b\u56fe\u5458",
+   "role": "\u770b\u56fe",
+   "status": "\u901a\u8fc7 WLFI"
   },
   {
-   "name": "军师",
-   "role": "起草",
-   "status": "EXP-005 已作废（价超 +10%）"
+   "name": "\u519b\u5e08",
+   "role": "\u8d77\u8349",
+   "status": "EXP-005 \u5df2\u4f5c\u5e9f\uff08\u4ef7\u8d85 +10%\uff09"
   },
   {
-   "name": "风控",
-   "role": "审批",
-   "status": "EXP-005 已作废（价超 +10%）"
+   "name": "\u98ce\u63a7",
+   "role": "\u5ba1\u6279",
+   "status": "EXP-005 \u5df2\u4f5c\u5e9f\uff08\u4ef7\u8d85 +10%\uff09"
   },
   {
-   "name": "执行员",
-   "role": "记账",
-   "status": "EXP-005 已作废记账"
+   "name": "\u6267\u884c\u5458",
+   "role": "\u8bb0\u8d26",
+   "status": "EXP-005 \u5df2\u4f5c\u5e9f\u8bb0\u8d26"
   }
  ],
  "pending_orders": [
@@ -105,7 +105,7 @@
    "direction": "short",
    "entry_high": 3580,
    "entry_low": 3550,
-   "note": "周五冲破区间，周一风控复核",
+   "note": "\u5468\u4e94\u51b2\u7834\u533a\u95f4\uff0c\u5468\u4e00\u98ce\u63a7\u590d\u6838",
    "size": 0.26,
    "status": "not_triggered",
    "stop": 3650,
@@ -145,40 +145,40 @@
  "principal_gbp": 1000,
  "realised_gbp": 0,
  "sleeve": {
-  "last_round": "2026-11-28T23:03:42Z",
+  "last_round": "2026-11-28T23:12:05Z",
   "last_round_candidates": 0,
-  "last_round_new": 10,
+  "last_round_new": 1,
   "principal_gbp": 100,
   "trial": "1/5",
   "realised_gbp": -1.82,
   "equity_gbp": 98.18,
-  "total_checked": 324,
-  "total_filtered": 304,
+  "total_checked": 325,
+  "total_filtered": 305,
   "total_candidates": 12
  },
  "source": "trading-team ledger",
- "updated_at": "2026-11-28T23:03:42Z",
+ "updated_at": "2026-11-28T23:12:05Z",
  "verdicts": {
   "passed": [
-   "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）"
+   "EXP-004 Memeball \u505a\u591a\uff0c\u5df2\u5e73\u4ed3\uff1a60 \u5206\u949f\u65f6\u95f4\u6b62\u635f\u79bb\u573a $0.0006233\uff0c\u5b9e\u4e8f \u2212\u00a31.82\uff08\u6210\u4ea4 $0.0007356\uff0c7,370 \u4e2a\uff0c\u00a34.47\uff09"
   ],
   "pending": [
-   "黄金反弹空单 $3,550–3,580（触发单，等周一复核）"
+   "\u9ec4\u91d1\u53cd\u5f39\u7a7a\u5355 $3,550\u20133,580\uff08\u89e6\u53d1\u5355\uff0c\u7b49\u5468\u4e00\u590d\u6838\uff09"
   ],
   "rejected": [
-   "MAYA 多单（m5 暴跌 -44%，看图员否决）",
-   "ANT 多单（等收盘站上 $83 再复核）",
-   "RYCEY 多单（等伦敦站上 1300p 再复核）",
-   "黄金市价空单（追涨，否决）",
-   "铜空单（盈亏比不够）"
+   "MAYA \u591a\u5355\uff08m5 \u66b4\u8dcc -44%\uff0c\u770b\u56fe\u5458\u5426\u51b3\uff09",
+   "ANT \u591a\u5355\uff08\u7b49\u6536\u76d8\u7ad9\u4e0a $83 \u518d\u590d\u6838\uff09",
+   "RYCEY \u591a\u5355\uff08\u7b49\u4f26\u6566\u7ad9\u4e0a 1300p \u518d\u590d\u6838\uff09",
+   "\u9ec4\u91d1\u5e02\u4ef7\u7a7a\u5355\uff08\u8ffd\u6da8\uff0c\u5426\u51b3\uff09",
+   "\u94dc\u7a7a\u5355\uff08\u76c8\u4e8f\u6bd4\u4e0d\u591f\uff09"
   ],
   "voided": [
-   "EXP-003 MoonBoy（过期未触发，作废）",
-   "EXP-001 NBA（跌破止损，作废）",
-   "EXP-002 Fireball（涨超目标，作废）",
-   "EXP-005 WLFI（价 $0.0002875，+31.1%，超入场价 10% 上限，不得追价，作废）",
-   "EXP-006 Artcoin（价 $0.0003231，−27.6%，跌破止损 $0.00035704，触发条件未达成，作废）",
-   "EXP-007 KarenBench（价 $0.00008159，−59.1%，跌破止损 $0.00015960，触发条件未达成，作废）"
+   "EXP-003 MoonBoy\uff08\u8fc7\u671f\u672a\u89e6\u53d1\uff0c\u4f5c\u5e9f\uff09",
+   "EXP-001 NBA\uff08\u8dcc\u7834\u6b62\u635f\uff0c\u4f5c\u5e9f\uff09",
+   "EXP-002 Fireball\uff08\u6da8\u8d85\u76ee\u6807\uff0c\u4f5c\u5e9f\uff09",
+   "EXP-005 WLFI\uff08\u4ef7 $0.0002875\uff0c+31.1%\uff0c\u8d85\u5165\u573a\u4ef7 10% \u4e0a\u9650\uff0c\u4e0d\u5f97\u8ffd\u4ef7\uff0c\u4f5c\u5e9f\uff09",
+   "EXP-006 Artcoin\uff08\u4ef7 $0.0003231\uff0c\u221227.6%\uff0c\u8dcc\u7834\u6b62\u635f $0.00035704\uff0c\u89e6\u53d1\u6761\u4ef6\u672a\u8fbe\u6210\uff0c\u4f5c\u5e9f\uff09",
+   "EXP-007 KarenBench\uff08\u4ef7 $0.00008159\uff0c\u221259.1%\uff0c\u8dcc\u7834\u6b62\u635f $0.00015960\uff0c\u89e6\u53d1\u6761\u4ef6\u672a\u8fbe\u6210\uff0c\u4f5c\u5e9f\uff09"
   ]
  },
  "version": 1,
@@ -203,7 +203,7 @@
    "exit_time": "2026-11-28T04:15:27Z",
    "booked_at": "2026-11-28T05:28:11Z",
    "exit_reason": "60-min time stop (T0+60 gain -15.27% < +10%)",
-   "exit_source": "GeckoTerminal 1-min bar 04:15 close (reconstructed; evaluation missed in real time, booked late — see report)",
+   "exit_source": "GeckoTerminal 1-min bar 04:15 close (reconstructed; evaluation missed in real time, booked late \u2014 see report)",
    "realised_gbp": -1.82
   }
  ]

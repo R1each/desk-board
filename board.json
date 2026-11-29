@@ -165,22 +165,22 @@
  "principal_gbp": 1000,
  "realised_gbp": 0,
  "sleeve": {
-  "last_round": "2026-11-29T18:46:55Z",
-  "last_round_candidates": 1,
-  "last_round_new": 6,
+  "last_round": "2026-11-29T20:27:18Z",
+  "last_round_candidates": 0,
+  "last_round_new": 3,
   "principal_gbp": 100,
   "trial": "2/5",
   "realised_gbp": -3.23,
   "daily_realised_gbp": -1.41,
   "daily_realised_date": "2026-11-29",
   "equity_gbp": 96.77,
-  "total_checked": 473,
-  "total_filtered": 425,
-  "total_candidates": 22,
-  "updated_at": "2026-11-29T18:46:55Z"
+  "total_checked": 493,
+  "total_filtered": 440,
+  "total_candidates": 24,
+  "updated_at": "2026-11-29T20:27:18Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-11-29T18:46:55Z",
+ "updated_at": "2026-11-29T20:27:18Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

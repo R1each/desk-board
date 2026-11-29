@@ -61,6 +61,12 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
 .run{font-family:var(--mono);font-size:12px;color:var(--mut);white-space:nowrap}
 .run b{color:var(--c);font-weight:600}
 .updated{font-size:11px;color:var(--dim);white-space:nowrap}
+.btn-refresh{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:0;padding:3px 12px;border:1px solid var(--acc);border-radius:999px;background:rgba(87,200,255,.10);color:var(--c);font:600 12px/1.2 sans-serif;letter-spacing:.06em;cursor:pointer;appearance:none;-webkit-appearance:none;white-space:nowrap}
+.btn-refresh:hover{background:rgba(87,200,255,.20)}
+.btn-refresh:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.btn-refresh:disabled{opacity:.75;cursor:wait}
+.btn-refresh .spin{width:10px;height:10px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;flex:0 0 auto}
+@keyframes spin{to{transform:rotate(360deg)}}
 /* ---------- summary strip ---------- */
 .summary{overflow:hidden}
 .summary::after{content:"";position:absolute;inset:0;pointer-events:none;
@@ -253,6 +259,7 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
     <span class="hb"><span class="hb-dot"></span>实时更新中，每 30 秒检查一次</span>
     <span class="spacer"></span>
     <span class="updated" id="updated">数据更新于 —</span>
+    <button type="button" class="btn-refresh" id="btnRefresh">刷新</button>
     <span class="clock" id="clock">--:--:--</span>
     <span class="run">running · <b id="run">00:00:00</b></span>
   </div>
@@ -323,6 +330,8 @@ const london = iso => { try {
   const g = t => p.find(x => x.type === t).value;
   return g("year") + "-" + g("month") + "-" + g("day") + " " + g("hour") + ":" + g("minute") + ":" + g("second");
 } catch(e){ return iso; } };
+const londonHms = iso => { const s = london(iso); const m = String(s||"").match(/(\d{2}:\d{2}:\d{2})$/); return m ? m[1] : s; };
+let absStamp = false, refreshTimer = 0;
 
 /* member meta: badge + one-line duty (role text, not data) */
 const META = {
@@ -413,7 +422,12 @@ function render(animate){
   $("k-sleeve").innerHTML = "£" + fmtNum(sv.principal_gbp) + " <small>试跑 " + esc(sv.trial || "—") + "</small>";
   $("k-floating").classList.toggle("glow-g", (d.floating_gbp || 0) > 0);
   $("k-floating").classList.toggle("glow-r", (d.floating_gbp || 0) < 0);
-  $("updated").textContent = "数据更新于 " + london(d.updated_at) + " 伦敦";
+  if (absStamp){
+    const hms = londonHms(d.updated_at);
+    $("updated").textContent = hms ? ("已更新 " + hms) : "已更新";
+  } else {
+    $("updated").textContent = "数据更新于 " + london(d.updated_at) + " 伦敦";
+  }
 
   /* equity chart: real close-basis points only, principal as dashed reference */
   const pts = equityPoints(d);
@@ -609,16 +623,54 @@ function tickClock(){
 setInterval(tickClock, 1000); tickClock();
 
 /* ===== data polling: same-origin relative fetch, 30s, silent on failure ===== */
-async function poll(){
+async function poll(manual){
+  const btn = $("btnRefresh");
+  if (manual){
+    if (btn && btn.dataset.busy === "1") return;
+    if (btn){ btn.dataset.busy = "1"; btn.disabled = true; btn.innerHTML = '<i class="spin" aria-hidden="true"></i>刷新中…'; }
+  }
+  let ok = false;
   try {
-    const r = await fetch("./trading-board.json?t=" + Date.now(), {cache:"no-store"});
-    if (!r.ok) return;                       /* keep last good data, silently */
-    const j = await r.json();
-    if (!j || !j.updated_at || !j.positions) return;
-    if (j.updated_at > D.updated_at){ D = j; render(true); }
+    const t = Date.now();
+    const urls = [
+      "./trading-board.json?t=" + t,
+      "https://raw.githubusercontent.com/R1each/desk-board/main/trading-board.json?t=" + t
+    ];
+    let j = null;
+    for (const u of urls){
+      try {
+        const r = await fetch(u, {cache:"no-store"});
+        if (!r.ok) continue;
+        const x = await r.json();
+        if (x && x.updated_at && x.positions){ j = x; break; }
+      } catch(e){}
+    }
+    if (j){
+      if (manual || !D || !D.updated_at || j.updated_at > D.updated_at){ D = j; render(true); }
+      ok = true;
+    }
+    if (manual){
+      if (ok){
+        absStamp = true;
+        const hms = londonHms(D.updated_at);
+        const lab = hms ? ("已更新 " + hms) : "已更新";
+        $("updated").textContent = lab;
+        if (btn) btn.textContent = lab;
+        if (refreshTimer) clearTimeout(refreshTimer);
+        refreshTimer = setTimeout(() => { if (btn && btn.dataset.busy !== "1") btn.textContent = "刷新"; }, 4000);
+      } else {
+        if (btn) btn.textContent = "刷新失败";
+        if (refreshTimer) clearTimeout(refreshTimer);
+        refreshTimer = setTimeout(() => { if (btn) btn.textContent = "刷新"; }, 2500);
+      }
+    }
   } catch(e){ /* offline / file:// / githack hiccup: keep showing embedded data */ }
+  finally {
+    if (manual && btn){ btn.dataset.busy = "0"; btn.disabled = false; }
+  }
 }
 render(false);
+if ($("btnRefresh")) $("btnRefresh").addEventListener("click", () => { poll(true).catch(()=>{}); });
 setInterval(poll, 30000);
 </script>
 </body>

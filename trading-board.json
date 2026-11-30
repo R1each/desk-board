@@ -132,6 +132,27 @@
    "symbol": "GOLD",
    "target": 3400,
    "unit": "oz"
+  },
+  {
+   "exp_id": "EXP-023",
+   "symbol": "Yumi",
+   "direction": "long",
+   "mint": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+   "pair": "9gkttcfwmv28ZPKfQmkhPPgM2iL9JwvUHTf7Rrkbdi6G",
+   "dex": "pumpswap",
+   "status": "pending_trigger",
+   "entry": 0.0003192,
+   "stop": 0.00025536,
+   "target": 0.00044688,
+   "time_stop_price": 0.00035112,
+   "position_gbp": 5.6,
+   "qty": 21280.1,
+   "risk_gbp": 1.9339,
+   "fee_model": "B",
+   "entry_volume_spike_x": 24,
+   "valid_until": "2026-11-30T21:46:41Z",
+   "booked_at": "2026-11-30T17:57:04Z",
+   "round_id": "2026-11-30-1741"
   }
  ],
  "positions": [
@@ -165,22 +186,22 @@
  "principal_gbp": 1000,
  "realised_gbp": 0,
  "sleeve": {
-  "last_round": "2026-11-30T17:42:36Z",
+  "last_round": "2026-11-30T17:59:50Z",
   "last_round_candidates": 1,
-  "last_round_new": 4,
+  "last_round_new": 3,
   "principal_gbp": 100,
   "trial": "2/5",
   "realised_gbp": -3.23,
-  "daily_realised_gbp": -1.41,
-  "daily_realised_date": "2026-11-29",
+  "daily_realised_gbp": 0,
+  "daily_realised_date": "2026-11-30",
   "equity_gbp": 96.77,
-  "total_checked": 663,
-  "total_filtered": 598,
-  "total_candidates": 35,
-  "updated_at": "2026-11-30T17:27:44Z"
+  "total_checked": 666,
+  "total_filtered": 600,
+  "total_candidates": 36,
+  "updated_at": "2026-11-30T17:57:04Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-11-30T17:42:36Z",
+ "updated_at": "2026-11-30T17:59:50Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

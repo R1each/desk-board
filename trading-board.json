@@ -137,17 +137,17 @@
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "1812 轮 4 新币 1 候选，BOOBILLIONS 待起草"
+   "status": "1812 轮 4 新币 1 候选"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "BOOBILLIONS 已复核"
+   "status": "无待复核"
   },
   {
    "name": "军师",
    "role": "起草",
-   "status": "BOOBILLIONS 待起草，无新草案"
+   "status": "无新草案"
   },
   {
    "name": "风控",
@@ -157,10 +157,32 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "无待记账；daily_realised 缺口 £4.92 待补"
+   "status": "1 单待触发；daily_realised 缺口 £4.92 待补"
   }
  ],
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "exp_id": "EXP-039",
+   "symbol": "BOOBILLIONS",
+   "direction": "short",
+   "mint": "37ntazWnP7hRZAAe43McVzSqGv9WaEoGgTyDDNh5pump",
+   "pair": "BL9WgFvuZ1LDtLqDzAJbyJ1erAK5FVxGDBPbscGViLak",
+   "dex": "pumpswap",
+   "entry": 0.0001224,
+   "stop": 0.00014688,
+   "target": 7.344e-05,
+   "time_stop_price": 0.00011016,
+   "qty": 153475.5,
+   "position_gbp": 14.34,
+   "status": "pending_trigger",
+   "fee_model": "B",
+   "entry_volume_spike_x": 24,
+   "valid_until": "2026-12-01T22:17:03Z",
+   "booked_at": "2026-12-01T18:20:18Z",
+   "round_id": "2026-12-01-1811",
+   "booked_by": "zhi-xing-yuan"
+  }
+ ],
  "positions": [
   {
    "close": 235.7,
@@ -207,7 +229,7 @@
   "updated_at": "2026-12-01T18:12:19Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-01T18:12:19Z",
+ "updated_at": "2026-12-01T18:20:18Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

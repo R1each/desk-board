@@ -1,294 +1,343 @@
 {
- "equity_history": [
-  {
-   "date": "2026-11-24",
-   "equity_gbp": 1014.37
-  },
-  {
-   "date": "2026-11-25",
-   "equity_gbp": 1010.54
-  },
-  {
-   "date": "2026-11-27",
-   "equity_gbp": 1019.19
-  },
-  {
-   "date": "2026-11-30",
-   "equity_gbp": 1020.38
-  }
- ],
- "floating_gbp": 20.38,
- "log": [
-  {
-   "text": "EXP-029 LMSM 已成交 $0.0001146（3,429,319 个，£300），新规则首单；m5 +55.7%、h1 +274%",
-   "time": "2026-12-01 01:03"
-  },
-  {
-   "text": "黄金旧做空单作废：触发区已作废，现价 $3,635 横盘，无动量",
-   "time": "2026-12-01 01:03"
-  },
-  {
-   "text": "EXP-026 ILLAMA 作废：记账后首张快照 $0.0004011，超入场价 10% 上限，不得追价（复盘补记，无成交无亏损）",
-   "time": "2026-11-30 23:38"
-  },
-  {
-   "text": "周一收盘：SN $235.70，NVDA $152.55，浮盈 +£20.38；黄金单未触发，ANT 收盘 $106.45 站回 $83 触发风控重审",
-   "time": "2026-11-30 21:30"
-  },
-  {
-   "text": "EXP-023 Yumi 作废：记账后首张快照 $0.0002281，跌破止损 $0.00025536，触发条件未达成（复盘补记，无成交无亏损）",
-   "time": "2026-11-30 19:17"
-  },
-  {
-   "text": "EXP-011 WW 60 分钟时间止损离场 $0.0005079，实亏 −£1.41（试跑 2/5 完成）",
-   "time": "2026-11-29 16:27"
-  },
-  {
-   "text": "EXP-011 WW 已成交 $0.0005463（13,334 个，£5.69），试跑 2/5",
-   "time": "2026-11-29 15:26"
-  },
-  {
-   "text": "EXP-011 WW 已批待触发（入场 $0.0005173，仓位 £5.69，止损 $0.00041384，目标 $0.00072422）",
-   "time": "2026-11-29 15:25"
-  },
-  {
-   "text": "EXP-009 BTCButt 作废：首张快照 $0.0005127（+11.6%），超入场价 10% 上限，不得追价；后跌破止损 $0.00036744",
-   "time": "2026-11-29 01:56"
-  },
-  {
-   "text": "EXP-009 BTCButt 已批待触发（改后入场 $0.0004593，仓位 £5.68，止损 $0.00036744，目标 $0.00064302）",
-   "time": "2026-11-29 01:30"
-  },
-  {
-   "text": "EXP-007 KarenBench 作废：价 $0.00008159（−59.1%），跌破止损 $0.00015960，不得追价",
-   "time": "2026-11-28 22:37"
-  },
-  {
-   "text": "EXP-006 Artcoin 作废：价 $0.0003231（−27.6%），跌破止损 $0.00035704，不得追价",
-   "time": "2026-11-28 19:03"
-  },
-  {
-   "text": "EXP-005 WLFI 作废：价 $0.0002875（+31.1%），超入场价 10% 上限，不得追价",
-   "time": "2026-11-28 08:44"
-  },
-  {
-   "text": "EXP-005 WLFI 已批待触发（入场 $0.0002193，仓位 £4.35，止损 $0.00017544，目标 $0.00030702）",
-   "time": "2026-11-28 08:19"
-  },
-  {
-   "text": "侦察兵扫了 7 个新币，1 候选 WLFI 通过复核",
-   "time": "2026-11-28 08:11"
-  },
-  {
-   "text": "EXP-004 Memeball 60 分钟时间止损离场 $0.0006233，实亏 −£1.82（试跑 1/5 完成）",
-   "time": "2026-11-28 04:15"
-  },
-  {
-   "text": "EXP-004 Memeball 已成交 $0.0007356（7,370 个，£4.47），试跑 1/5",
-   "time": "2026-11-28 03:15"
-  },
-  {
-   "text": "EXP-004 Memeball 已批待触发（入场 $0.0007291，仓位 £4.47）",
-   "time": "2026-11-28 01:46"
-  },
-  {
-   "text": "EXP-003 MoonBoy 过期作废",
-   "time": "2026-11-28 01:46"
-  },
-  {
-   "text": "侦察兵扫了 21 个新币，1 候选 Memeball 通过复核",
-   "time": "2026-11-28 01:40"
-  },
-  {
-   "text": "EXP-003 MoonBoy 已批待触发（入场 $0.0005511，仓位 £4.40）",
-   "time": "2026-11-27 21:30"
-  },
-  {
-   "text": "侦察兵扫了 6 个新币，2 候选；MAYA 看图员否决",
-   "time": "2026-11-27 21:23"
-  },
-  {
-   "text": "周五收盘：SN $236.98，NVDA $150.49，浮盈 +£19.19",
-   "time": "2026-11-27 18:30"
-  }
- ],
- "members": [
-  {
-   "name": "Muse",
-   "role": "组长·调度",
-   "status": "复盘 16:52 轮次完成"
-  },
-  {
-   "name": "侦察兵",
-   "role": "扫描",
-   "status": "16:45 轮 5 新币 2 候选，Ani/C5xph2yL 待复核"
-  },
-  {
-   "name": "看图员",
-   "role": "看图",
-   "status": "WW 无结构否决"
-  },
-  {
-   "name": "军师",
-   "role": "起草",
-   "status": "EXP-011 已平仓 −£1.41，E2 复盘待签字"
-  },
-  {
-   "name": "风控",
-   "role": "审批",
-   "status": "EXP-011 平仓记账，kill-switch 余额已更新"
-  },
-  {
-   "name": "执行员",
-   "role": "记账",
-   "status": "EXP-011 已平仓记账，试跑 2/5"
-  }
- ],
- "pending_orders": [],
- "positions": [
-  {
-   "close": 235.7,
-   "close_date": "2026-11-30",
-   "direction": "long",
-   "entry": 224.0,
-   "floating_gbp": 17.86,
-   "name": "SharkNinja",
-   "size": 2,
-   "stop": 212,
-   "symbol": "SN",
-   "target": 243.6,
-   "unit": "shares"
-  },
-  {
-   "close": 152.55,
-   "close_date": "2026-11-30",
-   "direction": "long",
-   "entry": 150.9,
-   "floating_gbp": 2.52,
-   "name": "Nvidia",
-   "size": 2,
-   "stop": 139.5,
-   "symbol": "NVDA",
-   "target": 168,
-   "unit": "shares"
-  },
-  {
-   "symbol": "LMSM",
-   "exp_id": "EXP-029",
-   "name": "LarpMogSlopMaxx",
-   "direction": "long",
-   "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
-   "pair": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
-   "entry": 0.0001146,
-   "entry_time": "2026-12-01T01:03:22Z",
-   "size": 3429319,
-   "unit": "tokens",
-   "position_gbp": 300,
-   "stop": 9.168e-05,
-   "target": 0.00016044,
-   "booked_at": "2026-12-01T01:03:53Z",
-   "strategy": "sleeve-new-rules",
-   "funding": "total equity cash (exceeds sleeve equity GBP 96.77, no cap under new rules)"
-  }
- ],
- "principal_gbp": 1000,
- "realised_gbp": 0,
- "sleeve": {
-  "last_round": "2026-12-01T01:12:11Z",
-  "last_round_candidates": 0,
-  "last_round_new": 0,
-  "principal_gbp": 100,
-  "trial": "2/5",
-  "realised_gbp": -3.23,
-  "daily_realised_gbp": 0,
-  "daily_realised_date": "2026-11-30",
-  "equity_gbp": 96.77,
-  "total_checked": 747,
-  "total_filtered": 676,
-  "total_candidates": 40,
-  "updated_at": "2026-12-01T01:12:11Z"
- },
- "source": "trading-team ledger",
- "updated_at": "2026-12-01T01:12:11Z",
- "verdicts": {
-  "passed": [
-   "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
-   "EXP-011 WW 做多，已平仓：60 分钟时间止损离场 $0.0005079，实亏 −£1.41（成交 $0.0005463，13,334 个，记账仓位 £5.69/实际成本 £6.01）"
+  "equity_history": [
+    {
+      "date": "2026-11-24",
+      "equity_gbp": 1014.37
+    },
+    {
+      "date": "2026-11-25",
+      "equity_gbp": 1010.54
+    },
+    {
+      "date": "2026-11-27",
+      "equity_gbp": 1019.19
+    },
+    {
+      "date": "2026-11-30",
+      "equity_gbp": 1020.38
+    }
   ],
-  "pending": [
-   "ANT 多单重审（收盘 $106.45 站回 $83，触发风控重审）"
+  "floating_gbp": 20.38,
+  "log": [
+    {
+      "text": "EXP-035 FOLD 作废：记账后首张快照 $0.0001219，超入场价 10% 上限，不得追价（复盘补记，无成交无亏损）",
+      "time": "2026-12-01 09:35"
+    },
+    {
+      "text": "EXP-036 MUUNGKEY 作废：08:30:19Z 快照 $0.0001025，升破止损 $0.000102012，触发条件未达成（复盘补记，无成交无亏损）",
+      "time": "2026-12-01 09:35"
+    },
+    {
+      "text": "EXP-033 MUGFOLD 作废：05:35:59Z 快照 $0.00008844，跌破止损 $0.00008856，触发条件未达成（复盘补记，无成交无亏损）",
+      "time": "2026-12-01 05:40"
+    },
+    {
+      "text": "EXP-029 LMSM 已成交 $0.0001146（3,429,319 个，£300），新规则首单；m5 +55.7%、h1 +274%",
+      "time": "2026-12-01 01:03"
+    },
+    {
+      "text": "黄金旧做空单作废：触发区已作废，现价 $3,635 横盘，无动量",
+      "time": "2026-12-01 01:03"
+    },
+    {
+      "text": "EXP-026 ILLAMA 作废：记账后首张快照 $0.0004011，超入场价 10% 上限，不得追价（复盘补记，无成交无亏损）",
+      "time": "2026-11-30 23:38"
+    },
+    {
+      "text": "周一收盘：SN $235.70，NVDA $152.55，浮盈 +£20.38；黄金单未触发，ANT 收盘 $106.45 站回 $83 触发风控重审",
+      "time": "2026-11-30 21:30"
+    },
+    {
+      "text": "EXP-023 Yumi 作废：记账后首张快照 $0.0002281，跌破止损 $0.00025536，触发条件未达成（复盘补记，无成交无亏损）",
+      "time": "2026-11-30 19:17"
+    },
+    {
+      "text": "EXP-011 WW 60 分钟时间止损离场 $0.0005079，实亏 −£1.41（试跑 2/5 完成）",
+      "time": "2026-11-29 16:27"
+    },
+    {
+      "text": "EXP-011 WW 已成交 $0.0005463（13,334 个，£5.69），试跑 2/5",
+      "time": "2026-11-29 15:26"
+    },
+    {
+      "text": "EXP-011 WW 已批待触发（入场 $0.0005173，仓位 £5.69，止损 $0.00041384，目标 $0.00072422）",
+      "time": "2026-11-29 15:25"
+    },
+    {
+      "text": "EXP-009 BTCButt 作废：首张快照 $0.0005127（+11.6%），超入场价 10% 上限，不得追价；后跌破止损 $0.00036744",
+      "time": "2026-11-29 01:56"
+    },
+    {
+      "text": "EXP-009 BTCButt 已批待触发（改后入场 $0.0004593，仓位 £5.68，止损 $0.00036744，目标 $0.00064302）",
+      "time": "2026-11-29 01:30"
+    },
+    {
+      "text": "EXP-007 KarenBench 作废：价 $0.00008159（−59.1%），跌破止损 $0.00015960，不得追价",
+      "time": "2026-11-28 22:37"
+    },
+    {
+      "text": "EXP-006 Artcoin 作废：价 $0.0003231（−27.6%），跌破止损 $0.00035704，不得追价",
+      "time": "2026-11-28 19:03"
+    },
+    {
+      "text": "EXP-005 WLFI 作废：价 $0.0002875（+31.1%），超入场价 10% 上限，不得追价",
+      "time": "2026-11-28 08:44"
+    },
+    {
+      "text": "EXP-005 WLFI 已批待触发（入场 $0.0002193，仓位 £4.35，止损 $0.00017544，目标 $0.00030702）",
+      "time": "2026-11-28 08:19"
+    },
+    {
+      "text": "侦察兵扫了 7 个新币，1 候选 WLFI 通过复核",
+      "time": "2026-11-28 08:11"
+    },
+    {
+      "text": "EXP-004 Memeball 60 分钟时间止损离场 $0.0006233，实亏 −£1.82（试跑 1/5 完成）",
+      "time": "2026-11-28 04:15"
+    },
+    {
+      "text": "EXP-004 Memeball 已成交 $0.0007356（7,370 个，£4.47），试跑 1/5",
+      "time": "2026-11-28 03:15"
+    },
+    {
+      "text": "EXP-004 Memeball 已批待触发（入场 $0.0007291，仓位 £4.47）",
+      "time": "2026-11-28 01:46"
+    },
+    {
+      "text": "EXP-003 MoonBoy 过期作废",
+      "time": "2026-11-28 01:46"
+    },
+    {
+      "text": "侦察兵扫了 21 个新币，1 候选 Memeball 通过复核",
+      "time": "2026-11-28 01:40"
+    },
+    {
+      "text": "EXP-003 MoonBoy 已批待触发（入场 $0.0005511，仓位 £4.40）",
+      "time": "2026-11-27 21:30"
+    },
+    {
+      "text": "侦察兵扫了 6 个新币，2 候选；MAYA 看图员否决",
+      "time": "2026-11-27 21:23"
+    },
+    {
+      "text": "周五收盘：SN $236.98，NVDA $150.49，浮盈 +£19.19",
+      "time": "2026-11-27 18:30"
+    },
+    {
+      "text": "EXP-032 ELBOCA 已记账待触发（入场 $0.00009379，仓位 £15.44）",
+      "time": "2026-12-01 02:39"
+    }
   ],
-  "rejected": [
-   "MAYA 多单（m5 暴跌 -44%，看图员否决）",
-   "ANT 多单（等收盘站上 $83 再复核）",
-   "RYCEY 多单（等伦敦站上 1300p 再复核）",
-   "黄金市价空单（追涨，否决）",
-   "铜空单（盈亏比不够）"
+  "members": [
+    {
+      "name": "Muse",
+      "role": "组长·调度",
+      "status": "复盘 16:52 轮次完成"
+    },
+    {
+      "name": "侦察兵",
+      "role": "扫描",
+      "status": "16:45 轮 5 新币 2 候选，Ani/C5xph2yL 待复核"
+    },
+    {
+      "name": "看图员",
+      "role": "看图",
+      "status": "WW 无结构否决"
+    },
+    {
+      "name": "军师",
+      "role": "起草",
+      "status": "EXP-011 已平仓 −£1.41，E2 复盘待签字"
+    },
+    {
+      "name": "风控",
+      "role": "审批",
+      "status": "EXP-011 平仓记账，kill-switch 余额已更新"
+    },
+    {
+      "name": "执行员",
+      "role": "记账",
+      "status": "EXP-011 已平仓记账，试跑 2/5"
+    }
   ],
-  "voided": [
-   "EXP-003 MoonBoy（过期未触发，作废）",
-   "EXP-001 NBA（跌破止损，作废）",
-   "EXP-002 Fireball（涨超目标，作废）",
-   "EXP-005 WLFI（价 $0.0002875，+31.1%，超入场价 10% 上限，不得追价，作废）",
-   "EXP-006 Artcoin（价 $0.0003231，−27.6%，跌破止损 $0.00035704，触发条件未达成，作废）",
-   "EXP-007 KarenBench（价 $0.00008159，−59.1%，跌破止损 $0.00015960，触发条件未达成，作废）",
-   "EXP-009 BTCButt（首张快照价 $0.0005127，+11.6%，超入场价 10% 上限，不得追价，作废；后跌至 $0.0002331，跌破止损 $0.00036744）",
-   "EXP-023 Yumi（记账后首张快照 $0.0002281（−28.5%），跌破止损 $0.00025536，触发条件未达成，作废；复盘 19:17Z 补记）",
-   "EXP-026 ILLAMA（记账后首张快照 $0.0004011（+18.1%），超入场价 10% 上限，不得追价，作废；复盘补记）"
+  "pending_orders": [],
+  "positions": [
+    {
+      "close": 235.7,
+      "close_date": "2026-11-30",
+      "direction": "long",
+      "entry": 224.0,
+      "floating_gbp": 17.86,
+      "name": "SharkNinja",
+      "size": 2,
+      "stop": 212,
+      "symbol": "SN",
+      "target": 243.6,
+      "unit": "shares"
+    },
+    {
+      "close": 152.55,
+      "close_date": "2026-11-30",
+      "direction": "long",
+      "entry": 150.9,
+      "floating_gbp": 2.52,
+      "name": "Nvidia",
+      "size": 2,
+      "stop": 139.5,
+      "symbol": "NVDA",
+      "target": 168,
+      "unit": "shares"
+    }
+  ],
+  "principal_gbp": 1000,
+  "realised_gbp": 171.59,
+  "sleeve": {
+    "last_round": "2026-12-01T09:27:15Z",
+    "last_round_candidates": 0,
+    "last_round_new": 1,
+    "principal_gbp": 100,
+    "trial": "2/5",
+    "realised_gbp": 171.59,
+    "daily_realised_gbp": 169.9,
+    "daily_realised_date": "2026-12-01",
+    "equity_gbp": 271.59,
+    "total_checked": 805,
+    "total_filtered": 720,
+    "total_candidates": 48,
+    "updated_at": "2026-12-01T09:27:15Z"
+  },
+  "source": "trading-team ledger",
+  "updated_at": "2026-12-01T09:35:00Z",
+  "verdicts": {
+    "passed": [
+      "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
+      "EXP-011 WW 做多，已平仓：60 分钟时间止损离场 $0.0005079，实亏 −£1.41（成交 $0.0005463，13,334 个，记账仓位 £5.69/实际成本 £6.01）"
+    ],
+    "pending": [
+      "ANT 多单重审（收盘 $106.45 站回 $83，触发风控重审）"
+    ],
+    "rejected": [
+      "MAYA 多单（m5 暴跌 -44%，看图员否决）",
+      "ANT 多单（等收盘站上 $83 再复核）",
+      "RYCEY 多单（等伦敦站上 1300p 再复核）",
+      "黄金市价空单（追涨，否决）",
+      "铜空单（盈亏比不够）"
+    ],
+    "voided": [
+      "EXP-003 MoonBoy（过期未触发，作废）",
+      "EXP-001 NBA（跌破止损，作废）",
+      "EXP-002 Fireball（涨超目标，作废）",
+      "EXP-005 WLFI（价 $0.0002875，+31.1%，超入场价 10% 上限，不得追价，作废）",
+      "EXP-006 Artcoin（价 $0.0003231，−27.6%，跌破止损 $0.00035704，触发条件未达成，作废）",
+      "EXP-007 KarenBench（价 $0.00008159，−59.1%，跌破止损 $0.00015960，触发条件未达成，作废）",
+      "EXP-009 BTCButt（首张快照价 $0.0005127，+11.6%，超入场价 10% 上限，不得追价，作废；后跌至 $0.0002331，跌破止损 $0.00036744）",
+      "EXP-023 Yumi（记账后首张快照 $0.0002281（−28.5%），跌破止损 $0.00025536，触发条件未达成，作废；复盘 19:17Z 补记）",
+      "EXP-026 ILLAMA（记账后首张快照 $0.0004011（+18.1%），超入场价 10% 上限，不得追价，作废；复盘补记）",
+      "EXP-033 MUGFOLD（05:35:59Z 快照 $0.00008844，跌破止损 $0.00008856，触发条件未达成，作废；复盘补记，无成交无亏损）",
+      "EXP-035 FOLD（记账后首张快照 $0.0001219（+32.6%），超入场价 10% 上限，不得追价，作废；复盘补记，无成交无亏损）",
+      "EXP-036 MUUNGKEY（记账后快照 $0.0001025，升破止损 $0.000102012，触发条件未达成，作废；复盘补记，无成交无亏损）"
+    ]
+  },
+  "version": 1,
+  "closed_positions": [
+    {
+      "symbol": "Memeball",
+      "exp_id": "EXP-004",
+      "name": "Memeball",
+      "direction": "long",
+      "entry": 0.0007356,
+      "entry_time": "2026-11-28T03:15:27Z",
+      "size": 7370,
+      "unit": "tokens",
+      "position_gbp": 4.47,
+      "stop": 0.00058328,
+      "target": 0.00102074,
+      "pair": "Br6X4CcmyiJ3Sfi5p66Arx5P1euPQrG9wGt7RknjLq83",
+      "time_stop_at": "2026-11-28T04:15:27Z",
+      "time_stop_threshold": 0.0008092,
+      "max_hold_until": "2026-11-28T07:15:27Z",
+      "exit_price": 0.0006233,
+      "exit_time": "2026-11-28T04:15:27Z",
+      "booked_at": "2026-11-28T05:28:11Z",
+      "exit_reason": "60-min time stop (T0+60 gain -15.27% < +10%)",
+      "exit_source": "GeckoTerminal 1-min bar 04:15 close (reconstructed; evaluation missed in real time, booked late — see report)",
+      "realised_gbp": -1.82
+    },
+    {
+      "symbol": "WW",
+      "exp_id": "EXP-011",
+      "name": "The Wizarding World",
+      "direction": "long",
+      "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
+      "pair": "pJxgZmuDyERjCvi1eTNfKCyHHmnnpGwuTLqTf63p6oa",
+      "entry": 0.0005463,
+      "entry_time": "2026-11-29T15:26:32Z",
+      "size": 13334,
+      "unit": "tokens",
+      "position_gbp": 5.69,
+      "stop": 0.00041384,
+      "target": 0.00072422,
+      "time_stop_at": "2026-11-29T16:26:32Z",
+      "time_stop_threshold": 0.00060093,
+      "max_hold_until": "2026-11-29T19:26:32Z",
+      "fee_model": "B",
+      "entry_volume_spike_x": 5.53,
+      "exit_price": 0.0005079,
+      "exit_time": "2026-11-29T16:27:27Z",
+      "booked_at": "2026-11-29T16:57:31Z",
+      "exit_reason": "60-min time stop (T0+60 gain -7.03% < +10%)",
+      "exit_source": "DexScreener pumpswap snapshot 16:27:27Z $0.0005079 (pending_watch condition time_stop, first snapshot after T0+60 16:26:32Z); corroborated by 16:26 1-min bar close $0.00050445 (GeckoTerminal), 16:29 $0.0005121, 16:32 $0.0005125, 16:37 $0.0005037, 16:39 $0.0005037 — all below threshold $0.00060093",
+      "cost_basis_gbp": 6.01,
+      "cost_basis_note": "cost = 13,334 x $0.0005463 x 1.08 / 1.31 (fill price, EXP-004 precedent); booked position_gbp 5.69 was draft-entry cost — see report review finding 1",
+      "realised_gbp": -1.41
+    },
+    {
+      "symbol": "LMSM",
+      "exp_id": "EXP-029",
+      "name": "LarpMogSlopMaxx",
+      "direction": "long",
+      "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+      "pair": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
+      "entry": 0.0001146,
+      "entry_time": "2026-12-01T01:03:22Z",
+      "size": 3429319,
+      "unit": "tokens",
+      "position_gbp": 300,
+      "stop": 9.168e-05,
+      "target": 0.00016044,
+      "booked_at": "2026-12-01T01:03:53Z",
+      "strategy": "sleeve-new-rules",
+      "funding": "total equity cash (exceeds sleeve equity GBP 96.77, no cap under new rules)",
+      "exit_price": 0.0001795,
+      "exit_time": "2026-12-01T01:27:07Z",
+      "exit_reason": "target reached (snapshot $0.0001795 >= target $0.00016044, +56.6%)",
+      "realised_gbp": 169.9,
+      "booked_close_at": "2026-12-01T01:27:07Z"
+    },
+    {
+      "symbol": "ELBOCA",
+      "exp_id": "EXP-032",
+      "name": "Elon Boca",
+      "direction": "long",
+      "mint": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+      "pair": "EsE6R8gxsyy2wzqh25uusdW2BKjwCrEk7AGmiergtEHm",
+      "dex": "pumpswap",
+      "entry": 0.0001026,
+      "planned_entry": 9.379e-05,
+      "entry_time": "2026-12-01T03:13:18Z",
+      "size": 197131,
+      "unit": "tokens",
+      "position_gbp": 15.44,
+      "stop": 7.5032e-05,
+      "target": 0.000131306,
+      "booked_at": "2026-12-01T03:13:18Z",
+      "strategy": "sleeve-new-rules",
+      "fill_note": "filled at snapshot $0.0001026, +9.4% vs planned entry $0.00009379; below void line $0.000103169",
+      "exit_price": 0.0001353,
+      "exit_time": "2026-12-01T03:44:15Z",
+      "exit_reason": "target reached (snapshot $0.0001353 >= target $0.000131306, +31.9%)",
+      "realised_gbp": 4.92,
+      "booked_close_at": "2026-12-01T03:44:15Z"
+    }
   ]
- },
- "version": 1,
- "closed_positions": [
-  {
-   "symbol": "Memeball",
-   "exp_id": "EXP-004",
-   "name": "Memeball",
-   "direction": "long",
-   "entry": 0.0007356,
-   "entry_time": "2026-11-28T03:15:27Z",
-   "size": 7370,
-   "unit": "tokens",
-   "position_gbp": 4.47,
-   "stop": 0.00058328,
-   "target": 0.00102074,
-   "pair": "Br6X4CcmyiJ3Sfi5p66Arx5P1euPQrG9wGt7RknjLq83",
-   "time_stop_at": "2026-11-28T04:15:27Z",
-   "time_stop_threshold": 0.0008092,
-   "max_hold_until": "2026-11-28T07:15:27Z",
-   "exit_price": 0.0006233,
-   "exit_time": "2026-11-28T04:15:27Z",
-   "booked_at": "2026-11-28T05:28:11Z",
-   "exit_reason": "60-min time stop (T0+60 gain -15.27% < +10%)",
-   "exit_source": "GeckoTerminal 1-min bar 04:15 close (reconstructed; evaluation missed in real time, booked late — see report)",
-   "realised_gbp": -1.82
-  },
-  {
-   "symbol": "WW",
-   "exp_id": "EXP-011",
-   "name": "The Wizarding World",
-   "direction": "long",
-   "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
-   "pair": "pJxgZmuDyERjCvi1eTNfKCyHHmnnpGwuTLqTf63p6oa",
-   "entry": 0.0005463,
-   "entry_time": "2026-11-29T15:26:32Z",
-   "size": 13334,
-   "unit": "tokens",
-   "position_gbp": 5.69,
-   "stop": 0.00041384,
-   "target": 0.00072422,
-   "time_stop_at": "2026-11-29T16:26:32Z",
-   "time_stop_threshold": 0.00060093,
-   "max_hold_until": "2026-11-29T19:26:32Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 5.53,
-   "exit_price": 0.0005079,
-   "exit_time": "2026-11-29T16:27:27Z",
-   "booked_at": "2026-11-29T16:57:31Z",
-   "exit_reason": "60-min time stop (T0+60 gain -7.03% < +10%)",
-   "exit_source": "DexScreener pumpswap snapshot 16:27:27Z $0.0005079 (pending_watch condition time_stop, first snapshot after T0+60 16:26:32Z); corroborated by 16:26 1-min bar close $0.00050445 (GeckoTerminal), 16:29 $0.0005121, 16:32 $0.0005125, 16:37 $0.0005037, 16:39 $0.0005037 — all below threshold $0.00060093",
-   "cost_basis_gbp": 6.01,
-   "cost_basis_note": "cost = 13,334 x $0.0005463 x 1.08 / 1.31 (fill price, EXP-004 precedent); booked position_gbp 5.69 was draft-entry cost — see report review finding 1",
-   "realised_gbp": -1.41
-  }
- ]
 }

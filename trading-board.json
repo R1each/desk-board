@@ -132,32 +132,32 @@
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 16:52 轮次完成"
+   "status": "复盘 17:45 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "16:45 轮 5 新币 2 候选，Ani/C5xph2yL 待复核"
+   "status": "1742 轮 7 新币 1 候选，TOY 待复核"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "WW 无结构否决"
+   "status": "TOY 待复核，无新否决"
   },
   {
    "name": "军师",
    "role": "起草",
-   "status": "EXP-011 已平仓 −£1.41，E2 复盘待签字"
+   "status": "TOY 候选待起草，无新草案"
   },
   {
    "name": "风控",
    "role": "审批",
-   "status": "EXP-011 平仓记账，kill-switch 余额已更新"
+   "status": "无待审批单"
   },
   {
    "name": "执行员",
    "role": "记账",
-   "status": "EXP-011 已平仓记账，试跑 2/5"
+   "status": "无待记账；daily_realised 缺口 £4.92 待补"
   }
  ],
  "pending_orders": [],
@@ -192,22 +192,22 @@
  "principal_gbp": 1000,
  "realised_gbp": 171.59,
  "sleeve": {
-  "last_round": "2026-12-01T17:29:08Z",
-  "last_round_candidates": 0,
-  "last_round_new": 4,
+  "last_round": "2026-12-01T17:42:46Z",
+  "last_round_candidates": 1,
+  "last_round_new": 7,
   "principal_gbp": 100,
   "trial": "2/5",
   "realised_gbp": 171.59,
   "daily_realised_gbp": 169.9,
   "daily_realised_date": "2026-12-01",
   "equity_gbp": 271.59,
-  "total_checked": 863,
-  "total_filtered": 776,
-  "total_candidates": 49,
+  "total_checked": 870,
+  "total_filtered": 781,
+  "total_candidates": 50,
   "updated_at": "2026-12-01T17:12:40Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-01T17:29:08Z",
+ "updated_at": "2026-12-01T17:42:46Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

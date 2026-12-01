@@ -20,6 +20,14 @@
  "floating_gbp": 20.38,
  "log": [
   {
+   "text": "EXP-040 AST 已成交 $0.000114（180,757 个，£15.73），19:22:28Z 首张快照触发；试跑 3/5",
+   "time": "2026-12-01 19:44"
+  },
+  {
+   "text": "EXP-040 AST 已批待触发（入场 $0.0001125，仓位 £15.73，止损 $0.00009，目标 $0.0001575）",
+   "time": "2026-12-01 19:21"
+  },
+  {
    "text": "EXP-039 BOOBILLIONS 作废：记账后首张快照 $0.0001534，升破止损 $0.00014688，触发条件未达成（复盘 19:10 补记，无成交无亏损）",
    "time": "2026-12-01 19:10"
   },
@@ -136,22 +144,22 @@
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 19:12 轮次完成"
+   "status": "复盘 19:49 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "1912 轮 3 新币 1 候选，AST 待复核"
+   "status": "1942 轮 4 新币 0 候选"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "AST 待复核，无新否决"
+   "status": "无待复核"
   },
   {
    "name": "军师",
    "role": "起草",
-   "status": "AST 候选待起草，无新草案"
+   "status": "无新草案"
   },
   {
    "name": "风控",
@@ -161,7 +169,7 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "无待记账；daily_realised 缺口 £4.92 待补"
+   "status": "无待记账"
   }
  ],
  "pending_orders": [],
@@ -191,27 +199,51 @@
    "symbol": "NVDA",
    "target": 168,
    "unit": "shares"
+  },
+  {
+   "symbol": "AST",
+   "exp_id": "EXP-040",
+   "name": "Ant Survival Theory",
+   "direction": "long",
+   "entry": 0.000114,
+   "entry_time": "2026-12-01T19:22:28Z",
+   "size": 180757,
+   "unit": "tokens",
+   "position_gbp": 15.73,
+   "stop": 9e-05,
+   "target": 0.0001575,
+   "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
+   "pair": "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs",
+   "dex": "pumpswap",
+   "fee_model": "B",
+   "entry_volume_spike_x": 24.0,
+   "time_stop_at": "2026-12-01T20:22:28Z",
+   "time_stop_threshold": 0.00012375,
+   "max_hold_until": "2026-12-01T23:22:28Z",
+   "booked_at": "2026-12-01T19:44:00Z",
+   "strategy": "sleeve-new-rules",
+   "fill_note": "filled at first post-book snapshot 19:22:28Z $0.000114, +1.33% vs planned entry $0.0001125; below void line $0.00012375; review-booked 19:40 round"
   }
  ],
  "principal_gbp": 1000,
  "realised_gbp": 171.59,
  "sleeve": {
-  "last_round": "2026-12-01T19:12:20Z",
-  "last_round_candidates": 1,
-  "last_round_new": 3,
+  "last_round": "2026-12-01T19:42:20Z",
+  "last_round_candidates": 0,
+  "last_round_new": 4,
   "principal_gbp": 100,
-  "trial": "2/5",
+  "trial": "3/5",
   "realised_gbp": 171.59,
-  "daily_realised_gbp": 169.9,
+  "daily_realised_gbp": 174.82,
   "daily_realised_date": "2026-12-01",
   "equity_gbp": 271.59,
-  "total_checked": 885,
-  "total_filtered": 792,
+  "total_checked": 889,
+  "total_filtered": 796,
   "total_candidates": 52,
-  "updated_at": "2026-12-01T19:12:20Z"
+  "updated_at": "2026-12-01T19:42:20Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-01T19:12:20Z",
+ "updated_at": "2026-12-01T19:44:00Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

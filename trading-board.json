@@ -20,6 +20,18 @@
  "floating_gbp": 20.38,
  "log": [
   {
+   "text": "复盘补记：11 条历史 gate VOID（EXP-008/010/015/021/022/024/025/028/034/037/038）补入 verdicts.voided（reconcile 检查 5 项新发现；EXP-041 前例）；无成交无亏损",
+   "time": "2026-12-01 21:31"
+  },
+  {
+   "text": "EXP-040 AST 目标平仓 $0.0001620（+42.11%，实赚 +£6.62），20:42:20Z 确认快照；试跑 4/5",
+   "time": "2026-12-01 20:42"
+  },
+  {
+   "text": "EXP-041 XMASS 做空作废：gate VOID 20:11:33Z，预取 $0.0001704、重拉 $0.0001749 均低于作废线 $0.00018567，触发条件未达成（复盘 20:40 轮直接补记——执行员超 30 分钟期限未同步，本月第 8 次记账丢单）",
+   "time": "2026-12-01 20:45"
+  },
+  {
    "text": "EXP-040 AST 已成交 $0.000114（180,757 个，£15.73），19:22:28Z 首张快照触发；试跑 3/5",
    "time": "2026-12-01 19:44"
   },
@@ -144,12 +156,12 @@
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 20:14 轮次完成"
+   "status": "复盘 21:31 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "2013 轮 4 新币 0 候选"
+   "status": "2127 轮 3 新币 0 候选"
   },
   {
    "name": "看图员",
@@ -199,51 +211,27 @@
    "symbol": "NVDA",
    "target": 168,
    "unit": "shares"
-  },
-  {
-   "symbol": "AST",
-   "exp_id": "EXP-040",
-   "name": "Ant Survival Theory",
-   "direction": "long",
-   "entry": 0.000114,
-   "entry_time": "2026-12-01T19:22:28Z",
-   "size": 180757,
-   "unit": "tokens",
-   "position_gbp": 15.73,
-   "stop": 9e-05,
-   "target": 0.0001575,
-   "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
-   "pair": "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "time_stop_at": "2026-12-01T20:22:28Z",
-   "time_stop_threshold": 0.00012375,
-   "max_hold_until": "2026-12-01T23:22:28Z",
-   "booked_at": "2026-12-01T19:44:00Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book snapshot 19:22:28Z $0.000114, +1.33% vs planned entry $0.0001125; below void line $0.00012375; review-booked 19:40 round"
   }
  ],
  "principal_gbp": 1000,
- "realised_gbp": 171.59,
+ "realised_gbp": 178.21,
  "sleeve": {
-  "last_round": "2026-12-01T20:13:26Z",
+  "last_round": "2026-12-01T21:27:36Z",
   "last_round_candidates": 0,
-  "last_round_new": 4,
+  "last_round_new": 3,
   "principal_gbp": 100,
-  "trial": "3/5",
-  "realised_gbp": 171.59,
-  "daily_realised_gbp": 174.82,
+  "trial": "4/5",
+  "realised_gbp": 178.21,
+  "daily_realised_gbp": 181.44,
   "daily_realised_date": "2026-12-01",
-  "equity_gbp": 271.59,
-  "total_checked": 896,
-  "total_filtered": 802,
+  "equity_gbp": 278.21,
+  "total_checked": 906,
+  "total_filtered": 812,
   "total_candidates": 53,
-  "updated_at": "2026-12-01T20:13:26Z"
+  "updated_at": "2026-12-01T21:27:36Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-01T20:13:26Z",
+ "updated_at": "2026-12-01T21:27:36Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -272,7 +260,19 @@
    "EXP-033 MUGFOLD（05:35:59Z 快照 $0.00008844，跌破止损 $0.00008856，触发条件未达成，作废；复盘补记，无成交无亏损）",
    "EXP-035 FOLD（记账后首张快照 $0.0001219（+32.6%），超入场价 10% 上限，不得追价，作废；复盘补记，无成交无亏损）",
    "EXP-036 MUUNGKEY（记账后快照 $0.0001025，升破止损 $0.000102012，触发条件未达成，作废；复盘补记，无成交无亏损）",
-   "EXP-039 BOOBILLIONS（记账后首张快照 18:20:33Z $0.0001534（+25.3%），升破止损 $0.00014688，触发条件未达成，作废；复盘 19:10 补记，无成交无亏损）"
+   "EXP-039 BOOBILLIONS（记账后首张快照 18:20:33Z $0.0001534（+25.3%），升破止损 $0.00014688，触发条件未达成，作废；复盘 19:10 补记，无成交无亏损）",
+   "EXP-041 XMASS（草案 20:06:07Z，gate VOID 20:11:33Z；预取 20:04:15Z $0.0001704、重拉 20:09:44Z $0.0001749 均低于作废线 $0.00018567，触发条件未达成，作废；复盘 20:40 轮直接补记——执行员超 30 分钟期限未同步，本月第 8 次记账丢单）",
+   "EXP-008 FAUCET（做空 gate VOID 2026-11-29T01:28:00Z：审批价 $0.0001399，较入场 $0.00009327 高 +50.0%，已超止损 $0.000111924，入场不可执行，不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-010 Fortnite2（做空 gate VOID 2026-11-29T01:28:00Z：审批价 $0.0002810，较入场 $0.0003338 低 −15.8%，已跌破做空作废线 $0.00030042，行情已走完，不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-015 Kimchi（做空 gate VOID 2026-11-29T23:39:00Z：审批价两读 $0.0002371，较入场 $0.0004004 低 −40.78%，已跌破作废线 $0.00036036，已跌走不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-021 DELIA（做多 gate VOID 2026-11-30T16:44:00Z：重拉价 $0.00003447，较入场 $0.00008626 低 −60.03%，已跌破止损 $0.000069008，且流动性 $13,101 < $20,000；复盘 21:31 补记，无成交无亏损）",
+   "EXP-022 Santadia（做空 gate VOID 2026-11-30T17:03:14Z：重拉价 $0.0002112，较入场 $0.0001569 高 +34.61%，已超止损 $0.00018828，触发条件未达成；复盘 21:31 补记，无成交无亏损）",
+   "EXP-024 INF（做多 gate VOID 2026-11-30T18:10:31Z：预取 $0.0005353 已超作废线 $0.00053163，重拉 $0.0002712 较入场低 −43.88% 已跌破止损，触发条件未达成；复盘 21:31 补记，无成交无亏损）",
+   "EXP-025 Build（做空 gate VOID 2026-11-30T18:39:35Z：重拉价 $0.00004110，较入场 $0.00006019 低 −31.72%，已跌破作废线 $0.000054171，已跌走不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-028 Larpinu（gate VOID 2026-12-01T00:28:13Z：预取 $0.0001411 已超作废线 $0.0001408，重拉 $0.0001871 较入场高 +46.17% 已超目标，不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-034 KRUSTY（gate VOID 2026-12-01T05:39:54Z：重拉价 $0.0002687，较入场 $0.0002197 高 +22.30%，超作废线 $0.00024167，不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-037 BAG（做空 gate VOID 2026-12-01T13:37:14Z：重拉价 $0.00009138，较入场 $0.000106 低 −13.79%，已跌破作废线 $0.0000954，已跌走不得追价；复盘 21:31 补记，无成交无亏损）",
+   "EXP-038 TOY（做多 gate VOID 2026-12-01T17:52:18Z：快照 $0.0001054，较入场 $0.0001372 低 −23.18%，已跌破止损 $0.00010976，触发条件未达成；复盘 21:31 补记，无成交无亏损）"
   ]
  },
  "version": 1,
@@ -375,6 +375,36 @@
    "exit_reason": "target reached (snapshot $0.0001353 >= target $0.000131306, +31.9%)",
    "realised_gbp": 4.92,
    "booked_close_at": "2026-12-01T03:44:15Z"
+  },
+  {
+   "symbol": "AST",
+   "exp_id": "EXP-040",
+   "name": "Ant Survival Theory",
+   "direction": "long",
+   "entry": 0.000114,
+   "entry_time": "2026-12-01T19:22:28Z",
+   "size": 180757,
+   "unit": "tokens",
+   "position_gbp": 15.73,
+   "stop": 9e-05,
+   "target": 0.0001575,
+   "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
+   "pair": "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs",
+   "dex": "pumpswap",
+   "fee_model": "B",
+   "entry_volume_spike_x": 24.0,
+   "time_stop_at": "2026-12-01T20:22:28Z",
+   "time_stop_threshold": 0.00012375,
+   "max_hold_until": "2026-12-01T23:22:28Z",
+   "booked_at": "2026-12-01T19:44:00Z",
+   "strategy": "sleeve-new-rules",
+   "fill_note": "filled at first post-book snapshot 19:22:28Z $0.000114, +1.33% vs planned entry $0.0001125; below void line $0.00012375; review-booked 19:40 round",
+   "exit_price": 0.000162,
+   "exit_time": "2026-12-01T20:42:20Z",
+   "exit_reason": "target reached (snapshot $0.0001620 >= target $0.0001575, +42.11%)",
+   "exit_source": "DexScreener pumpswap snapshot 20:42:20Z $0.0001620 (confirmed by 20:41 snapshot $0.0001597, both >= target; 20:33 snapshot $0.0001574 just below target)",
+   "realised_gbp": 6.62,
+   "booked_close_at": "2026-12-01T20:45:27Z"
   }
  ]
 }

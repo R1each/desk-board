@@ -20,6 +20,10 @@
  "floating_gbp": 20.38,
  "log": [
   {
+   "text": "EXP-039 BOOBILLIONS 作废：记账后首张快照 $0.0001534，升破止损 $0.00014688，触发条件未达成（复盘 19:10 补记，无成交无亏损）",
+   "time": "2026-12-01 19:10"
+  },
+  {
    "text": "EXP-035 FOLD 作废：记账后首张快照 $0.0001219，超入场价 10% 上限，不得追价（复盘补记，无成交无亏损）",
    "time": "2026-12-01 09:35"
   },
@@ -132,22 +136,22 @@
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 18:44 轮次完成"
+   "status": "复盘 19:12 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "1842 轮 1 新币 0 候选"
+   "status": "1912 轮 3 新币 1 候选，AST 待复核"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "无待复核"
+   "status": "AST 待复核，无新否决"
   },
   {
    "name": "军师",
    "role": "起草",
-   "status": "无新草案"
+   "status": "AST 候选待起草，无新草案"
   },
   {
    "name": "风控",
@@ -157,32 +161,10 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "1 单待触发；daily_realised 缺口 £4.92 待补"
+   "status": "无待记账；daily_realised 缺口 £4.92 待补"
   }
  ],
- "pending_orders": [
-  {
-   "exp_id": "EXP-039",
-   "symbol": "BOOBILLIONS",
-   "direction": "short",
-   "mint": "37ntazWnP7hRZAAe43McVzSqGv9WaEoGgTyDDNh5pump",
-   "pair": "BL9WgFvuZ1LDtLqDzAJbyJ1erAK5FVxGDBPbscGViLak",
-   "dex": "pumpswap",
-   "entry": 0.0001224,
-   "stop": 0.00014688,
-   "target": 7.344e-05,
-   "time_stop_price": 0.00011016,
-   "qty": 153475.5,
-   "position_gbp": 14.34,
-   "status": "pending_trigger",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24,
-   "valid_until": "2026-12-01T22:17:03Z",
-   "booked_at": "2026-12-01T18:20:18Z",
-   "round_id": "2026-12-01-1811",
-   "booked_by": "zhi-xing-yuan"
-  }
- ],
+ "pending_orders": [],
  "positions": [
   {
    "close": 235.7,
@@ -214,22 +196,22 @@
  "principal_gbp": 1000,
  "realised_gbp": 171.59,
  "sleeve": {
-  "last_round": "2026-12-01T18:42:06Z",
-  "last_round_candidates": 0,
-  "last_round_new": 1,
+  "last_round": "2026-12-01T19:12:20Z",
+  "last_round_candidates": 1,
+  "last_round_new": 3,
   "principal_gbp": 100,
   "trial": "2/5",
   "realised_gbp": 171.59,
   "daily_realised_gbp": 169.9,
   "daily_realised_date": "2026-12-01",
   "equity_gbp": 271.59,
-  "total_checked": 880,
-  "total_filtered": 788,
-  "total_candidates": 51,
-  "updated_at": "2026-12-01T18:42:06Z"
+  "total_checked": 885,
+  "total_filtered": 792,
+  "total_candidates": 52,
+  "updated_at": "2026-12-01T19:12:20Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-01T18:42:06Z",
+ "updated_at": "2026-12-01T19:12:20Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -257,7 +239,8 @@
    "EXP-026 ILLAMA（记账后首张快照 $0.0004011（+18.1%），超入场价 10% 上限，不得追价，作废；复盘补记）",
    "EXP-033 MUGFOLD（05:35:59Z 快照 $0.00008844，跌破止损 $0.00008856，触发条件未达成，作废；复盘补记，无成交无亏损）",
    "EXP-035 FOLD（记账后首张快照 $0.0001219（+32.6%），超入场价 10% 上限，不得追价，作废；复盘补记，无成交无亏损）",
-   "EXP-036 MUUNGKEY（记账后快照 $0.0001025，升破止损 $0.000102012，触发条件未达成，作废；复盘补记，无成交无亏损）"
+   "EXP-036 MUUNGKEY（记账后快照 $0.0001025，升破止损 $0.000102012，触发条件未达成，作废；复盘补记，无成交无亏损）",
+   "EXP-039 BOOBILLIONS（记账后首张快照 18:20:33Z $0.0001534（+25.3%），升破止损 $0.00014688，触发条件未达成，作废；复盘 19:10 补记，无成交无亏损）"
   ]
  },
  "version": 1,

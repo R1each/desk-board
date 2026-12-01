@@ -549,6 +549,7 @@ function renderHero(d){
   const notC=T&&T.notional_cap!=null?T.notional_cap:null;
   const useBits=[];
   if(riskU!=null&&riskC!=null) useBits.push("开仓风险 "+gbp(riskU,0)+" / "+gbp(riskC,0)+"（8% 净值）");
+  else useBits.push("仓位按 ½ Kelly · 风控只拦实盘");
   if(notU!=null&&notC!=null) useBits.push("名义占用 "+gbp(notU,0)+" / "+gbp(notC,0));
   const old=T&&T.old_phase;
   const oldNote=old&&old.total_gbp!=null?("旧阶段累计 "+gbp(old.total_gbp)+"（至 "+(T.phase_start||"01:20")+"，不计入本池）"):"";

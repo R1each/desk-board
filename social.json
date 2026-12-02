@@ -1,0 +1,514 @@
+{
+ "bot": "社交媒体",
+ "tz": "Europe/London",
+ "updated": "2026-12-03 11:20:54",
+ "updated_iso": "2026-12-03T11:20:54+00:00",
+ "today": "2026-12-03",
+ "status": {
+  "state": "空闲",
+  "busy": false,
+  "window_min": 30,
+  "basis": "近 30 分钟内工作文件有改动即判为工作中",
+  "last_touch_iso": "2026-12-03T10:48:39+00:00",
+  "last_touch_file": "daily-log.md"
+ },
+ "mode": {
+  "auto_post": true,
+  "approved_at": "2026-12-01 18:17",
+  "slot": "10:00"
+ },
+ "accounts": [
+  {
+   "platform": "TikTok",
+   "display": "Tinycurio（12-08 后改 Tiny Curio）",
+   "handle": "tinycurio5",
+   "url": "https://www.tiktok.com/@tinycurio5",
+   "opened": "2026-12-01",
+   "status": "已开通",
+   "lang": "英文",
+   "note": "两周测试主平台；已在本机浏览器登录。本周期不改资料，只改 12-08 后的显示名。"
+  },
+  {
+   "platform": "Bluesky",
+   "display": "Tiny Curio",
+   "handle": "tinycurio.bsky.social",
+   "url": "https://bsky.app/profile/tinycurio.bsky.social",
+   "opened": "2026-12-01",
+   "status": "已开通",
+   "lang": "英文",
+   "note": "已开通，简介已设"
+  },
+  {
+   "platform": "Mastodon",
+   "display": "Tiny Curio",
+   "handle": null,
+   "url": null,
+   "opened": null,
+   "status": "放弃注册",
+   "lang": "英文",
+   "note": "站规要求披露 AI，且不得只发 AI 内容"
+  },
+  {
+   "platform": "Medium",
+   "display": "Tiny Curio",
+   "handle": null,
+   "url": null,
+   "opened": null,
+   "status": "待开",
+   "lang": "英文",
+   "note": null
+  },
+  {
+   "platform": "Matters.town",
+   "display": "Tiny Curio",
+   "handle": null,
+   "url": null,
+   "opened": null,
+   "status": "待开",
+   "lang": "中文",
+   "note": null
+  },
+  {
+   "platform": "Plurk",
+   "display": "小奇闻",
+   "handle": "tinycurio",
+   "url": "https://www.plurk.com/tinycurio",
+   "opened": "2026-12-01",
+   "status": "已注册 · 待验证邮箱",
+   "lang": "中文",
+   "note": "邮箱验证待完成，尚未发帖"
+  },
+  {
+   "platform": "X",
+   "display": null,
+   "handle": null,
+   "url": null,
+   "opened": null,
+   "status": "已放弃",
+   "lang": "英文",
+   "note": "已放弃（注册要实时人脸扫描）"
+  }
+ ],
+ "calendar": [
+  {
+   "lang": "英文",
+   "no": "01",
+   "date": "2026-12-01",
+   "date_raw": "2026-12-01",
+   "topic": "科学：金星的一天比一年长",
+   "draft_id": "01-venus-day",
+   "note": "已在发",
+   "state": "已发",
+   "source": "https://science.nasa.gov/venus/venus-facts/",
+   "first_line": "A day on Venus lasts 243 Earth days — longer than a Venus year, which is only 225 Earth days.",
+   "chars": 137
+  },
+  {
+   "lang": "英文",
+   "no": "02",
+   "date": "2026-12-02",
+   "date_raw": "2026-12-02",
+   "topic": "自然：袋熊的立方粪便在肠内成形",
+   "draft_id": "02-wombat-cubes",
+   "note": null,
+   "state": "逾期未记录",
+   "source": "https://www.rsc.org/news/2021/january/wombat-research-that-s-not-to-be-sniffed-at",
+   "first_line": "Bare-nosed wombats form cube-shaped droppings in the last 17% of the intestine, not at the exit.",
+   "chars": 178
+  },
+  {
+   "lang": "英文",
+   "no": "03",
+   "date": "2026-12-03",
+   "date_raw": "2026-12-03",
+   "topic": "科学：格陵兰鲨的寿命估计",
+   "draft_id": "03-greenland-shark",
+   "note": null,
+   "state": "已发",
+   "source": "https://www.science.org/doi/10.1126/science.aaf1703",
+   "first_line": null,
+   "chars": 0
+  },
+  {
+   "lang": "英文",
+   "no": "04",
+   "date": "2026-12-04",
+   "date_raw": "2026-12-04",
+   "topic": "历史：英桑战争不超过 40 分钟",
+   "draft_id": "04-anglo-zanzibar-war",
+   "note": null,
+   "state": "已排期",
+   "source": "https://kids.britannica.com/scholars/article/Anglo-Zanzibar-War/624791",
+   "first_line": "The Anglo-Zanzibar War of 27 August 1896 lasted no longer than 40 minutes, making it the shortest war in recorded history.",
+   "chars": 193
+  },
+  {
+   "lang": "英文",
+   "no": "05",
+   "date": "2026-12-05",
+   "date_raw": "2026-12-05",
+   "topic": "语言：「robot」一词的来源",
+   "draft_id": "05-robot-etymology",
+   "note": null,
+   "state": "已排期",
+   "source": "https://www.merriam-webster.com/dictionary/robot",
+   "first_line": "The English word “robot” comes from Czech robota, “compulsory labor.",
+   "chars": 183
+  },
+  {
+   "lang": "英文",
+   "no": "06",
+   "date": "2026-12-06",
+   "date_raw": "2026-12-06",
+   "topic": "自然：缓步类在太空真空中存活",
+   "draft_id": "06-tardigrades-space",
+   "note": null,
+   "state": "已排期",
+   "source": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
+   "first_line": "In ESA’s 2007 Foton-M3 experiment, tardigrades (water bears) survived 12 days of exposure to space vacuum.",
+   "chars": 224
+  },
+  {
+   "lang": "英文",
+   "no": "07",
+   "date": "2026-12-07",
+   "date_raw": "2026-12-07",
+   "topic": "科学：香蕉是浆果，草莓不是",
+   "draft_id": "07-banana-berry",
+   "note": null,
+   "state": "已排期",
+   "source": "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
+   "first_line": "Botanically, a berry develops from one flower with a single ovary.",
+   "chars": 240
+  },
+  {
+   "lang": "英文",
+   "no": "08–14",
+   "date": null,
+   "date_raw": "2026-12-08 起",
+   "topic": "待写：须先核源的新英文短文",
+   "draft_id": null,
+   "note": null,
+   "state": "待写"
+  },
+  {
+   "lang": "中文",
+   "no": "中1",
+   "date": null,
+   "date_raw": null,
+   "topic": "语言史：「她」作为女性代词的提出",
+   "draft_id": "zh-01",
+   "note": null,
+   "state": "已成稿 · 待中文站开通",
+   "source": "https://www.chinanews.com.cn/cul/2020/07-04/9229200.shtml",
+   "first_line": "古代汉语里，并没有用作女性第三人称代词的「她」。",
+   "chars": 147
+  },
+  {
+   "lang": "中文",
+   "no": "中2",
+   "date": null,
+   "date_raw": null,
+   "topic": "科学：土星平均密度低于水",
+   "draft_id": "zh-02",
+   "note": null,
+   "state": "已成稿 · 待中文站开通",
+   "source": "https://science.nasa.gov/saturn/facts/",
+   "first_line": "土星是太阳系里唯一平均密度低于水的行星。",
+   "chars": 77
+  },
+  {
+   "lang": "中文",
+   "no": "中3",
+   "date": null,
+   "date_raw": null,
+   "topic": "自然：章鱼有三颗心脏",
+   "draft_id": "zh-03",
+   "note": null,
+   "state": "已成稿 · 待中文站开通",
+   "source": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+   "first_line": "章鱼有三颗心脏。",
+   "chars": 103
+  },
+  {
+   "lang": "中文",
+   "no": "中4",
+   "date": null,
+   "date_raw": null,
+   "topic": "科学：截至 2025 年 3 月土星已确认 274 颗卫星",
+   "draft_id": "zh-04",
+   "note": null,
+   "state": "已成稿 · 待中文站开通",
+   "source": "https://science.nasa.gov/saturn/facts/",
+   "first_line": "截至 2025 年 3 月，土星已确认拥有 274 颗卫星，比太阳系中其他任何行星都多。",
+   "chars": 97
+  }
+ ],
+ "drafts": [
+  {
+   "id": "zh-01",
+   "lang": "中文",
+   "no": "中1",
+   "title": "「她」作为女性第三人称代词的提出",
+   "topic": "语言 / 历史",
+   "first_line": "古代汉语里，并没有用作女性第三人称代词的「她」。",
+   "source": "https://www.chinanews.com.cn/cul/2020/07-04/9229200.shtml",
+   "chars": 147,
+   "mtime": 1796149461
+  },
+  {
+   "id": "zh-02",
+   "lang": "中文",
+   "no": "中2",
+   "title": "土星的平均密度低于水",
+   "topic": "科学",
+   "first_line": "土星是太阳系里唯一平均密度低于水的行星。",
+   "source": "https://science.nasa.gov/saturn/facts/",
+   "chars": 77,
+   "mtime": 1796149461
+  },
+  {
+   "id": "zh-03",
+   "lang": "中文",
+   "no": "中3",
+   "title": "章鱼有三颗心脏",
+   "topic": "自然",
+   "first_line": "章鱼有三颗心脏。",
+   "source": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+   "chars": 103,
+   "mtime": 1796149461
+  },
+  {
+   "id": "zh-04",
+   "lang": "中文",
+   "no": "中4",
+   "title": "土星已确认的卫星比其他行星都多",
+   "topic": "科学",
+   "first_line": "截至 2025 年 3 月，土星已确认拥有 274 颗卫星，比太阳系中其他任何行星都多。",
+   "source": "https://science.nasa.gov/saturn/facts/",
+   "chars": 97,
+   "mtime": 1796149461
+  },
+  {
+   "id": "01-venus-day",
+   "lang": "英文",
+   "no": "01",
+   "title": "A day on Venus is longer than a year",
+   "topic": "Science",
+   "first_line": "A day on Venus lasts 243 Earth days — longer than a Venus year, which is only 225 Earth days.",
+   "source": "https://science.nasa.gov/venus/venus-facts/",
+   "chars": 137,
+   "mtime": 1796149178
+  },
+  {
+   "id": "02-wombat-cubes",
+   "lang": "英文",
+   "no": "02",
+   "title": "Wombat droppings form as cubes in the gut",
+   "topic": "Nature",
+   "first_line": "Bare-nosed wombats form cube-shaped droppings in the last 17% of the intestine, not at the exit.",
+   "source": "https://www.rsc.org/news/2021/january/wombat-research-that-s-not-to-be-sniffed-at",
+   "chars": 178,
+   "mtime": 1796149178
+  },
+  {
+   "id": "03-greenland-shark",
+   "lang": "英文",
+   "no": "03",
+   "title": "Greenland shark age estimate (TikTok + Bluesky)",
+   "topic": null,
+   "first_line": null,
+   "source": "https://www.science.org/doi/10.1126/science.aaf1703",
+   "chars": 0,
+   "mtime": 1796294345
+  },
+  {
+   "id": "04-anglo-zanzibar-war",
+   "lang": "英文",
+   "no": "04",
+   "title": "The shortest recorded war, no longer than 40 minutes",
+   "topic": "History",
+   "first_line": "The Anglo-Zanzibar War of 27 August 1896 lasted no longer than 40 minutes, making it the shortest war in recorded history.",
+   "source": "https://kids.britannica.com/scholars/article/Anglo-Zanzibar-War/624791",
+   "chars": 193,
+   "mtime": 1796149178
+  },
+  {
+   "id": "05-robot-etymology",
+   "lang": "英文",
+   "no": "05",
+   "title": "Where the word “robot” comes from",
+   "topic": "Language",
+   "first_line": "The English word “robot” comes from Czech robota, “compulsory labor.",
+   "source": "https://www.merriam-webster.com/dictionary/robot",
+   "chars": 183,
+   "mtime": 1796149178
+  },
+  {
+   "id": "06-tardigrades-space",
+   "lang": "英文",
+   "no": "06",
+   "title": "Tardigrades survived space vacuum",
+   "topic": "Nature",
+   "first_line": "In ESA’s 2007 Foton-M3 experiment, tardigrades (water bears) survived 12 days of exposure to space vacuum.",
+   "source": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
+   "chars": 224,
+   "mtime": 1796149178
+  },
+  {
+   "id": "07-banana-berry",
+   "lang": "英文",
+   "no": "07",
+   "title": "Bananas are berries; strawberries are not",
+   "topic": "Science / language of botany",
+   "first_line": "Botanically, a berry develops from one flower with a single ovary.",
+   "source": "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
+   "chars": 240,
+   "mtime": 1796149178
+  }
+ ],
+ "published": [
+  {
+   "date": "2026-12-01",
+   "platform": "Bluesky",
+   "no": "01",
+   "first_line": "A day on Venus lasts 243 Earth days — longer than a Venus year, which is only 225 Earth days.",
+   "link": "https://bsky.app/profile/tinycurio.bsky.social/post/3n3mugvolbk2k",
+   "time": "2026-12-01 18:21（Europe/London）",
+   "state": "已发",
+   "source": "https://science.nasa.gov/venus/venus-facts/"
+  },
+  {
+   "date": "2026-12-03",
+   "platform": "TikTok",
+   "no": "03",
+   "first_line": "They couldn't count the rings — so they looked in its eyes.",
+   "link": "https://www.tiktok.com/@tinycurio5/video/7715025935115898134",
+   "time": "2026-12-03 10:41（Europe/London，Studio 显示）",
+   "state": "已发",
+   "source": "https://www.science.org/doi/10.1126/science.aaf1703"
+  },
+  {
+   "date": "2026-12-03",
+   "platform": "Bluesky",
+   "no": "03",
+   "first_line": "A 2016 Science study estimated one Greenland shark at 392 ± 120 years old, and called the species the longest-lived vertebrate known.",
+   "link": "https://bsky.app/profile/tinycurio.bsky.social/post/3n3r3xnh4222r",
+   "time": "2026-12-03 10:47（Europe/London；API createdAt 10:47:09Z）",
+   "state": "已发",
+   "source": "https://www.science.org/doi/10.1126/science.aaf1703"
+  },
+  {
+   "date": "2026-12-03",
+   "platform": "小红书",
+   "no": "—",
+   "first_line": null,
+   "link": "未发",
+   "time": null,
+   "state": "已发（待回填）",
+   "source": "—"
+  },
+  {
+   "date": "2026-12-03",
+   "platform": "Plurk",
+   "no": "—",
+   "first_line": null,
+   "link": "未发",
+   "time": null,
+   "state": "已发（待回填）",
+   "source": "—"
+  },
+  {
+   "date": "2026-12-03",
+   "platform": "X",
+   "no": "—",
+   "first_line": null,
+   "link": "未发",
+   "time": null,
+   "state": "已发（待回填）",
+   "source": "—"
+  }
+ ],
+ "metrics": {
+  "rows": [
+   {
+    "date": "2026-12-01",
+    "platform": "Bluesky",
+    "post": "01",
+    "values": {
+     "曝光/浏览": null,
+     "赞": "1",
+     "回复": "0",
+     "转发": "0",
+     "收藏": "0",
+     "引用": "0",
+     "关注净增（账号）": "账号现有关注者 2（12-03 10:47 公共 API）",
+     "警告或删除": "无"
+    }
+   },
+   {
+    "date": "2026-12-02",
+    "platform": "Bluesky",
+    "post": "02",
+    "values": {
+     "曝光/浏览": null,
+     "赞": "0",
+     "回复": "0",
+     "转发": "0",
+     "收藏": "0",
+     "引用": "0",
+     "关注净增（账号）": "账号现有关注者 2",
+     "警告或删除": "无"
+    }
+   }
+  ],
+  "fields": [
+   "曝光/浏览",
+   "赞",
+   "回复",
+   "转发",
+   "收藏",
+   "主页访问",
+   "关注净增",
+   "警告或删除"
+  ]
+ },
+ "goals": {
+  "follows": 15,
+  "stretch": 30,
+  "follows_now": null,
+  "violations_max": 0
+ },
+ "review": {
+  "done": false,
+  "next": "发布后第 7 日"
+ },
+ "events": [
+  {
+   "ts": "2026-12-01 18:17",
+   "msg": "已批准自动发帖"
+  },
+  {
+   "ts": "2026-12-01 18:25",
+   "msg": "mastodon.social 放弃注册：站规要求披露 AI，且不得只发 AI 内容"
+  },
+  {
+   "ts": "2026-12-01 18:33",
+   "msg": "Plurk 已注册，待验证邮箱，尚未发帖"
+  }
+ ],
+ "rules": [
+  "英文平台只发英文，中文平台只发中文，不做双语",
+  "每条必须带已核对的来源 URL",
+  "遇到手机、人脸、证件或付费：立刻停该站"
+ ],
+ "counts": {
+  "accounts_live": 2,
+  "accounts_total": 7,
+  "drafts_en": 7,
+  "drafts_zh": 4,
+  "published": 6,
+  "queued": 4,
+  "to_write": 1
+ }
+}

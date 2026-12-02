@@ -24,6 +24,10 @@
  "floating_gbp": 33.88,
  "log": [
   {
+   "time": "2026-12-02 08:20",
+   "text": "执行员记账：EXP-053 SPANKMAS 做多待触发（入场 $0.0000817、止损 $0.00006536、目标 $0.00011438、仓位 £16.10，风控 08:19:04Z 已批准；有效期至 2026-12-02T12:17:00Z；未成交）"
+  },
+  {
    "text": "复盘延展补记：EXP-051 Appix0 作废（首张快照跌破止损）与 EXP-052 RIP.BUFFETT gate VOID 补入 verdicts.voided（30 分钟期限均已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；无成交无亏损）",
    "time": "2026-12-02 07:25"
   },
@@ -204,12 +208,12 @@
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 07:41 轮次完成"
+   "status": "复盘 09:08 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "0812 轮 4 新币 2 候选"
+   "status": "0827 轮 1 新币 0 候选"
   },
   {
    "name": "看图员",
@@ -229,10 +233,31 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "无待记账"
+   "status": "1 单待触发"
   }
  ],
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "exp_id": "EXP-053",
+   "symbol": "SPANKMAS",
+   "direction": "long",
+   "mint": "GV4MKSGnQXPhwE7VtyqxrJYSb29VzgjqBjAVQj5uZgc8",
+   "pair": "4ZUHd59n47vP3wDJDJiydpNmcGGHFDXTa8DxxEZy9Nee",
+   "dex": "meteora",
+   "entry": 8.17e-05,
+   "stop": 6.536e-05,
+   "target": 0.00011438,
+   "time_stop_price": 8.987e-05,
+   "position_gbp": 16.1,
+   "qty": 258152,
+   "status": "pending_trigger",
+   "fee_model": "B",
+   "entry_volume_spike_x": null,
+   "valid_until": "2026-12-02T12:17:00Z",
+   "booked_at": "2026-12-02T08:20:15Z",
+   "round_id": "2026-12-02-0811"
+  }
+ ],
  "positions": [
   {
    "close": 240.42,
@@ -264,22 +289,22 @@
  "principal_gbp": 1000,
  "realised_gbp": 177.97,
  "sleeve": {
-  "last_round": "2026-12-02T08:12:12Z",
-  "last_round_candidates": 2,
-  "last_round_new": 4,
+  "last_round": "2026-12-02T08:27:02Z",
+  "last_round_candidates": 0,
+  "last_round_new": 1,
   "principal_gbp": 100,
   "trial": "4/5",
   "realised_gbp": 177.97,
   "daily_realised_gbp": 181.2,
   "daily_realised_date": "2026-12-01",
   "equity_gbp": 277.97,
-  "total_checked": 1012,
+  "total_checked": 1013,
   "total_filtered": 886,
   "total_candidates": 73,
-  "updated_at": "2026-12-02T07:27:40Z"
+  "updated_at": "2026-12-02T08:27:02Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-02T08:12:12Z",
+ "updated_at": "2026-12-02T08:27:02Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

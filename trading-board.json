@@ -217,7 +217,7 @@
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "0912 轮 4 新币 0 候选"
+   "status": "0927 轮 1 新币 0 候选"
   },
   {
    "name": "看图员",
@@ -293,22 +293,22 @@
  "principal_gbp": 1000,
  "realised_gbp": 177.97,
  "sleeve": {
-  "last_round": "2026-12-02T09:12:23Z",
+  "last_round": "2026-12-02T09:27:09Z",
   "last_round_candidates": 0,
-  "last_round_new": 4,
+  "last_round_new": 1,
   "principal_gbp": 100,
   "trial": "4/5",
   "realised_gbp": 177.97,
   "daily_realised_gbp": 181.2,
   "daily_realised_date": "2026-12-01",
   "equity_gbp": 277.97,
-  "total_checked": 1017,
-  "total_filtered": 890,
+  "total_checked": 1018,
+  "total_filtered": 891,
   "total_candidates": 73,
-  "updated_at": "2026-12-02T09:12:23Z"
+  "updated_at": "2026-12-02T09:27:09Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-02T09:12:23Z",
+ "updated_at": "2026-12-02T09:27:09Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

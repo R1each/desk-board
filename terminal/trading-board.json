@@ -1,4 +1,663 @@
 {
+ "closed_positions": [
+  {
+   "booked_at": "2026-11-28T05:28:11Z",
+   "direction": "long",
+   "entry": 0.0007356,
+   "entry_time": "2026-11-28T03:15:27Z",
+   "exit_price": 0.0006233,
+   "exit_reason": "60-min time stop (T0+60 gain -15.27% < +10%)",
+   "exit_source": "GeckoTerminal 1-min bar 04:15 close (reconstructed; evaluation missed in real time, booked late — see report)",
+   "exit_time": "2026-11-28T04:15:27Z",
+   "exp_id": "EXP-004",
+   "max_hold_until": "2026-11-28T07:15:27Z",
+   "name": "Memeball",
+   "pair": "Br6X4CcmyiJ3Sfi5p66Arx5P1euPQrG9wGt7RknjLq83",
+   "position_gbp": 4.47,
+   "realised_gbp": -1.82,
+   "size": 7370,
+   "stop": 0.00058328,
+   "symbol": "Memeball",
+   "target": 0.00102074,
+   "time_stop_at": "2026-11-28T04:15:27Z",
+   "time_stop_threshold": 0.0008092,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-11-29T16:57:31Z",
+   "cost_basis_gbp": 6.01,
+   "cost_basis_note": "cost = 13,334 x $0.0005463 x 1.08 / 1.31 (fill price, EXP-004 precedent); booked position_gbp 5.69 was draft-entry cost — see report review finding 1",
+   "direction": "long",
+   "entry": 0.0005463,
+   "entry_time": "2026-11-29T15:26:32Z",
+   "entry_volume_spike_x": 5.53,
+   "exit_price": 0.0005079,
+   "exit_reason": "60-min time stop (T0+60 gain -7.03% < +10%)",
+   "exit_source": "DexScreener pumpswap snapshot 16:27:27Z $0.0005079 (pending_watch condition time_stop, first snapshot after T0+60 16:26:32Z); corroborated by 16:26 1-min bar close $0.00050445 (GeckoTerminal), 16:29 $0.0005121, 16:32 $0.0005125, 16:37 $0.0005037, 16:39 $0.0005037 — all below threshold $0.00060093",
+   "exit_time": "2026-11-29T16:27:27Z",
+   "exp_id": "EXP-011",
+   "fee_model": "B",
+   "max_hold_until": "2026-11-29T19:26:32Z",
+   "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
+   "name": "The Wizarding World",
+   "pair": "pJxgZmuDyERjCvi1eTNfKCyHHmnnpGwuTLqTf63p6oa",
+   "position_gbp": 5.69,
+   "realised_gbp": -1.41,
+   "size": 13334,
+   "stop": 0.00041384,
+   "symbol": "WW",
+   "target": 0.00072422,
+   "time_stop_at": "2026-11-29T16:26:32Z",
+   "time_stop_threshold": 0.00060093,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-01T01:03:53Z",
+   "booked_close_at": "2026-12-01T01:27:07Z",
+   "direction": "long",
+   "entry": 0.0001146,
+   "entry_time": "2026-12-01T01:03:22Z",
+   "exit_price": 0.0001795,
+   "exit_reason": "target reached (snapshot $0.0001795 >= target $0.00016044, +56.6%)",
+   "exit_time": "2026-12-01T01:27:07Z",
+   "exp_id": "EXP-029",
+   "funding": "total equity cash (exceeds sleeve equity GBP 96.77, no cap under new rules)",
+   "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+   "name": "LarpMogSlopMaxx",
+   "pair": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
+   "position_gbp": 300,
+   "realised_gbp": 169.9,
+   "size": 3429319,
+   "stop": 9.168e-05,
+   "strategy": "sleeve-new-rules",
+   "symbol": "LMSM",
+   "target": 0.00016044,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-01T03:13:18Z",
+   "booked_close_at": "2026-12-01T03:44:15Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.0001026,
+   "entry_time": "2026-12-01T03:13:18Z",
+   "exit_price": 0.0001353,
+   "exit_reason": "target reached (snapshot $0.0001353 >= target $0.000131306, +31.9%)",
+   "exit_time": "2026-12-01T03:44:15Z",
+   "exp_id": "EXP-032",
+   "fill_note": "filled at snapshot $0.0001026, +9.4% vs planned entry $0.00009379; below void line $0.000103169",
+   "mint": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+   "name": "Elon Boca",
+   "pair": "EsE6R8gxsyy2wzqh25uusdW2BKjwCrEk7AGmiergtEHm",
+   "planned_entry": 9.379e-05,
+   "position_gbp": 15.44,
+   "realised_gbp": 4.92,
+   "size": 197131,
+   "stop": 7.5032e-05,
+   "strategy": "sleeve-new-rules",
+   "symbol": "ELBOCA",
+   "target": 0.000131306,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-01T19:44:00Z",
+   "booked_close_at": "2026-12-01T20:45:27Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.000114,
+   "entry_time": "2026-12-01T19:22:28Z",
+   "entry_volume_spike_x": 24.0,
+   "exit_price": 0.000162,
+   "exit_reason": "target reached (snapshot $0.0001620 >= target $0.0001575, +42.11%)",
+   "exit_source": "DexScreener pumpswap snapshot 20:42:20Z $0.0001620 (confirmed by 20:41 snapshot $0.0001597, both >= target; 20:33 snapshot $0.0001574 just below target)",
+   "exit_time": "2026-12-01T20:42:20Z",
+   "exp_id": "EXP-040",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book snapshot 19:22:28Z $0.000114, +1.33% vs planned entry $0.0001125; below void line $0.00012375; review-booked 19:40 round",
+   "max_hold_until": "2026-12-01T23:22:28Z",
+   "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
+   "name": "Ant Survival Theory",
+   "pair": "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs",
+   "position_gbp": 15.73,
+   "realised_gbp": 6.62,
+   "size": 180757,
+   "stop": 9e-05,
+   "strategy": "sleeve-new-rules",
+   "symbol": "AST",
+   "target": 0.0001575,
+   "time_stop_at": "2026-12-01T20:22:28Z",
+   "time_stop_threshold": 0.00012375,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-02T05:29:48Z",
+   "dex": "raydium",
+   "direction": "long",
+   "entry": 0.09411,
+   "entry_time": "2026-12-01T22:29:26Z",
+   "entry_volume_spike_x": 1.13,
+   "exit_price": 0.0929,
+   "exit_reason": "60-min time stop (T0+60 gain -1.29% < +10%)",
+   "exit_source": "DexScreener raydium snapshot 23:29:36Z $0.0929 (first snapshot at/after T0+60 23:29:26Z); corroborated by 23:24:35Z $0.09279 and 23:35:42Z $0.09305 — all below threshold $0.10351",
+   "exit_time": "2026-12-01T23:29:36Z",
+   "exp_id": "EXP-044",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book trigger snapshot 22:29:26Z $0.09411 (+0.01% vs planned entry $0.0941; below void line $0.10351); review-booked 05:25Z — executor never booked the fill (fill_by 22:59:26Z expired ~6.5h earlier, 9 scan rounds escalated)",
+   "max_hold_until": "2026-12-02T02:29:26Z",
+   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "name": "USELESS",
+   "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+   "position_gbp": 18.33,
+   "realised_gbp": -0.24,
+   "size": 255.18,
+   "stop": 0.07528,
+   "strategy": "sleeve-new-rules",
+   "symbol": "USELESS",
+   "target": 0.13174,
+   "time_stop_at": "2026-12-01T23:29:26Z",
+   "time_stop_threshold": 0.10351,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-02T14:54:58Z",
+   "dex": "pumpswap",
+   "direction": "short",
+   "entry": 9.185e-05,
+   "entry_time": "2026-12-02T14:31:58Z",
+   "entry_volume_spike_x": 24.0,
+   "exit_price": 0.0001243,
+   "exit_reason": "stop-loss (snapshot 14:36:03Z $0.0001243 >= stop $0.000119964, +3.61% above stop; hard-stop rule: gap booked at first snapshot price)",
+   "exit_source": "DexScreener pumpswap snapshot 14:36:03Z $0.0001243 (first snapshot >= stop after fill); price later fell to $0.00005312 at 14:45:59Z (below target $0.000059982) - whipsaw stop-out, for post-trade review",
+   "exit_time": "2026-12-02T14:36:03Z",
+   "exp_id": "EXP-056",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book trigger snapshot 14:31:58Z $0.00009185 (-8.12% vs planned entry $0.00009997; above void line $0.000089973; review-booked per rule 2(a) - trigger determined 14:31:58Z, corroborated by 14:33:04Z $0.00009881 and 14:33:59Z $0.00009583; executor had not booked fill)",
+   "max_hold_until": "2026-12-02T18:31:58Z",
+   "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
+   "name": "SIE",
+   "pair": "DyNgWi2op3gLxzLaKS6s8VXzWAp1vxYkHy3Pfcr2WZya",
+   "planned_entry": 9.997e-05,
+   "position_gbp": 14.68,
+   "realised_gbp": -4.77,
+   "size": 192369,
+   "stop": 0.000119964,
+   "strategy": "sleeve-new-rules",
+   "symbol": "SIE",
+   "target": 5.9982e-05,
+   "time_stop_at": "2026-12-02T15:31:58Z",
+   "time_stop_threshold": 8.9973e-05,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-02T18:48:15Z",
+   "booked_close_at": "2026-12-02T19:17:27Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.0004093,
+   "entry_time": "2026-12-02T18:40:16Z",
+   "entry_volume_spike_x": 24.0,
+   "exit_price": 0.0005491,
+   "exit_reason": "target reached (snapshot $0.0005491 >= target $0.00053046, +34.16%)",
+   "exit_source": "DexScreener pumpswap snapshot 18:54:21Z $0.0005491 (first snapshot >= target after fill; corroborated by 18:55:18Z $0.0005891; price later fell back below target — paper close booked at first-hit price per rule 2(e))",
+   "exit_time": "2026-12-02T18:54:21Z",
+   "exp_id": "EXP-061",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book snapshot 18:40:16Z $0.0004093 (+8.02% vs planned entry $0.0003789; below void line $0.00041679; review-booked per rule 2(a))",
+   "max_hold_until": "2026-12-02T22:40:16Z",
+   "mint": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
+   "name": "Speed Inu",
+   "pair": "77AMotjiZ3FRKLofQqU84tnJqhhzaruF4aWjWRWJ94Fi",
+   "planned_entry": 0.0003789,
+   "position_gbp": 15.82,
+   "realised_gbp": 5.4,
+   "size": 50633,
+   "stop": 0.00030312,
+   "strategy": "sleeve-new-rules",
+   "symbol": "SI",
+   "target": 0.00053046,
+   "time_stop_at": "2026-12-02T19:40:16Z",
+   "time_stop_threshold": 0.00041679,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-02T18:48:15Z",
+   "booked_close_at": "2026-12-02T19:17:27Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.000175,
+   "entry_time": "2026-12-02T18:40:16Z",
+   "entry_volume_spike_x": 8.69,
+   "exit_price": 0.0002366,
+   "exit_reason": "target reached (snapshot $0.0002366 >= target $0.00023492, +35.20%)",
+   "exit_source": "DexScreener pumpswap snapshot 19:08:23Z $0.0002366 (first snapshot >= target $0.00023492; corroborated by 19:11:30Z $0.0002575)",
+   "exit_time": "2026-12-02T19:08:23Z",
+   "exp_id": "EXP-062",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book snapshot 18:40:16Z $0.000175 (+4.29% vs planned entry $0.0001678; below void line $0.00018458; review-booked per rule 2(a))",
+   "max_hold_until": "2026-12-02T22:40:16Z",
+   "mint": "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump",
+   "name": "Presspad",
+   "pair": "3Y28SnosAgryh7p8gdGjYxthc1FqeBLK6DMFY2TgZK5f",
+   "planned_entry": 0.0001678,
+   "position_gbp": 15.82,
+   "realised_gbp": 5.57,
+   "size": 118424,
+   "stop": 0.00013424,
+   "strategy": "sleeve-new-rules",
+   "symbol": "PRESS",
+   "target": 0.00023492,
+   "time_stop_at": "2026-12-02T19:40:16Z",
+   "time_stop_threshold": 0.00018458,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-02T21:16:53Z",
+   "booked_close_at": "2026-12-02T22:15:40Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 9.886e-05,
+   "entry_time": "2026-12-02T21:11:05Z",
+   "entry_volume_spike_x": 24.0,
+   "exit_price": 0.0001312,
+   "exit_reason": "target reached (snapshot $0.0001312 >= target $0.000130858, +32.71%)",
+   "exit_source": "DexScreener pumpswap snapshot 22:04:12Z $0.0001312 (pending_watch CLOSE_DETERMINED, first snapshot >= target after fill; corroborated by 22:05:12Z $0.0001319, 22:06:13Z $0.000132, 22:11:12Z $0.0001355, 22:12:16Z $0.0001358; 60-min time stop 22:11:05Z not triggered, price then ~$0.0001351, +36.7% > +10% threshold)",
+   "exit_time": "2026-12-02T22:04:12Z",
+   "exp_id": "EXP-065",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book trigger snapshot ~21:11:05Z $0.00009886 (+5.77% vs planned entry $0.00009347; below void line $0.000102817; above stop $0.000074776; review-booked per rule 2(a); corroborated by 21:11:49Z $0.00009912 and 21:14:46Z $0.0001020, still below void line; fill_by 21:41:05Z not yet reached, not a ledger drop)",
+   "max_hold_until": "2026-12-03T01:11:05Z",
+   "mint": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
+   "name": "MUSKDI",
+   "pair": "7AUVgfz82AVbDBnWCnXi5JYsSgFUcRVKautNkBVReidq",
+   "planned_entry": 9.347e-05,
+   "position_gbp": 16.45,
+   "realised_gbp": 5.38,
+   "size": 230550,
+   "stop": 7.4776e-05,
+   "strategy": "sleeve-new-rules",
+   "symbol": "MUSKDI",
+   "target": 0.000130858,
+   "time_stop_at": "2026-12-02T22:11:05Z",
+   "time_stop_threshold": 0.000102817,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-03T05:35:27Z",
+   "booked_close_at": "2026-12-03T05:43:33Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.0004497,
+   "entry_time": "2026-12-03T05:28:18Z",
+   "entry_volume_spike_x": 20.67,
+   "exit_price": 0.0006956,
+   "exit_reason": "target reached (snapshot $0.0006956 >= target $0.00061824, +54.68%)",
+   "exit_source": "DexScreener pumpswap snapshot 05:35:41Z $0.0006956 (first snapshot >= target after fill; pending_watch CLOSE_DETERMINED 05:35:41Z; corroborated by 05:36:31Z $0.0007136, 05:38:31Z $0.0007653, 05:39:22Z $0.0008331, 05:40:28Z $0.0008178, 05:41:20Z $0.0007012 and review independent snapshot $0.0007012 - all above target; price peaked $0.0008331 +85.26% at 05:39:22Z before pulling back, first-hit close per rule 2(e))",
+   "exit_time": "2026-12-03T05:35:41Z",
+   "exp_id": "EXP-078",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book snapshot 05:28:18Z $0.0004497 (+1.83% vs planned entry $0.0004416; below void line $0.00048576; corroborated by executor snapshots 05:31:08Z $0.0005920 and 05:32:22Z $0.0006096, both above entry; fill_by 05:58:18Z not reached)",
+   "max_hold_until": "2026-12-03T09:28:18Z",
+   "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+   "name": "PQC",
+   "pair": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+   "planned_entry": 0.0004416,
+   "position_gbp": 16.77,
+   "realised_gbp": 9.17,
+   "size": 48852,
+   "stop": 0.00035328,
+   "strategy": "sleeve-new-rules",
+   "symbol": "PQC",
+   "target": 0.00061824,
+   "time_stop_at": "2026-12-03T06:28:18Z",
+   "time_stop_threshold": 0.00049467,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-03T05:44:42Z",
+   "booked_close_at": "2026-12-03T09:13:59Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.0001204,
+   "entry_time": "2026-12-03T05:42:17Z",
+   "entry_volume_spike_x": 12.29,
+   "exit_price": 0.0001666,
+   "exit_reason": "target reached (snapshot $0.0001666 >= target $0.00016646, +38.37%)",
+   "exit_source": "DexScreener pumpswap snapshot 08:46:25Z $0.0001666 (pending_watch condition target_hit, first snapshot >= target; prior watch 08:44:19Z $0.0001661 just below target); corroborated by GeckoTerminal 08:51-09:00 1-min bar closes $0.00016801-$0.00016990, all >= target; review-booked per rule 2(e), executor CLOSE_DETERMINED 08:46:25Z unbooked, 30-min deadline 09:16:25Z not reached, no dropped count",
+   "exit_time": "2026-12-03T08:46:25Z",
+   "exp_id": "EXP-077",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book trigger snapshot 05:42:17Z $0.0001204 (+1.26% vs planned entry $0.0001189; below void line $0.00013079; above stop $0.00009512; review-booked per rule 2(a) - trigger determined 05:42:17Z; prior post-book snapshots 05:28:18Z $0.0001182, 05:33:28Z $0.0001161, 05:38:31Z $0.0001168 all below entry; review independent snapshot 05:44:02Z $0.0001175 below entry but above stop, fill stands at trigger snapshot price per rule; fill_by 06:12:17Z not reached)",
+   "max_hold_until": "2026-12-03T09:42:17Z",
+   "mint": "GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump",
+   "name": "Epstein Files",
+   "pair": "BPWKN3UFhjHoTQsXRexFP5cbN72eQeSzqp49eqoK5TSe",
+   "planned_entry": 0.0001189,
+   "position_gbp": 16.77,
+   "post_close_note": "price held ~$0.00017 to 08:58:28Z then collapsed: 09:06:58Z $0.00006234 (below stop), 09:11:05Z $0.00004418 (-63.3% vs entry, liq $13,430.84); exit at first target touch was not too early - per-trade review due (strategist/executor/risk)",
+   "realised_gbp": 6.44,
+   "size": 182464,
+   "stop": 9.512e-05,
+   "strategy": "sleeve-new-rules",
+   "symbol": "Epstein Files",
+   "target": 0.00016646,
+   "time_stop_at": "2026-12-03T06:42:17Z",
+   "time_stop_status": "passed — 06:42:35Z snapshot $0.0001333 (+10.71% >= +10% threshold $0.00013244); corroborated pending_watch 06:43:23Z $0.0001331 and GeckoTerminal 06:42 1-min bar close $0.00013514 (+12.24%); 06:42 bar low $0.00013263 only $0.00000019 above threshold — near miss, hold to max_hold 09:42:17Z; resolved by 0640 review round, corroborated by 0740 review round (DexScreener ~07:41Z $0.0001463, +21.5%)",
+   "time_stop_threshold": 0.00013244,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-11-24T21:26:00Z",
+   "booked_close_at": "2026-12-03T17:37:38Z",
+   "direction": "long",
+   "entry": 224.0,
+   "entry_time": "2026-11-24T14:30:00Z",
+   "exit_price": 256.01,
+   "exit_reason": "target exceeded — user delegated decision (你决定 17:36), close at market near $256.01 (+14.29% vs entry, +$12.41 above target $243.60)",
+   "exit_source": "Finnhub latest price as of 2026-12-03 12:34:01 EST $256.01 (snapshot 17:34:50 UTC: open $251.27, high $258.06, low $250.82, prev close $256.05)",
+   "exit_time": "2026-12-03T17:34:01Z",
+   "name": "SharkNinja",
+   "position_gbp": 341.98,
+   "realised_gbp": 48.87,
+   "size": 2,
+   "stop": 212,
+   "strategy": "main",
+   "symbol": "SN",
+   "target": 243.6,
+   "unit": "shares"
+  },
+  {
+   "booked_at": "2026-12-03T19:17:25Z",
+   "direction": "long",
+   "entry": 0.0001071,
+   "entry_time": "2026-12-03T18:36:13Z",
+   "entry_volume_spike_x": 9.71,
+   "exit_price": 0.0001512,
+   "exit_reason": "target hit (first target-touch snapshot 19:08:08Z $0.0001512, +41.18% vs entry)",
+   "exit_source": "pending_watch.jsonl target_hit 19:08:08Z $0.0001512 + 19:09:09Z $0.0001517 + 19:10:08Z $0.0001721 cross-confirmed; post-exit rug to $0.000001482 at 19:11:09Z (review independent DexScreener snapshots 19:11:17Z $0.000001482 / 19:12:13Z $0.000003697)",
+   "exit_time": "2026-12-03T19:08:08Z",
+   "exp_id": "EXP-086",
+   "fee_model": "B",
+   "max_hold_until": "2026-12-03T22:36:13Z",
+   "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump",
+   "name": "QFUD",
+   "pair": "J6ZBShhHTMwd7mMiA8CQGso4dJputFnHYY5ayUKSqt3a",
+   "position_gbp": 17.97,
+   "realised_gbp": 7.4,
+   "size": 219826,
+   "stop": 8.424e-05,
+   "symbol": "QFUD",
+   "target": 0.00014742,
+   "time_stop_at": "2026-12-03T19:36:13Z",
+   "time_stop_threshold": 0.00011781,
+   "unit": "tokens"
+  },
+  {
+   "backfill_note": "backfilled by 07:30 summary 2026-12-05 (0710 review finding 5: exit was in log + verdicts.passed but missing from closed_positions); post_close window long past, no post_close watch started",
+   "booked_at": "2026-12-03T20:32:31Z",
+   "booked_close_at": "2026-12-03T20:48:38Z",
+   "dex": "pumpswap",
+   "direction": "short",
+   "entry": 0.0001042,
+   "entry_time": "2026-12-03T20:28:22Z",
+   "entry_volume_spike_x": 22.84,
+   "exit_price": 0.000157,
+   "exit_reason": "stop hit (first snapshot 20:35:14Z $0.000157 >= stop $0.00013464, +50.67% vs entry; hold 6m52s)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 20:35:14Z $0.000157 (stop_hit, liquidity $26,607.59); price later peaked $0.0002193 — first-touch close saved ~£5.92",
+   "exit_time": "2026-12-03T20:35:14Z",
+   "exp_id": "EXP-090",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book snapshot 20:28:22Z $0.0001042 (-7.13% vs planned entry $0.0001122; above void line $0.00010098; below stop $0.00013464; executor-booked)",
+   "max_hold_until": "2026-12-04T00:28:22Z",
+   "mint": "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump",
+   "name": "PQC",
+   "pair": "4Xq9AUAdWH6WC3dKmBvoa7mHWMxmgxPWGxktKaMWdaZo",
+   "planned_entry": 0.0001122,
+   "position_gbp": 16.5,
+   "realised_gbp": -8.36,
+   "size": 207435,
+   "stop": 0.00013464,
+   "strategy": "sleeve-new-rules",
+   "symbol": "PQC",
+   "target": 6.732e-05,
+   "time_stop_at": "2026-12-03T21:28:22Z",
+   "time_stop_threshold": 0.00010098,
+   "unit": "tokens"
+  },
+  {
+   "backfill_note": "backfilled by 07:30 summary 2026-12-05 (0710 review finding 5: exit was in log + verdicts.passed but missing from closed_positions); post_close window long past, no post_close watch started",
+   "booked_at": "2026-12-03T20:32:31Z",
+   "booked_close_at": "2026-12-03T20:48:38Z",
+   "dex": "pumpswap",
+   "direction": "short",
+   "entry": 0.0001929,
+   "entry_time": "2026-12-03T20:29:36Z",
+   "entry_volume_spike_x": 17.71,
+   "exit_price": 0.0001034,
+   "exit_reason": "target hit (first snapshot 20:35:14Z $0.0001034 <= target $0.0001170, -46.40% vs entry; hold 5m38s)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 20:35:14Z $0.0001034 (target_hit, liquidity $21,491.56); price later rebounded to ~$0.0001398 (~20:41:40Z) — first-touch close gained ~£3.12",
+   "exit_time": "2026-12-03T20:35:14Z",
+   "exp_id": "EXP-091",
+   "fee_model": "B",
+   "fill_note": "filled at first post-book snapshot 20:29:36Z $0.0001929 (-1.08% vs planned entry $0.0001950; above void line $0.0001755; below stop $0.0002340; executor-booked; trigger snapshot 44s after signal cutoff 20:28:52Z, see report)",
+   "max_hold_until": "2026-12-04T00:29:36Z",
+   "mint": "FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump",
+   "name": "Qlaudia",
+   "pair": "9d3msSjedf889AHoeYy8AuTGhG3YTYNaPPNbNJ5t9a3q",
+   "planned_entry": 0.000195,
+   "position_gbp": 16.5,
+   "realised_gbp": 7.66,
+   "size": 112058,
+   "stop": 0.000234,
+   "strategy": "sleeve-new-rules",
+   "symbol": "Qlaudia",
+   "target": 0.000117,
+   "time_stop_at": "2026-12-03T21:29:36Z",
+   "time_stop_threshold": 0.0001755,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-03T22:18:04Z",
+   "direction": "long",
+   "entry": 0.0001145,
+   "entry_time": "2026-12-03T21:40:28Z",
+   "exit_price": 0.00015428,
+   "exit_reason": "target hit (first touch inside 22:00Z 1-min bar; GeckoTerminal reconstructed)",
+   "exit_source": "GeckoTerminal 1-min bar 22:00Z close $0.00015428 (reconstructed; pending_watch missed the touch — board positions had no EXP-094 row)",
+   "exit_time": "2026-12-03T22:00:00Z",
+   "exp_id": "EXP-094",
+   "max_hold_until": "2026-12-04T01:40:28Z",
+   "name": "JH-Hearing",
+   "pair": "GM9bmovRWTHxFqqFocsu8LHAHdNhf3qseAowfb5oEPbK",
+   "position_gbp": 18.06,
+   "realised_gbp": 6.27,
+   "size": 206624,
+   "stop": 8.624e-05,
+   "symbol": "JH-Hearing",
+   "target": 0.00015092,
+   "time_stop_at": "2026-12-03T22:40:28Z",
+   "time_stop_threshold": 0.00012595,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-04T00:27:00Z",
+   "direction": "long",
+   "entry": 0.0003828,
+   "entry_time": "2026-12-03T23:49:33Z",
+   "entry_volume_spike_x": 24.0,
+   "exit_price": 0.0003476,
+   "exit_reason": "stop hit (first touch inside 23:58Z 1-min bar; GeckoTerminal reconstructed)",
+   "exit_source": "GeckoTerminal 1-min bar 23:58Z close $0.0003476 (reconstructed; pending_watch missed the touch — board positions had no EXP-095 row; watch CLOSE_DETERMINED 00:21:35Z $0.0002504 was a late catch after the provisional-fill patch went live; review independent DexScreener snapshots ~00:11Z $0.0002166 / ~00:15Z $0.0002449 still below stop)",
+   "exit_time": "2026-12-03T23:58:00Z",
+   "exp_id": "EXP-095",
+   "fee_model": "B",
+   "max_hold_until": "2026-12-04T03:49:33Z",
+   "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+   "name": "Quantumless Coin",
+   "pair": "CSsFFGCZCEGyjpsgvrcMWrnLus1hd1iC31621s4jzJDb",
+   "position_gbp": 18.41,
+   "realised_gbp": -1.69,
+   "size": 63002,
+   "stop": 0.000292,
+   "symbol": "QLESS",
+   "target": 0.000511,
+   "time_stop_at": "2026-12-04T00:49:33Z",
+   "time_stop_threshold": 0.0004015,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-04T02:52:58Z",
+   "direction": "long",
+   "entry": 0.00011,
+   "entry_time": "2026-12-04T02:26:39Z",
+   "entry_volume_spike_x": 23.73,
+   "exit_price": 0.0001446,
+   "exit_reason": "target hit (first touch 02:51:38Z snapshot $0.0001446; prior position snapshot 02:49:28Z $0.0001383 below target; stop $0.00008 never touched)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 02:51:38Z $0.0001446; review independent snapshots ~02:47:48Z $0.0001395 / ~02:48:21Z $0.0001356 / ~02:51Z $0.0001446 corroborate approach to target",
+   "exit_time": "2026-12-04T02:51:38Z",
+   "exp_id": "EXP-099",
+   "fee_model": "B",
+   "max_hold_until": "2026-12-04T06:26:39Z",
+   "mint": "xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump",
+   "name": "Elon Reigns Again",
+   "pair": "Abu8B7ZGGka9gCEVo1cdNEYX3T9WmMCF6Qzyo2m4sQ9h",
+   "position_gbp": 18.3,
+   "realised_gbp": 5.76,
+   "size": 217936,
+   "stop": 8e-05,
+   "symbol": "Tesla Throne",
+   "target": 0.00014,
+   "time_stop_at": "2026-12-04T03:26:39Z",
+   "time_stop_threshold": 0.00011,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-04T02:48:49Z",
+   "direction": "long",
+   "entry": 0.0005043,
+   "entry_time": "2026-12-04T02:30:37Z",
+   "entry_volume_spike_x": 24.0,
+   "exit_price": 0.000256,
+   "exit_reason": "stop hit (first touch 02:38:31Z snapshot $0.000256; prior position snapshot 02:36:35Z $0.0005344 above stop; target $0.0006734 never touched)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 02:38:31Z $0.000256 (stop_hit); review independent snapshot ~02:41Z $0.000001506 post-close corroborates collapse",
+   "exit_time": "2026-12-04T02:38:31Z",
+   "exp_id": "EXP-100",
+   "fee_model": "B",
+   "max_hold_until": "2026-12-04T06:30:37Z",
+   "mint": "6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump",
+   "name": "QBIT",
+   "pair": "5iDjeEDMzvwVXczoQjx8MLE1JT99ZSrkAL4HYYuKpZnr",
+   "position_gbp": 18.3,
+   "realised_gbp": -9.01,
+   "size": 47537,
+   "stop": 0.0003848,
+   "symbol": "QBIT",
+   "target": 0.0006734,
+   "time_stop_at": "2026-12-04T03:30:37Z",
+   "time_stop_threshold": 0.0005291,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-04T09:17:02Z",
+   "direction": "long",
+   "entry": 3.04,
+   "entry_time": "2026-12-04T07:51:32Z",
+   "entry_volume_spike_x": 3.49,
+   "exit_price": 3.022,
+   "exit_reason": "60-min time stop (T0+60 gain -0.59% < +10%)",
+   "exit_source": "DexScreener pumpswap snapshot 08:51:39Z $3.022 (pending_watch condition time_stop; review independent snapshot ~09:11Z $3.037 in band)",
+   "exit_time": "2026-12-04T08:51:39Z",
+   "exp_id": "EXP-107",
+   "max_hold_until": "2026-12-04T11:51:32Z",
+   "mint": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump",
+   "name": "American Crypto Reserve",
+   "pair": "SHB3w9fXd6b1xpu17iuJg66BLxEcpRqX9WeXuvXwVxq",
+   "position_gbp": 20.64,
+   "realised_gbp": -0.12,
+   "size": 8.89,
+   "stop": 2.4248,
+   "symbol": "ACR",
+   "target": 4.2434,
+   "time_stop_at": "2026-12-04T08:51:32Z",
+   "time_stop_threshold": 3.3341,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-04T16:48:38Z",
+   "direction": "long",
+   "entry": 0.6082,
+   "entry_time": "2026-12-04T15:37:35Z",
+   "entry_volume_spike_x": 0.63,
+   "exit_price": 0.6236,
+   "exit_reason": "60-min time stop (T0+60 gain +2.53% < +10%)",
+   "exit_source": "DexScreener pumpswap snapshot 16:37:37Z $0.6236 (pending_watch condition time_stop; review independent snapshot ~16:41Z $0.6253 in band; GeckoTerminal 1-min bars 16:05-16:45 max high $0.6282, threshold never touched)",
+   "exit_time": "2026-12-04T16:37:37Z",
+   "exp_id": "EXP-110",
+   "fee_model": "B",
+   "max_hold_until": "2026-12-04T19:37:35Z",
+   "mint": "13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump",
+   "name": "PROJECT VIDA",
+   "pair": "GhDZwoGGFveRbwbJtAWBNj3n4bPtXi3gAFyUqz5bx3Uc",
+   "position_gbp": 20.63,
+   "realised_gbp": 0.52,
+   "size": 44.44,
+   "stop": 0.48416,
+   "symbol": "VIDA",
+   "target": 0.84728,
+   "time_stop_at": "2026-12-04T16:37:35Z",
+   "time_stop_threshold": 0.66572,
+   "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-11-24T21:26:00Z",
+   "booked_close_at": "2026-12-04T23:31:38Z",
+   "direction": "long",
+   "entry": 150.9,
+   "entry_time": "2026-11-24T14:30:00Z",
+   "exit_price": 139.5,
+   "exit_reason": "hard stop hit intraday — low $136.51 < stop $139.50, exit at stop $139.50 (first touch = stop price); close $138.81 also below stop",
+   "exit_source": "Finnhub 16:00 EST close 2026-12-04 $138.81 (open $140.05, high $141.18, low $136.51, prev close $150.57, -7.81%); stockanalysis/MarketBeat/Fool agree $138.81",
+   "exit_time": "2026-12-04T21:00:00Z",
+   "name": "Nvidia",
+   "position_gbp": 230.38,
+   "realised_gbp": -17.4,
+   "size": 2,
+   "stop": 139.5,
+   "strategy": "main",
+   "symbol": "NVDA",
+   "target": 168,
+   "unit": "shares"
+  },
+  {
+   "booked_at": "2026-12-05T06:26:24Z",
+   "booked_close_at": "2026-12-05T07:24:02Z",
+   "direction": "long",
+   "entry": 0.0001115,
+   "entry_time": "2026-12-05T06:27:08Z",
+   "entry_volume_spike_x": 9.22,
+   "exit_price": 8.553e-05,
+   "exit_reason": "stop-loss hit — first position snapshot 06:48:53Z $0.00008553 crossed stop $0.00008592 (pending_watch CLOSE_DETERMINED); target $0.00015036 untouched; hold 21m45s",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-05T06:48:53Z; prior position snapshot 06:44:14Z $0.00009345 above stop",
+   "exit_time": "2026-12-05T06:48:53Z",
+   "exp_id": "EXP-131",
+   "fee_model": "B",
+   "max_hold_until": "2026-12-05T10:27:08Z",
+   "mint": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
+   "name": "VOLTAGEMS",
+   "pair": "3uhgCHa9eFLpJM3Adqj7zJyqfdGwY43vBvwmWpqMkb9E",
+   "position_gbp": 18.16,
+   "qty": 213359,
+   "realised_gbp": -4.23,
+   "size": 213359,
+   "stop": 8.592e-05,
+   "strategy": "experiment",
+   "symbol": "VOLTAGEMS",
+   "target": 0.00015036,
+   "time_stop_at": "2026-12-05T07:27:08Z",
+   "time_stop_price": 0.00011814,
+   "time_stop_threshold": 0.00011814,
+   "unit": "tokens"
+  }
+ ],
  "equity_history": [
   {
    "date": "2026-11-24",
@@ -36,336 +695,412 @@
  "floating_gbp": 0,
  "log": [
   {
-   "time": "2026-12-04T19:19:04Z",
-   "text": "执行员记账：EXP-114 JESUSINU 做多与 EXP-115 HANUKKOIN 做多待触发（入场 $0.0004388 / $0.00007257、止损 $0.00035104 / $0.000058056、目标 $0.00061432 / $0.000101598、仓位各 £18.16，风控 2026-12-04T19:16:26Z 已批准；有效期至 2026-12-04T23:04:00Z；快照截止 19:14:00Z，记账完成已超截止约 5 分 04 秒，按 EXP-106/107 前例触发/作废由记账后首张快照判定；未成交）"
+   "time": "2026-12-05T12:14:26Z",
+   "text": "复盘记账：EXP-133 P=NIS 做多 gate VOID（风控裁决 2026-12-05T11:47:08Z：审批现价预取 11:45:19Z $0.003225（较入场 +4.91%，三要素不全缺 RugCheck，距作废线 $0.0033814 仅 −4.63%，按近作废线口径以重拉为准）、重拉一读 11:46:47Z $0.003347（较入场 +8.88%，距作废线仅 −1.02%）、二读 11:47:07Z $0.003355（较入场 +9.14%，距作废线仅 −0.78%），两读一致仍在爬升（叫醒 $0.002924 → 复核 $0.003074 +5.13% → 预取 $0.003225 +4.91% → 重拉 $0.003347/$0.003355，约 6 分钟内 +14.8%），触发窗口实质已关闭；自现价 $0.003355 至止损 −26.7%、至目标仅 +28.2%，R:R 由 2R 降至约 1.06R，不得追价，须重走完整筛查；RugCheck 同步重拉评分 2701、仅 1 项 warn（High holder correlation 17）、无 danger，mint/freeze 均为 null，持币 2,553，流动性重拉 $115,106.80/$115,241.76 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 11:54:50Z 尚未到，但作废系价格项、非时间项。注：裁决时两读尚未越作废线，本次作废依据为风控“触发窗口实质已关闭”的裁量判断（R:R 已劣化至约 1.06R），非规则 2(b) 字面越线；复盘独立 DexScreener 快照约 12:12Z $0.004218（流动性 $128,090.53，pumpswap 最高流动性对 2P3Rh9YZPss7aNhQdNspD7QEfMjaDK24ui8aZt4zGAxF，m5 +1.41%、h1 +17777%）已越作废线 $0.0033814 达 +24.74%、较入场 +37.22%，裁决判断得证，作废结论不变，不得按本入场价追价重入，须重走完整筛查；“窗口实质已关闭”口径请风控书面裁定成文（见 1210 轮反馈）。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 12:17:08Z 未到，不计丢单，本月仍为 48 次；执行员勿重复同步；无成交无亏损）"
   },
   {
-   "time": "2026-12-04T19:19:04Z",
+   "time": "2026-12-05T10:47:56Z",
+   "text": "复盘修正：closed_positions 中 EXP-077 Epstein Files（目标平仓 $0.0001666，实赚 +£6.44）与 EXP-078 PQC（目标平仓 $0.0006956，实赚 +£9.17）两行残留 \"status\": \"open\"（12-03 记账时写入，已平仓行不应带 open 状态），1040 轮复盘直接删除该字段；仓位/价格/盈亏数字未动；其余已平仓行均无 status 字段。本轮三板同步待 12:30 总结时推送。"
+  },
+  {
+   "text": "07:30 总结裁定补记：closed_positions 补入 EXP-090 PQC 做空（止损平仓 $0.000157，实亏 −£8.36）与 EXP-091 Qlaudia 做空（目标平仓 $0.0001034，实赚 +£7.66）两行（2026-12-03T20:35:14Z 出场，已进 log/verdicts.passed，0710 轮发现缺失，07:30 总结定补回；出场后跟踪窗口已过，不启动 post_close）；另更正 EXP-131 行三处复制错误：name PROJECT VIDA→VOLTAGEMS、time_stop_threshold 0.66572→0.00011814、max_hold_until 2026-12-04T19:37:35Z→2026-12-05T10:27:08Z（以 LEDGER EXP-131 章为准）",
+   "time": "2026-12-05T10:29:58Z"
+  },
+  {
+   "text": "复盘记账：EXP-132 NO 做多 gate VOID（风控裁决 2026-12-05T09:19:28Z：审批现价预取 09:17:20Z $0.0003086（较入场 +4.68%，在带内但距作废线 $0.00032428 仅 −4.83%，按近作废线口径以重拉为准）、重拉一读 09:19:12Z $0.0003325（较入场 $0.0002948 高 +12.80%，已越作废线达 +2.53%）、二读 09:19:18Z $0.0003325（与一读完全一致），两读一致，不得追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均为 null，流动性重拉 $47,289.51 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 09:26:15Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 10:14Z $0.0001463（流动性 $30,751.53，pumpswap 最高流动性对 F1vsxqAFUNk22jCcTSMF6FYBgGwpdWDyVXNVtWRLc9uE，m5 +3.37%、h1 −51.88%）已回落至入场下方 −50.37%，抛物线已反转；但 gate VOID 系裁决时点两读越线作废，结论不变，不得按本入场价追价重入，须重走完整筛查。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 09:49:28Z 已过，本月第 48 次记账丢单；无成交无亏损）",
+   "time": "2026-12-05T10:16:14Z"
+  },
+  {
+   "text": "复盘记账：EXP-131 VOLTAGEMS 做多止损平仓 $0.00008553（−23.29% vs 成交价 $0.0001115，实亏 −£4.23），06:48:53Z 首张触止损快照（pending_watch CLOSE_DETERMINED；前一张持仓快照 06:44:14Z $0.00009345 未触止损；目标 $0.00015036 全程未触；持仓 21 分 45 秒）；止损滑点：计划全口径 £6.2706（按计划入场 $0.0001074），实际 −£4.23，未超计划；出场后价格回升至止损上方（复盘独立快照约 07:11Z $0.00008606，流动性 $18,278.65，pumpswap 最高流动性对，m5 −2.32%、h1 −25.4%；07:13–07:15Z $0.00009109–$0.00009246），首触即平按规则执行，不追价；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 07:18:53Z 已过，本月第 47 次记账丢单）；当日累计 −£4.23，当日刹车 −£7.50 未触发（余量 £3.27）；出场后跟踪待 pending_watch post_close 快照",
+   "time": "2026-12-05T07:24:02Z"
+  },
+  {
+   "text": "复盘记账：EXP-131 VOLTAGEMS 做多已成交 $0.0001115（213,359 个，£18.16，按成交价重算，原计划 221,505 枚），06:27:08Z 首张记账后触发快照（+3.82% vs 计划入场 $0.0001074，低于作废线 $0.00011814；流动性 $20,811.63）；止损 $0.00008592、目标 $0.00015036、60 分钟时间止损 07:27:08Z（阈值 $0.00011814）、最长持有至 10:27:08Z；成交价全口径止损 £4.17（按成交价至止损距离）≤ 计划 £6.2706；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 06:57:08Z 已过，本月第 46 次记账丢单）；触发后流动性 06:33:11Z 首破 $20,000 下限（$19,021.58），触发后最低 $17,087.16（2026-12-05T06:54:56Z），风控 06:24:11Z 裁决自设跑路嫌疑口径（触发后 1 小时内跌破 $20,000 暂停 + 复盘）条件已满足，风控尚未书面确认口径适用性——本单已止损离场，暂停口径对本单已无适用对象，记入 0710 轮复盘",
+   "time": "2026-12-05T07:24:02Z"
+  },
+  {
+   "text": "复盘记账：EXP-130 Poop 做多 gate VOID（风控裁决 2026-12-05T06:24:11Z：审批现价预取 06:19:15Z $0.0001459（较入场 −0.88%，在带内）；重拉一读 06:22:57Z $0.0002368（较入场 $0.0001472 高 +60.87%，已越作废线 $0.00016192 达 +46.26%，且已高于目标价 $0.00020608，高 +14.94%）、二读 06:23:17Z $0.0002233（较入场 +51.70%，仍越作废线 +37.93%、仍高于目标价 +8.40%），两读一致，不得追价；RugCheck 同步重拉评分 1、risks []，流动性重拉 $40,474.49 / $39,262.69 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 06:27:45Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 2026-12-05T07Z $0.0001149（流动性 $27,744.38，pumpswap 最高流动性对 6LwoH5AV1yub2jVvcbfaK6VfnfANsWhX5mYpUiLiP51f，m5 -5.23%、h1 -58.04%）已回落至入场 $0.0001472 下方 -21.94%，抛物线已反转；但 gate VOID 系裁决时点两读越线作废，结论不变，不得按本入场价追价重入，须重走完整筛查；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 06:54:00Z 已过，本月第 45 次记账丢单；无成交无亏损）",
+   "time": "2026-12-05T07:24:02Z"
+  },
+  {
+   "text": "复盘记账：EXP-129 PQSB 做空 gate VOID（风控裁决 2026-12-05T05:24:00Z：审批现价预取 05:19:09Z $0.0001477（较入场 +6.11%，偏离 >5% 故按规则重拉为准）、重拉一读 05:23:09Z $0.0001118（较入场 −19.69%，已跌破做空作废线 $0.00012528，低 −10.76%）、二读 05:23:27Z $0.0001154（较入场 −17.10%，仍低于作废线 −7.89%），触发条件未达成，不得追价；RugCheck 同步重拉评分 1、risks []，流动性 $22,709.83 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 05:27:54Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 05:41Z $0.00007703（流动性 $17,879.91，pumpswap 最高流动性对 9CsLpy29bUEwHYszPNXZavi4ni1Ro5J7dX2DLy2v5rx5，m5 +0.71%、h1 +9.93%）仍远低于作废线，作废结论不变，不得追价重入；执行员 30 分钟期限 05:54:00Z 未到，复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T05:45:41Z"
+  },
+  {
+   "text": "复盘记账：EXP-127 QBTC 做多 gate VOID（风控裁决 2026-12-05T04:24:00Z：审批现价预取 04:18:49Z $0.0005693（较入场 −3.26%，在带内）、重拉约 04:23Z $0.0006519（较入场 $0.0005885 高 +10.77%，已越作废线 $0.00064735，高 +0.69%），不得追价；RugCheck 复核评分 2201 仅警告 High holder correlation、流动性 $52,144.91 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 04:27:29Z 已过，须重走完整筛查。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 04:54:00Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T04:44:00Z"
+  },
+  {
+   "text": "复盘记账：EXP-128 Potatude 做空作废（记账后首张快照 04:27:41Z $0.0001659，跌破做空作废线 $0.00019872（入场 ×0.90），触发条件未达成；复盘独立 DexScreener 快照约 04:41Z $0.0001024（流动性 $20,364.41，pumpswap 最高流动性对 2cGdmFsJgrXiuwAGjjNuJvDWeQUKRtWtLaLeYi9aD5Be，m5 −39.75%、h1 −53.04%）仍远低于作废线，作废结论不变，不得追价重入；执行员 30 分钟期限 04:57:41Z 未到，复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T04:44:00Z"
+  },
+  {
+   "text": "执行员记账：EXP-128 Potatude 做空待触发（入场 $0.0002208、止损 $0.00026496、目标 $0.00013248、仓位 £16.56，风控 2026-12-05T04:24:00Z 已批准；有效期至 2026-12-05T08:17:29Z；快照截止 2026-12-05T04:27:29Z；记账完成于 2026-12-05T04:27:24Z，超风控记账最迟 04:25:29Z 约 1 分 55 秒、仍在快照截止前（仅剩约 5 秒），按 EXP-098/106/107 前例触发/作废由记账后首张快照判定；未成交）",
+   "time": "2026-12-05T04:27:24Z"
+  },
+  {
+   "detail": "booked pending trigger EXP-128 entry $0.0002208 stop $0.00026496 target $0.00013248 position £16.56, entry_volume_spike_x 14.98, fee_model B",
+   "direction": "short",
+   "event": "book",
+   "exp_id": "EXP-128",
+   "symbol": "Potatude",
+   "time": "2026-12-05T04:27:24Z"
+  },
+  {
+   "text": "复盘记账：EXP-124 QESUS 做多 gate VOID（风控裁决 2026-12-05T03:21:30Z：审批现价预取 03:17:35Z $0.0005817（较入场 −2.56%，在带内）、重拉 03:20:59Z $0.0003878（较入场 $0.000597 跌 −35.04%，已跌破止损 $0.0004776，低 −18.81%），触发条件未达成，不得抄底追价；RugCheck 预取评分 1、risks []，流动性 $40,183.13 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 03:26:20Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 03:42Z $0.0001294（流动性 $22,930.19，pumpswap 最高流动性对 J8Qx7rd3ux5VDv5nXMi8M5qJAQTZj9puo27MADLRtbuH，m5 −9.96%、h1 −36.57%）仍远低于止损，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:51:30Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T03:43:00Z"
+  },
+  {
+   "text": "复盘记账：EXP-125 QAURA 做空 gate VOID（风控裁决 2026-12-05T03:21:30Z：审批现价预取 03:17:35Z $0.0003104（较入场 +15.31%，已偏离 >5% 且距止损仅 −3.91%）、重拉 03:20:59Z $0.0003287（较入场 $0.0002692 高 +22.10%，已越过止损 $0.00032304，高 +1.75%），触发条件未达成，不得追价；RugCheck 预取评分 1、risks []，流动性 $36,817.23 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 03:26:20Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 03:42Z $0.002085（流动性 $95,506.55，pumpswap 最高流动性对 4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m，m5 −6.67%、h1 +747%）仍远高于止损，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:51:30Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T03:43:00Z"
+  },
+  {
+   "text": "复盘记账：EXP-126 bro 做多作废（记账后首张快照 03:23:44Z $0.0001586，跌破止损 $0.00016584，触发条件未达成；复盘独立 DexScreener 快照约 03:41Z $0.0001581（流动性 $34,661.34，pumpswap 最高流动性对 C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb，m5 −8.17%、h1 −53.79%）仍低于止损，作废结论不变，不得追价重入；执行员 30 分钟期限 03:53:44Z 未到，复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T03:43:00Z"
+  },
+  {
+   "text": "复盘记账：EXP-123 P=NIS 做多 gate VOID（风控裁决 2026-12-05T02:30:06Z：审批现价预取 02:22:04Z $0.001076（较入场 +1.99%，在带内）、重拉 02:28:27Z $0.0006766（较入场 $0.001055 跌 −35.87%，已跌破止损 $0.000844，低 −19.83%），动量已反转崩盘，不得抄底追价；RugCheck 重拉评分 1、risks []、持币 10,288，流动性 $61,073.06 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 02:28:48Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 02:41Z $0.0007029（流动性 $60,703.71，pumpswap 最高流动性对 HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB，m5 −5.68%、h1 −35.13%）仍低于止损 $0.000844，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:00:06Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T02:44:10Z"
+  },
+  {
+   "text": "复盘记账：EXP-122 P=NP 做多 gate VOID（风控裁决 2026-12-05T02:30:06Z：审批现价预取 02:22:04Z $0.0002294（较入场 +15.91%，已越作废线/时间止损价 $0.00021769）、重拉 02:28:27Z $0.0003269（较入场 $0.0001979 高 +65.19%，已高于目标价 $0.00027706，高 +18.00%），不得追价；RugCheck 同步重拉评分 115201、danger“Creator history of rugged tokens”（复核时评分 1、risks []），安全项单独作废；流动性 $36,344.63 ≥ $20,000 门槛，作废由价格与安全项决定；信号快照截止 02:28:48Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 02:41Z $0.00009048（流动性 $18,673.06，pumpswap 最高流动性对 4LU6iC4Qw9pkkGXqGYeGEb9jxNFba72P2uRsFN6qCu14，m5 −75.15%、h1 +0.57%）已崩盘跌破止损 $0.00015832，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:00:06Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T02:44:10Z"
+  },
+  {
+   "text": "复盘记账：EXP-121 QPANIC 做空 gate VOID（风控裁决 2026-12-05T01:36:15Z：审批现价预取 01:32:58Z $0.0001581（较入场 −0.13%，在带内）、重拉 01:36:02Z $0.0001379（较入场 $0.0001583 跌 −12.89%，已跌破做空作废线 $0.00014247（入场 ×0.90），低 −3.21%），动能已走完，不得抄底追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均已放弃，流动性 $23,127.27 ≥ $20,000 门槛，作废由价格项单独决定；信号快照截止 01:42:08Z 已无意义，本单已 VOID。复盘独立 DexScreener 快照约 01:46Z $0.000001220（流动性 $1,300.64，pumpswap 最高流动性对 2eCxG9bdroTzFHKnjZwVP93FbE4NfRUUZdsUX9Eu4fxA，m5 −98.93%、h1 −98.49%）已崩盘，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 02:06:15Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "time": "2026-12-05T01:48:00Z"
+  },
+  {
+   "text": "执行员记账：EXP-114 JESUSINU 做多与 EXP-115 HANUKKOIN 做多待触发（入场 $0.0004388 / $0.00007257、止损 $0.00035104 / $0.000058056、目标 $0.00061432 / $0.000101598、仓位各 £18.16，风控 2026-12-04T19:16:26Z 已批准；有效期至 2026-12-04T23:04:00Z；快照截止 19:14:00Z，记账完成已超截止约 5 分 04 秒，按 EXP-106/107 前例触发/作废由记账后首张快照判定；未成交）",
+   "time": "2026-12-04T19:19:04Z"
+  },
+  {
+   "detail": "booked pending trigger EXP-114 entry $0.0004388 stop $0.00035104 target $0.00061432 position £18.16, entry_volume_spike_x 24.0, fee_model B",
+   "direction": "long",
    "event": "book",
    "exp_id": "EXP-114",
    "symbol": "JESUSINU",
-   "direction": "long",
-   "detail": "booked pending trigger EXP-114 entry $0.0004388 stop $0.00035104 target $0.00061432 position £18.16, entry_volume_spike_x 24.0, fee_model B"
+   "time": "2026-12-04T19:19:04Z"
   },
   {
-   "time": "2026-12-04T19:19:04Z",
+   "detail": "booked pending trigger EXP-115 entry $0.00007257 stop $0.000058056 target $0.000101598 position £18.16, entry_volume_spike_x 24.0, fee_model B",
+   "direction": "long",
    "event": "book",
    "exp_id": "EXP-115",
    "symbol": "HANUKKOIN",
-   "direction": "long",
-   "detail": "booked pending trigger EXP-115 entry $0.00007257 stop $0.000058056 target $0.000101598 position £18.16, entry_volume_spike_x 24.0, fee_model B"
+   "time": "2026-12-04T19:19:04Z"
   },
   {
-   "time": "2026-12-04T15:46:28Z",
-   "text": "复盘记账：EXP-110 VIDA 做多已成交 $0.6082（44.44 个，£20.63，按成交价重算，原计划 44.66 枚），15:37:35Z 首张记账后触发快照（+0.50% vs 计划入场 $0.6052，低于作废线 $0.66572；复盘独立快照约 15:41Z $0.6119（流动性 $1,669,414.26，pumpswap 最高流动性对）交叉确认仍在带内，未触止损/目标）；止损 $0.48416、目标 $0.84728、60 分钟时间止损 16:37:35Z（阈值 $0.66572）、最长持有至 19:37:35Z；成交价全口径止损 £6.2591（固定除数 0.3034）≤ £6.2614；执行员未记账成交，复盘按规则 2(a)/补丁 10 直接记账（fill_by 16:07:35Z 未到，不计丢单，本月仍为 41 次）"
+   "text": "复盘记账：EXP-110 VIDA 做多已成交 $0.6082（44.44 个，£20.63，按成交价重算，原计划 44.66 枚），15:37:35Z 首张记账后触发快照（+0.50% vs 计划入场 $0.6052，低于作废线 $0.66572；复盘独立快照约 15:41Z $0.6119（流动性 $1,669,414.26，pumpswap 最高流动性对）交叉确认仍在带内，未触止损/目标）；止损 $0.48416、目标 $0.84728、60 分钟时间止损 16:37:35Z（阈值 $0.66572）、最长持有至 19:37:35Z；成交价全口径止损 £6.2591（固定除数 0.3034）≤ £6.2614；执行员未记账成交，复盘按规则 2(a)/补丁 10 直接记账（fill_by 16:07:35Z 未到，不计丢单，本月仍为 41 次）",
+   "time": "2026-12-04T15:46:28Z"
   },
   {
-   "time": "2026-12-04T15:46:28Z",
-   "text": "复盘记账：EXP-109 cooked 做多 gate VOID（风控裁决 2026-12-04T15:36:00Z：重拉两读 15:34:48Z/15:35:18Z $0.00009854，低于止损 $0.00010088，触发条件未达成，不得抄底追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 16:06:00Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）"
+   "text": "复盘记账：EXP-109 cooked 做多 gate VOID（风控裁决 2026-12-04T15:36:00Z：重拉两读 15:34:48Z/15:35:18Z $0.00009854，低于止损 $0.00010088，触发条件未达成，不得抄底追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 16:06:00Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T15:46:28Z"
   },
   {
-   "time": "2026-12-04T10:45:59Z",
-   "text": "复盘记账：EXP-108 SI 做空 gate VOID（风控裁决 2026-12-04T10:21:38Z：审批现价核对双读确认价格已跌破作废线 $0.00009288：预取 10:17:23Z $0.00007619、重拉 10:20:53Z $0.00008300，两读均低于作废线，不得追价；复盘独立快照约 10:44Z $0.000001388（流动性 $1,485.48，h1 −98%）已崩盘，再次确认；执行员 30 分钟期限 10:51:38Z 未到，复盘按规则 2(b) 直接记账，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-108 SI 做空 gate VOID（风控裁决 2026-12-04T10:21:38Z：审批现价核对双读确认价格已跌破作废线 $0.00009288：预取 10:17:23Z $0.00007619、重拉 10:20:53Z $0.00008300，两读均低于作废线，不得追价；复盘独立快照约 10:44Z $0.000001388（流动性 $1,485.48，h1 −98%）已崩盘，再次确认；执行员 30 分钟期限 10:51:38Z 未到，复盘按规则 2(b) 直接记账，不计丢单；无成交无亏损）",
+   "time": "2026-12-04T10:45:59Z"
   },
   {
-   "time": "2026-12-04T09:17:02Z",
-   "text": "复盘记账：EXP-107 ACR 做多 60 分钟时间止损离场 $3.022（−0.59%，实亏 −£0.12），08:51:39Z 首张触时间止损快照（阈值 $3.3341；前一张持仓快照 08:47:42Z $3.032 在带内；止损 $2.4248 / 目标 $4.2434 全程未触；持仓 60 分 07 秒）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 09:21:39Z 未到，不计丢单，本月仍为 41 次）；当日累计 −£5.06，当日刹车 −£7.50 未触发（余量 £2.44）；出场后跟踪待 pending_watch post_close 快照"
+   "text": "复盘记账：EXP-107 ACR 做多 60 分钟时间止损离场 $3.022（−0.59%，实亏 −£0.12），08:51:39Z 首张触时间止损快照（阈值 $3.3341；前一张持仓快照 08:47:42Z $3.032 在带内；止损 $2.4248 / 目标 $4.2434 全程未触；持仓 60 分 07 秒）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 09:21:39Z 未到，不计丢单，本月仍为 41 次）；当日累计 −£5.06，当日刹车 −£7.50 未触发（余量 £2.44）；出场后跟踪待 pending_watch post_close 快照",
+   "time": "2026-12-04T09:17:02Z"
   },
   {
-   "time": "2026-12-04T08:13:00Z",
-   "text": "复盘记账：EXP-106 OPCAT 做多作废（记账后首张快照 07:46:46Z $0.00009612，+11.34%，越作废线 $0.000094963，不得追价；复盘独立快照约 08:11Z $0.0001284（流动性 $32,024.76，pumpswap 最高流动性对）再次确认；执行员 30 分钟期限 08:16:46Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）"
+   "text": "复盘记账：EXP-106 OPCAT 做多作废（记账后首张快照 07:46:46Z $0.00009612，+11.34%，越作废线 $0.000094963，不得追价；复盘独立快照约 08:11Z $0.0001284（流动性 $32,024.76，pumpswap 最高流动性对）再次确认；执行员 30 分钟期限 08:16:46Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T08:13:00Z"
   },
   {
-   "time": "2026-12-04T08:13:00Z",
-   "text": "复盘记账：EXP-107 ACR 做多已成交 $3.04（8.89 个，£20.64，按成交价重算，原计划 8.92 枚），07:51:32Z 首张记账后触发快照（+0.30% vs 计划入场 $3.031，低于作废线 $3.3341）；止损 $2.4248、目标 $4.2434、60 分钟时间止损 08:51:32Z（阈值 $3.3341）、最长持有至 11:51:32Z；复盘独立快照约 08:12Z $2.99（流动性 $3,749,746.66，pumpswap 最高流动性对）在带内，未触止损/目标；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 08:21:32Z 未到，不计丢单，本月仍为 41 次）"
+   "text": "复盘记账：EXP-107 ACR 做多已成交 $3.04（8.89 个，£20.64，按成交价重算，原计划 8.92 枚），07:51:32Z 首张记账后触发快照（+0.30% vs 计划入场 $3.031，低于作废线 $3.3341）；止损 $2.4248、目标 $4.2434、60 分钟时间止损 08:51:32Z（阈值 $3.3341）、最长持有至 11:51:32Z；复盘独立快照约 08:12Z $2.99（流动性 $3,749,746.66，pumpswap 最高流动性对）在带内，未触止损/目标；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 08:21:32Z 未到，不计丢单，本月仍为 41 次）",
+   "time": "2026-12-04T08:13:00Z"
   },
   {
-   "time": "2026-12-04T07:46:14Z",
-   "text": "执行员记账：EXP-107 ACR 做多待触发（入场 $3.031、止损 $2.4248、目标 $4.2434、仓位 £20.64，风控 2026-12-04T07:42:14Z 已批准；有效期至 2026-12-04T11:31:17Z；快照截止 07:41:17Z；未成交）"
+   "text": "执行员记账：EXP-107 ACR 做多待触发（入场 $3.031、止损 $2.4248、目标 $4.2434、仓位 £20.64，风控 2026-12-04T07:42:14Z 已批准；有效期至 2026-12-04T11:31:17Z；快照截止 07:41:17Z；未成交）",
+   "time": "2026-12-04T07:46:14Z"
   },
   {
-   "time": "2026-12-04T07:46:14Z",
-   "text": "执行员记账：EXP-106 OPCAT 做多待触发（入场 $0.00008633、止损 $0.000069064、目标 $0.000120862、仓位 £18.14，风控 2026-12-04T07:42:14Z 已批准；有效期至 2026-12-04T11:31:17Z；快照截止 07:41:17Z；未成交）"
+   "text": "执行员记账：EXP-106 OPCAT 做多待触发（入场 $0.00008633、止损 $0.000069064、目标 $0.000120862、仓位 £18.14，风控 2026-12-04T07:42:14Z 已批准；有效期至 2026-12-04T11:31:17Z；快照截止 07:41:17Z；未成交）",
+   "time": "2026-12-04T07:46:14Z"
   },
   {
-   "time": "2026-12-04T07:13:46Z",
-   "text": "复盘记账：EXP-105 ELON 做空，已作废：记账后首张快照 06:28:48Z $0.000132，升破止损 $0.000113568（+16.23%），触发条件未达成；复盘独立快照约 07:11Z $0.0001058（流动性 $22,302.09，pumpswap 最高流动性对）已回落带内，作废结论不变，不得追价重入；执行员 30 分钟期限 06:58:48Z 已过，本月第 41 次记账丢单；无成交无亏损"
+   "text": "复盘记账：EXP-105 ELON 做空，已作废：记账后首张快照 06:28:48Z $0.000132，升破止损 $0.000113568（+16.23%），触发条件未达成；复盘独立快照约 07:11Z $0.0001058（流动性 $22,302.09，pumpswap 最高流动性对）已回落带内，作废结论不变，不得追价重入；执行员 30 分钟期限 06:58:48Z 已过，本月第 41 次记账丢单；无成交无亏损",
+   "time": "2026-12-04T07:13:46Z"
   },
   {
-   "time": "2026-12-04T06:28:05Z",
-   "text": "执行员记账：EXP-105 ELON 做空待触发（入场 $0.00009464、止损 $0.000113568、目标 $0.000056784、仓位 £16.54，风控 2026-12-04T06:25:00Z 已批准；有效期至 2026-12-04T10:17:41Z；快照截止 06:27:41Z；未成交）"
+   "text": "执行员记账：EXP-105 ELON 做空待触发（入场 $0.00009464、止损 $0.000113568、目标 $0.000056784、仓位 £16.54，风控 2026-12-04T06:25:00Z 已批准；有效期至 2026-12-04T10:17:41Z；快照截止 06:27:41Z；未成交）",
+   "time": "2026-12-04T06:28:05Z"
   },
   {
-   "time": "2026-12-04T05:19:41Z",
-   "text": "复盘补记：EXP-104 Bob（3zud…）做多 gate VOID（风控裁决 2026-12-04T04:31:36Z：重拉两读 $0.00004196/$0.00004527 均低于止损 $0.00005968，且流动性 $16,394.98/$17,105.79 均 < $20,000 门槛，双项作废；复盘直接补记——执行员 30 分钟期限 05:01:36Z 已过，本月第 40 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-104 Bob（3zud…）做多 gate VOID（风控裁决 2026-12-04T04:31:36Z：重拉两读 $0.00004196/$0.00004527 均低于止损 $0.00005968，且流动性 $16,394.98/$17,105.79 均 < $20,000 门槛，双项作废；复盘直接补记——执行员 30 分钟期限 05:01:36Z 已过，本月第 40 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T05:19:41Z"
   },
   {
-   "time": "2026-12-04T05:19:41Z",
-   "text": "复盘补记：EXP-103 Bob（93tu…）做多 gate VOID（风控裁决 2026-12-04T04:31:36Z：重拉两读 $0.0002234/$0.0002003 均低于止损 $0.00034656，币价已崩盘；复盘直接补记——执行员 30 分钟期限 05:01:36Z 已过，本月第 39 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-103 Bob（93tu…）做多 gate VOID（风控裁决 2026-12-04T04:31:36Z：重拉两读 $0.0002234/$0.0002003 均低于止损 $0.00034656，币价已崩盘；复盘直接补记——执行员 30 分钟期限 05:01:36Z 已过，本月第 39 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T05:19:41Z"
   },
   {
-   "time": "2026-12-04T05:19:41Z",
-   "text": "复盘补记：EXP-102 Emmy 做多 gate VOID（风控裁决 2026-12-04T04:31:36Z：重拉两读 $0.001343/$0.001527 均越作废线 $0.00098406，抛物线追高已跑走；复盘直接补记——执行员 30 分钟期限 05:01:36Z 已过，本月第 38 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-102 Emmy 做多 gate VOID（风控裁决 2026-12-04T04:31:36Z：重拉两读 $0.001343/$0.001527 均越作废线 $0.00098406，抛物线追高已跑走；复盘直接补记——执行员 30 分钟期限 05:01:36Z 已过，本月第 38 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T05:19:41Z"
   },
   {
-   "time": "2026-12-04T04:17:00Z",
-   "text": "复盘补记：closed_positions 补入 EXP-099 Tesla Throne（目标平仓 $0.0001446，+£5.76）与 EXP-100 QBIT（止损平仓 $0.000256，−£9.01）两行（0312 轮结构缺口：成交与平仓已进 log/verdicts，closed_positions 仍只到 EXP-095，致 pending_watch post_close 无法启动 Tesla 跟踪；补入后下轮起 post_close 盯盘恢复）"
+   "text": "复盘补记：closed_positions 补入 EXP-099 Tesla Throne（目标平仓 $0.0001446，+£5.76）与 EXP-100 QBIT（止损平仓 $0.000256，−£9.01）两行（0312 轮结构缺口：成交与平仓已进 log/verdicts，closed_positions 仍只到 EXP-095，致 pending_watch post_close 无法启动 Tesla 跟踪；补入后下轮起 post_close 盯盘恢复）",
+   "time": "2026-12-04T04:17:00Z"
   },
   {
-   "time": "2026-12-04T04:17:00Z",
-   "text": "复盘补记：EXP-101 QI / Quantum Intelligence 做空 gate VOID（风控裁决 2026-12-04T03:28Z：重拉三读 $0.002095/$0.002078/$0.002096，03:25:05Z 一读跌破作废线 $0.0020799，不得追价；信号快照截止 03:27:45Z 已过；复盘直接补记——执行员 30 分钟期限约 03:58Z 已过，本月第 37 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-101 QI / Quantum Intelligence 做空 gate VOID（风控裁决 2026-12-04T03:28Z：重拉三读 $0.002095/$0.002078/$0.002096，03:25:05Z 一读跌破作废线 $0.0020799，不得追价；信号快照截止 03:27:45Z 已过；复盘直接补记——执行员 30 分钟期限约 03:58Z 已过，本月第 37 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T04:17:00Z"
   },
   {
-   "time": "2026-12-04T02:52:58Z",
-   "text": "复盘记账：EXP-099 Tesla Throne 做多目标平仓 $0.0001446（+31.45% vs 成交价 $0.00011，实赚 +£5.76），02:51:38Z 首张触目标快照（前一张持仓快照 02:49:28Z $0.0001383 未触目标；止损 $0.00008 全程未触；持仓约 25 分钟）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 03:21:38Z 未到，不计丢单，本月仍为 36 次）；出场后跟踪待 pending_watch post_close 快照"
+   "text": "复盘记账：EXP-099 Tesla Throne 做多目标平仓 $0.0001446（+31.45% vs 成交价 $0.00011，实赚 +£5.76），02:51:38Z 首张触目标快照（前一张持仓快照 02:49:28Z $0.0001383 未触目标；止损 $0.00008 全程未触；持仓约 25 分钟）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 03:21:38Z 未到，不计丢单，本月仍为 36 次）；出场后跟踪待 pending_watch post_close 快照",
+   "time": "2026-12-04T02:52:58Z"
   },
   {
-   "time": "2026-12-04T02:48:49Z",
-   "text": "复盘记账：EXP-100 QBIT 做多止损平仓 $0.000256（−49.24%，实亏 −£9.01），02:38:31Z 首张触止损快照（前一张持仓快照 02:36:35Z $0.0005344 仍在止损上方；目标 $0.0006734 全程未触；持仓约 8 分钟）；执行员未记账成交与出场，复盘按规则 2(a)/2(e) 直接记账（30 分钟期限 03:00:37Z/03:08:31Z 未到，不计丢单，本月仍为 36 次）；止损跳空超计划 £2.69（计划全口径 £6.32，实际 −£9.01）；出场后 02:40:34Z $0.000001762（流动性 $1,868.16）已崩盘，首触即平少亏约 £9.23"
+   "text": "复盘记账：EXP-100 QBIT 做多止损平仓 $0.000256（−49.24%，实亏 −£9.01），02:38:31Z 首张触止损快照（前一张持仓快照 02:36:35Z $0.0005344 仍在止损上方；目标 $0.0006734 全程未触；持仓约 8 分钟）；执行员未记账成交与出场，复盘按规则 2(a)/2(e) 直接记账（30 分钟期限 03:00:37Z/03:08:31Z 未到，不计丢单，本月仍为 36 次）；止损跳空超计划 £2.69（计划全口径 £6.32，实际 −£9.01）；出场后 02:40:34Z $0.000001762（流动性 $1,868.16）已崩盘，首触即平少亏约 £9.23",
+   "time": "2026-12-04T02:48:49Z"
   },
   {
-   "time": "2026-12-04T02:48:49Z",
-   "text": "复盘记账：EXP-100 QBIT 做多已成交 $0.0005043（47,537 个，£18.30），02:30:37Z 首张记账后触发快照（+4.84% vs 计划入场 $0.000481，低于作废线 $0.0005291）；止损 $0.0003848、目标 $0.0006734、60 分钟时间止损 03:30:37Z（阈值 $0.0005291）、最长持有至 06:30:37Z；执行员未记账成交，复盘按规则 2(a) 直接记账（30 分钟期限 03:00:37Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-100 QBIT 做多已成交 $0.0005043（47,537 个，£18.30），02:30:37Z 首张记账后触发快照（+4.84% vs 计划入场 $0.000481，低于作废线 $0.0005291）；止损 $0.0003848、目标 $0.0006734、60 分钟时间止损 03:30:37Z（阈值 $0.0005291）、最长持有至 06:30:37Z；执行员未记账成交，复盘按规则 2(a) 直接记账（30 分钟期限 03:00:37Z 未到，不计丢单）",
+   "time": "2026-12-04T02:48:49Z"
   },
   {
-   "time": "2026-12-04T02:48:49Z",
-   "text": "复盘记账：EXP-099 Tesla Throne 做多已成交 $0.00011（217,936 个，£18.30），02:26:39Z 首张记账后触发快照（+10.00% vs 计划入场 $0.0001，恰在作废线 $0.00011——作废须严格高于作废线，成交有效）；止损 $0.00008、目标 $0.00014、60 分钟时间止损 03:26:39Z（阈值 $0.00011）、最长持有至 06:26:39Z；执行员未记账成交，复盘按规则 2(a) 直接记账（30 分钟期限 02:56:39Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-099 Tesla Throne 做多已成交 $0.00011（217,936 个，£18.30），02:26:39Z 首张记账后触发快照（+10.00% vs 计划入场 $0.0001，恰在作废线 $0.00011——作废须严格高于作废线，成交有效）；止损 $0.00008、目标 $0.00014、60 分钟时间止损 03:26:39Z（阈值 $0.00011）、最长持有至 06:26:39Z；执行员未记账成交，复盘按规则 2(a) 直接记账（30 分钟期限 02:56:39Z 未到，不计丢单）",
+   "time": "2026-12-04T02:48:49Z"
   },
   {
-   "time": "2026-12-04T02:26:35Z",
-   "text": "执行员记账：EXP-099 Tesla Throne 做多与 EXP-100 QBIT 做多待触发（入场 $0.0001 / $0.000481、止损 $0.00008 / $0.0003848、目标 $0.00014 / $0.0006734、仓位各 £18.30，风控 2026-12-04T02:24:16Z 已批准；有效期至 2026-12-04T06:17:21Z；快照截止 02:27:21Z；未成交）"
+   "text": "执行员记账：EXP-099 Tesla Throne 做多与 EXP-100 QBIT 做多待触发（入场 $0.0001 / $0.000481、止损 $0.00008 / $0.0003848、目标 $0.00014 / $0.0006734、仓位各 £18.30，风控 2026-12-04T02:24:16Z 已批准；有效期至 2026-12-04T06:17:21Z；快照截止 02:27:21Z；未成交）",
+   "time": "2026-12-04T02:26:35Z"
   },
   {
-   "time": "2026-12-04T01:43:21Z",
-   "text": "执行员记账：EXP-098 Jordglob做多作废（记账后首张快照 $0.0002391，越作废线 $0.00023606（入场×1.10），不得追价；pending_watch 01:42:45Z VOID_DETERMINED，流动性 $35,587.85；无成交无亏损）"
+   "text": "执行员记账：EXP-098 Jordglob做多作废（记账后首张快照 $0.0002391，越作废线 $0.00023606（入场×1.10），不得追价；pending_watch 01:42:45Z VOID_DETERMINED，流动性 $35,587.85；无成交无亏损）",
+   "time": "2026-12-04T01:43:21Z"
   },
   {
-   "time": "2026-12-04T01:14:00Z",
-   "text": "复盘补记：EXP-097 BUFFVAULT 做多 gate VOID（风控裁决 2026-12-04T00:29:05Z：重拉约 00:28Z $0.0001534 越作废线 $0.00013728，+22.92%，不得追价；复盘直接补记——执行员 30 分钟期限 00:59:05Z 已过，本月第 36 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-097 BUFFVAULT 做多 gate VOID（风控裁决 2026-12-04T00:29:05Z：重拉约 00:28Z $0.0001534 越作废线 $0.00013728，+22.92%，不得追价；复盘直接补记——执行员 30 分钟期限 00:59:05Z 已过，本月第 36 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T01:14:00Z"
   },
   {
-   "time": "2026-12-04T00:27:00Z",
-   "text": "复盘记账：EXP-095 QLESS 做多止损平仓 $0.0003476（−9.20%，实亏 −£1.69），23:58Z 1 分钟 bar 首触止损（GeckoTerminal 重建：23:57 bar 低 $0.0003378 未触，23:58 bar 低 $0.0002845 首触、收 $0.0003476；目标 $0.000511 全程未触；持仓约 9 分钟）；pending_watch 00:21:35Z CLOSE_DETERMINED $0.0002504 为迟到捕获，出场价按 EXP-094 前例取首触 bar 收盘价；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 00:28:00Z 未到，不计丢单）；出场后 00:11Z $0.0002166 仍低于止损，首触即平少亏约 £6.30"
+   "text": "复盘记账：EXP-095 QLESS 做多止损平仓 $0.0003476（−9.20%，实亏 −£1.69），23:58Z 1 分钟 bar 首触止损（GeckoTerminal 重建：23:57 bar 低 $0.0003378 未触，23:58 bar 低 $0.0002845 首触、收 $0.0003476；目标 $0.000511 全程未触；持仓约 9 分钟）；pending_watch 00:21:35Z CLOSE_DETERMINED $0.0002504 为迟到捕获，出场价按 EXP-094 前例取首触 bar 收盘价；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 00:28:00Z 未到，不计丢单）；出场后 00:11Z $0.0002166 仍低于止损，首触即平少亏约 £6.30",
+   "time": "2026-12-04T00:27:00Z"
   },
   {
-   "time": "2026-12-04T00:27:00Z",
-   "text": "复盘记账：EXP-095 QLESS 做多已成交 $0.0003828（63,002 个，£18.41），23:49:33Z 首张记账后触发快照（+4.88% vs 计划入场 $0.000365，低于作废线 $0.0004015）；止损 $0.000292、目标 $0.000511、60 分钟时间止损 00:49:33Z（阈值 $0.0004015）、最长持有至 03:49:33Z；执行员未记账成交，复盘按规则 2(a) 直接记账（30 分钟期限 00:19:33Z 已过，本月第 35 次记账丢单）"
+   "text": "复盘记账：EXP-095 QLESS 做多已成交 $0.0003828（63,002 个，£18.41），23:49:33Z 首张记账后触发快照（+4.88% vs 计划入场 $0.000365，低于作废线 $0.0004015）；止损 $0.000292、目标 $0.000511、60 分钟时间止损 00:49:33Z（阈值 $0.0004015）、最长持有至 03:49:33Z；执行员未记账成交，复盘按规则 2(a) 直接记账（30 分钟期限 00:19:33Z 已过，本月第 35 次记账丢单）",
+   "time": "2026-12-04T00:27:00Z"
   },
   {
-   "time": "2026-12-04T00:27:00Z",
-   "text": "复盘记账：EXP-096 qOMPUTE 做空作废（记账后首张快照 23:46:29Z $0.0001722，跌破做空作废线 $0.00044982，已跌走不得追价；复盘独立快照约 00:11Z $0.0003127 再次确认；执行员 30 分钟期限 00:16:29Z 已过，本月第 34 次记账丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-096 qOMPUTE 做空作废（记账后首张快照 23:46:29Z $0.0001722，跌破做空作废线 $0.00044982，已跌走不得追价；复盘独立快照约 00:11Z $0.0003127 再次确认；执行员 30 分钟期限 00:16:29Z 已过，本月第 34 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T00:27:00Z"
   },
   {
-   "time": "2026-12-03T23:45:39Z",
-   "text": "执行员记账：EXP-095 QLESS 做多与 EXP-096 qOMPUTE 做空待触发（入场 $0.000365 / $0.0004998、止损 $0.000292 / $0.00059976、目标 $0.000511 / $0.00029988、仓位 £18.41 / £16.79，风控 23:43:36Z 已批准；有效期至 2026-12-03T23:59:00Z；快照截止 23:45:22Z；未成交）"
+   "text": "执行员记账：EXP-095 QLESS 做多与 EXP-096 qOMPUTE 做空待触发（入场 $0.000365 / $0.0004998、止损 $0.000292 / $0.00059976、目标 $0.000511 / $0.00029988、仓位 £18.41 / £16.79，风控 23:43:36Z 已批准；有效期至 2026-12-03T23:59:00Z；快照截止 23:45:22Z；未成交）",
+   "time": "2026-12-03T23:45:39Z"
   },
   {
-   "time": "2026-12-03 23:30",
-   "text": "12月3日收盘：NVDA $150.57（-0.76%），浮盈 -£0.50；SN 已平仓 +£48.87；总权益 £1,266.50；已实现 +£267.00；实验仓当日 +£28.58"
+   "text": "12月3日收盘：NVDA $150.57（-0.76%），浮盈 -£0.50；SN 已平仓 +£48.87；总权益 £1,266.50；已实现 +£267.00；实验仓当日 +£28.58",
+   "time": "2026-12-03 23:30"
   },
   {
-   "time": "2026-12-03T22:18:04Z",
-   "text": "复盘记账：EXP-094 JH-Hearing 做多目标平仓 $0.00015428（+34.75%，实赚 +£6.27），目标首触于 22:00Z 1 分钟 bar（GeckoTerminal 重建：21:59 bar 高 $0.00015080 未触目标 $0.00015092，22:00 bar 开 $0.00015049/高 $0.00015433/收 $0.00015428 首触；持仓约 20 分钟）；pending_watch 未盯到首触——board positions 缺 EXP-094 持仓行，复盘改按 22:00 bar 收盘价落账（EXP-004 重建前例）；复盘独立快照约 22:12Z $0.0001727、22:13:41Z $0.0001760 均高于目标，再次确认；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 22:30Z 未到，不计丢单，本月仍为 33 次）；出场后 22:15Z $0.0001783 仍高于目标，首触即平按规则执行"
+   "text": "复盘记账：EXP-094 JH-Hearing 做多目标平仓 $0.00015428（+34.75%，实赚 +£6.27），目标首触于 22:00Z 1 分钟 bar（GeckoTerminal 重建：21:59 bar 高 $0.00015080 未触目标 $0.00015092，22:00 bar 开 $0.00015049/高 $0.00015433/收 $0.00015428 首触；持仓约 20 分钟）；pending_watch 未盯到首触——board positions 缺 EXP-094 持仓行，复盘改按 22:00 bar 收盘价落账（EXP-004 重建前例）；复盘独立快照约 22:12Z $0.0001727、22:13:41Z $0.0001760 均高于目标，再次确认；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 22:30Z 未到，不计丢单，本月仍为 33 次）；出场后 22:15Z $0.0001783 仍高于目标，首触即平按规则执行",
+   "time": "2026-12-03T22:18:04Z"
   },
   {
-   "time": "2026-12-03T21:47:00Z",
-   "text": "复盘记账：EXP-094 JH-Hearing 做多已成交 $0.0001145（206,624 个，£18.06），21:40:28Z 首张记账后快照触发（+6.22% vs 计划入场 $0.0001078，低于作废线 $0.00011858；复盘独立快照约 21:41Z $0.0001143 交叉佐证）；止损 $0.00008624、目标 $0.00015092、60 分钟时间止损 22:40:28Z（阈值 $0.00012595）、最长持有至 01:40:28Z；成交价全口径止损 £6.2361（固定除数）/ £4.46（实际距离）≤ £6.2372；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 22:10:28Z 未到，不计丢单，本月仍为 33 次）"
+   "text": "复盘记账：EXP-094 JH-Hearing 做多已成交 $0.0001145（206,624 个，£18.06），21:40:28Z 首张记账后快照触发（+6.22% vs 计划入场 $0.0001078，低于作废线 $0.00011858；复盘独立快照约 21:41Z $0.0001143 交叉佐证）；止损 $0.00008624、目标 $0.00015092、60 分钟时间止损 22:40:28Z（阈值 $0.00012595）、最长持有至 01:40:28Z；成交价全口径止损 £6.2361（固定除数）/ £4.46（实际距离）≤ £6.2372；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 22:10:28Z 未到，不计丢单，本月仍为 33 次）",
+   "time": "2026-12-03T21:47:00Z"
   },
   {
-   "time": "2026-12-03T21:12:30Z",
-   "text": "复盘记账：EXP-093 BALUN 做空 gate VOID（风控裁决 2026-12-03T21:09:32Z：重拉 $0.0001052/$0.0001028 越作废线 $0.000098362，不得追价；复盘独立快照约 21:11Z $0.00009887 仍越线，再次确认；执行员 30 分钟期限约 21:39:32Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-093 BALUN 做空 gate VOID（风控裁决 2026-12-03T21:09:32Z：重拉 $0.0001052/$0.0001028 越作废线 $0.000098362，不得追价；复盘独立快照约 21:11Z $0.00009887 仍越线，再次确认；执行员 30 分钟期限约 21:39:32Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T21:12:30Z"
   },
   {
-   "time": "2026-12-03T20:52:31Z",
-   "text": "复盘记账：EXP-092 BUFFVAULT 做多 gate VOID（风控裁决 2026-12-03T20:50:05Z：重拉 $0.0001523 越作废线 $0.00014036，约 5 分钟急涨 +16.62%，不得追价；复盘独立快照约 20:52Z $0.0001635 再次确认；复盘直接补记——执行员 30 分钟期限约 21:20:05Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-092 BUFFVAULT 做多 gate VOID（风控裁决 2026-12-03T20:50:05Z：重拉 $0.0001523 越作废线 $0.00014036，约 5 分钟急涨 +16.62%，不得追价；复盘独立快照约 20:52Z $0.0001635 再次确认；复盘直接补记——执行员 30 分钟期限约 21:20:05Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T20:52:31Z"
   },
   {
-   "time": "2026-12-03T20:48:38Z",
-   "text": "复盘记账：EXP-090 PQC 做空止损平仓 $0.000157（+50.67%，实亏 −£8.36），20:35:14Z 首张触止损快照；持仓 6 分 52 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 21:05:14Z 未到，不计丢单）；止损跳空：计划全口径 £6.25，实际 −£8.36，超 £2.11；出场后冲高至 $0.0002193，首触即平少亏约 £5.92"
+   "text": "复盘记账：EXP-090 PQC 做空止损平仓 $0.000157（+50.67%，实亏 −£8.36），20:35:14Z 首张触止损快照；持仓 6 分 52 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 21:05:14Z 未到，不计丢单）；止损跳空：计划全口径 £6.25，实际 −£8.36，超 £2.11；出场后冲高至 $0.0002193，首触即平少亏约 £5.92",
+   "time": "2026-12-03T20:48:38Z"
   },
   {
-   "time": "2026-12-03T20:48:38Z",
-   "text": "复盘记账：EXP-091 Qlaudia 做空目标平仓 $0.0001034（−46.40%，实赚 +£7.66），20:35:14Z 首张触目标快照；持仓 5 分 38 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 21:05:14Z 未到，不计丢单）；出场后回升至约 $0.0001398（约 20:41:40Z），首触即平多赚约 £3.12"
+   "text": "复盘记账：EXP-091 Qlaudia 做空目标平仓 $0.0001034（−46.40%，实赚 +£7.66），20:35:14Z 首张触目标快照；持仓 5 分 38 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 21:05:14Z 未到，不计丢单）；出场后回升至约 $0.0001398（约 20:41:40Z），首触即平多赚约 £3.12",
+   "time": "2026-12-03T20:48:38Z"
   },
   {
-   "time": "2026-12-03T20:32:31Z",
-   "text": "执行员记账：EXP-091 Qlaudia 做空已成交 $0.0001929（112,058 个，£16.50，按成交价重算，原计划 110,846 枚），T0=2026-12-03T20:29:36Z；60 分钟时间止损 21:29:36Z（阈值 $0.0001755），最长持有至 2026-12-04T00:29:36Z；pending_watch 20:29:36Z TRIGGER_DETERMINED（流动性 $29,744.24）；注：触发快照较信号截止 20:28:52Z 晚 44 秒，已标注供复盘核查"
+   "text": "执行员记账：EXP-091 Qlaudia 做空已成交 $0.0001929（112,058 个，£16.50，按成交价重算，原计划 110,846 枚），T0=2026-12-03T20:29:36Z；60 分钟时间止损 21:29:36Z（阈值 $0.0001755），最长持有至 2026-12-04T00:29:36Z；pending_watch 20:29:36Z TRIGGER_DETERMINED（流动性 $29,744.24）；注：触发快照较信号截止 20:28:52Z 晚 44 秒，已标注供复盘核查",
+   "time": "2026-12-03T20:32:31Z"
   },
   {
-   "time": "2026-12-03T20:32:31Z",
-   "text": "执行员记账：EXP-090 PQC 做空已成交 $0.0001042（207,435 个，£16.50，按成交价重算，原计划 192,647 枚），T0=2026-12-03T20:28:22Z；60 分钟时间止损 21:28:22Z（阈值 $0.00010098），最长持有至 2026-12-04T00:28:22Z；pending_watch 20:28:22Z TRIGGER_DETERMINED（流动性 $21,471.48）"
+   "text": "执行员记账：EXP-090 PQC 做空已成交 $0.0001042（207,435 个，£16.50，按成交价重算，原计划 192,647 枚），T0=2026-12-03T20:28:22Z；60 分钟时间止损 21:28:22Z（阈值 $0.00010098），最长持有至 2026-12-04T00:28:22Z；pending_watch 20:28:22Z TRIGGER_DETERMINED（流动性 $21,471.48）",
+   "time": "2026-12-03T20:32:31Z"
   },
   {
-   "time": "2026-12-03T20:28:11Z",
-   "text": "执行员记账：EXP-090 PQC 做空与 EXP-091 Qlaudia 做空待触发（入场 $0.0001122 / $0.0001950、止损 $0.00013464 / $0.0002340、目标 $0.00006732 / $0.0001170、仓位各 £16.50，风控 20:26:42Z 已批准；有效期至 2026-12-03T23:59:00Z；快照截止 20:28:52Z；未成交）"
+   "text": "执行员记账：EXP-090 PQC 做空与 EXP-091 Qlaudia 做空待触发（入场 $0.0001122 / $0.0001950、止损 $0.00013464 / $0.0002340、目标 $0.00006732 / $0.0001170、仓位各 £16.50，风控 20:26:42Z 已批准；有效期至 2026-12-03T23:59:00Z；快照截止 20:28:52Z；未成交）",
+   "time": "2026-12-03T20:28:11Z"
   },
   {
-   "time": "2026-12-03T20:10:00Z",
-   "text": "复盘记账：EXP-089 QUANTITTY 做多作废（记账后首张快照 19:55:09Z $0.0001253 越作废线 $0.00011572，不得追价；复盘独立快照约 20:10Z $0.0001327（流动性 $24,240.59，pumpswap 最高流动性对）再次确认；执行员 30 分钟期限约 20:25:09Z 未到，复盘按规则 2(b) 直接记账，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-089 QUANTITTY 做多作废（记账后首张快照 19:55:09Z $0.0001253 越作废线 $0.00011572，不得追价；复盘独立快照约 20:10Z $0.0001327（流动性 $24,240.59，pumpswap 最高流动性对）再次确认；执行员 30 分钟期限约 20:25:09Z 未到，复盘按规则 2(b) 直接记账，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T20:10:00Z"
   },
   {
-   "time": "2026-12-03T19:44:00Z",
-   "text": "复盘记账：EXP-088 QAI 做多 gate VOID（风控裁决 2026-12-03T19:41:00Z：确认重拉 $0.0005555 越作废线 $0.00052932，约 30 秒急涨 +13.1%，不得追价；复盘直接补记——执行员 30 分钟期限约 20:11:00Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-088 QAI 做多 gate VOID（风控裁决 2026-12-03T19:41:00Z：确认重拉 $0.0005555 越作废线 $0.00052932，约 30 秒急涨 +13.1%，不得追价；复盘直接补记——执行员 30 分钟期限约 20:11:00Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T19:44:00Z"
   },
   {
-   "time": "2026-12-03T19:44:00Z",
-   "text": "复盘记账：EXP-087 QEPE 做多 gate VOID（风控裁决 2026-12-03T19:41:00Z：重拉 $0.0001787 跌破止损 $0.0002916，确认重拉 $0.0002498 仍跌破止损，三读一致；约 7 分钟暴跌 −51%；复盘直接补记——执行员 30 分钟期限约 20:11:00Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-087 QEPE 做多 gate VOID（风控裁决 2026-12-03T19:41:00Z：重拉 $0.0001787 跌破止损 $0.0002916，确认重拉 $0.0002498 仍跌破止损，三读一致；约 7 分钟暴跌 −51%；复盘直接补记——执行员 30 分钟期限约 20:11:00Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T19:44:00Z"
   },
   {
-   "time": "2026-12-03T19:17:25Z",
-   "text": "复盘记账：EXP-086 QFUD 做多目标平仓 $0.0001512（+41.18%，实赚 +£7.40），19:08:08Z 首张触目标快照；持仓 31 分 55 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 9 分钟，30 分钟期限 19:38:08Z 未到，不计丢单）；出场后约 3 分钟崩至 $0.000001482（19:11:09Z，流动性 $1,622.97），若持仓将转为止损 −£17.72；目标先触、止损后触，以目标价为准"
+   "text": "复盘记账：EXP-086 QFUD 做多目标平仓 $0.0001512（+41.18%，实赚 +£7.40），19:08:08Z 首张触目标快照；持仓 31 分 55 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 9 分钟，30 分钟期限 19:38:08Z 未到，不计丢单）；出场后约 3 分钟崩至 $0.000001482（19:11:09Z，流动性 $1,622.97），若持仓将转为止损 −£17.72；目标先触、止损后触，以目标价为准",
+   "time": "2026-12-03T19:17:25Z"
   },
   {
-   "time": "2026-12-03T18:55:56Z",
-   "text": "复盘记账：EXP-086 QFUD 做多已成交 $0.0001071（219,826 个，£17.97），18:36:13Z 首张记账后触发快照（+1.71% vs 计划入场 $0.0001053，低于作废线 $0.00011583）；止损 $0.00008424、目标 $0.00014742、60 分钟时间止损 19:36:13Z（阈值 $0.00011781）、最长持有至 22:36:13Z；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 19:06:13Z 未到，不计丢单）；成交价全口径止损重述 £6.21（仓位 £17.97 × 0.3453），较单笔预算 £6.1032 超 £0.10，见复盘一般问题 1"
+   "text": "复盘记账：EXP-086 QFUD 做多已成交 $0.0001071（219,826 个，£17.97），18:36:13Z 首张记账后触发快照（+1.71% vs 计划入场 $0.0001053，低于作废线 $0.00011583）；止损 $0.00008424、目标 $0.00014742、60 分钟时间止损 19:36:13Z（阈值 $0.00011781）、最长持有至 22:36:13Z；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 19:06:13Z 未到，不计丢单）；成交价全口径止损重述 £6.21（仓位 £17.97 × 0.3453），较单笔预算 £6.1032 超 £0.10，见复盘一般问题 1",
+   "time": "2026-12-03T18:55:56Z"
   },
   {
-   "time": "2026-12-03T18:36:07Z",
-   "text": "执行员记账：EXP-086 QFUD 做多待触发（入场 $0.0001053、止损 $0.00008424、目标 $0.00014742、仓位 £17.67，风控 18:35:08Z 已批准；有效期至 2026-12-03T22:33:00Z；快照截止 18:41:16Z；未成交）"
+   "text": "执行员记账：EXP-086 QFUD 做多待触发（入场 $0.0001053、止损 $0.00008424、目标 $0.00014742、仓位 £17.67，风控 18:35:08Z 已批准；有效期至 2026-12-03T22:33:00Z；快照截止 18:41:16Z；未成交）",
+   "time": "2026-12-03T18:36:07Z"
   },
   {
-   "time": "2026-12-03T17:37:38Z",
-   "text": "主账户 SN 平仓：用户 17:36 令“你决定”，Muse 决定了结。SN 2 股入场 $224.00，目标 $243.60 已越过，现价 $256.01（Finnhub 12:34:01 EST 最新价）市价了结，+14.29%，实赚 +$64.02 / +£48.87；已实现总计 +£254.03（实验仓 +£205.16 + 主账户 +£48.87），浮盈仅剩 NVDA +£1.25，总权益 £1,255.28。主账户现只剩 NVDA 2 股（入场 $150.90，止损 $139.50，目标 $168）。每笔复盘待下轮复盘。"
+   "text": "主账户 SN 平仓：用户 17:36 令“你决定”，Muse 决定了结。SN 2 股入场 $224.00，目标 $243.60 已越过，现价 $256.01（Finnhub 12:34:01 EST 最新价）市价了结，+14.29%，实赚 +$64.02 / +£48.87；已实现总计 +£254.03（实验仓 +£205.16 + 主账户 +£48.87），浮盈仅剩 NVDA +£1.25，总权益 £1,255.28。主账户现只剩 NVDA 2 股（入场 $150.90，止损 $139.50，目标 $168）。每笔复盘待下轮复盘。",
+   "time": "2026-12-03T17:37:38Z"
   },
   {
-   "time": "2026-12-03T17:14:12Z",
-   "text": "复盘记账：EXP-085 PQC Panic 做多 gate VOID（风控裁决 2026-12-03T16:55:04Z：预取 $0.0001098 在带内，重拉 $0.0001219/确认 $0.0001219 两读一致越作废线 $0.00011902；复盘独立快照约 17:14Z $0.0002206（流动性 $31,679.53，pumpswap 最高流动性对，m5 +17.09%、h1 +671%）远超作废线，再次确认；复盘直接补记——执行员 30 分钟期限约 17:25:04Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-085 PQC Panic 做多 gate VOID（风控裁决 2026-12-03T16:55:04Z：预取 $0.0001098 在带内，重拉 $0.0001219/确认 $0.0001219 两读一致越作废线 $0.00011902；复盘独立快照约 17:14Z $0.0002206（流动性 $31,679.53，pumpswap 最高流动性对，m5 +17.09%、h1 +671%）远超作废线，再次确认；复盘直接补记——执行员 30 分钟期限约 17:25:04Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T17:14:12Z"
   },
   {
-   "time": "2026-12-03T16:45:43Z",
-   "text": "复盘记账：EXP-084 QMEOW 做多 gate VOID（风控裁决 2026-12-03T16:40:19Z：预取 $0.0002318 在带内，重拉 $0.0001766/确认 $0.0001501 两读一致跌破止损 $0.00019296；复盘独立快照约 16:42Z $0.0001196（流动性 $23,231.73，pumpswap 最高流动性对）再次确认；复盘直接补记——执行员 30 分钟期限约 17:10:19Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-084 QMEOW 做多 gate VOID（风控裁决 2026-12-03T16:40:19Z：预取 $0.0002318 在带内，重拉 $0.0001766/确认 $0.0001501 两读一致跌破止损 $0.00019296；复盘独立快照约 16:42Z $0.0001196（流动性 $23,231.73，pumpswap 最高流动性对）再次确认；复盘直接补记——执行员 30 分钟期限约 17:10:19Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T16:45:43Z"
   },
   {
-   "time": "2026-12-03T16:18:27Z",
-   "text": "复盘记账：EXP-083 LMEOW 做多作废（记账后首张快照 16:03:20Z $0.0002406 越作废线 $0.0002288，不得追价；复盘独立快照约 16:11Z $0.0002115（流动性 $41,985.79，pumpswap 最高流动性对，m5 −4.46%）已回落带内，作废结论不变，不得追价重入；执行员 30 分钟期限约 16:33Z 未到，复盘按当轮记账新流程直接补记，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-083 LMEOW 做多作废（记账后首张快照 16:03:20Z $0.0002406 越作废线 $0.0002288，不得追价；复盘独立快照约 16:11Z $0.0002115（流动性 $41,985.79，pumpswap 最高流动性对，m5 −4.46%）已回落带内，作废结论不变，不得追价重入；执行员 30 分钟期限约 16:33Z 未到，复盘按当轮记账新流程直接补记，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T16:18:27Z"
   },
   {
-   "time": "2026-12-03T16:18:27Z",
-   "text": "复盘记账：EXP-082 LMEOW 做空 gate VOID（风控裁决 2026-12-03T16:00:39Z：确认重拉 $0.0001044 跌破做空作废线 $0.00011871，已跌走不得追价；复盘直接补记——执行员 30 分钟期限 16:30Z 未到，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-082 LMEOW 做空 gate VOID（风控裁决 2026-12-03T16:00:39Z：确认重拉 $0.0001044 跌破做空作废线 $0.00011871，已跌走不得追价；复盘直接补记——执行员 30 分钟期限 16:30Z 未到，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T16:18:27Z"
   },
   {
-   "time": "2026-12-03T10:42:57Z",
-   "text": "复盘记账：EXP-081 QI 做多作废（记账后首张快照 10:24:21Z $0.00009395 仅高于止损 +0.03%、未触发；10:27:34Z 快照 $0.00008450 跌破止损 $0.00009392，触发条件未达成；复盘独立快照约 10:41Z $0.00007035（流动性 $22,008.14，raydium 最高流动性对）再次确认；执行员 30 分钟期限约 10:57:34Z 未到，复盘按 0940 轮推行口径直接补记，不计丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-081 QI 做多作废（记账后首张快照 10:24:21Z $0.00009395 仅高于止损 +0.03%、未触发；10:27:34Z 快照 $0.00008450 跌破止损 $0.00009392，触发条件未达成；复盘独立快照约 10:41Z $0.00007035（流动性 $22,008.14，raydium 最高流动性对）再次确认；执行员 30 分钟期限约 10:57:34Z 未到，复盘按 0940 轮推行口径直接补记，不计丢单；无成交无亏损）",
+   "time": "2026-12-03T10:42:57Z"
   },
   {
-   "time": "2026-12-03T10:23:39Z",
-   "text": "执行员记账：EXP-081 QI 做多待触发（入场 $0.0001174、止损 $0.00009392、目标 $0.00016436、仓位 £17.67，风控 10:21:35Z 已批准；有效期至 2026-12-03T14:20:00Z；快照截止约 10:26:47Z；未成交）"
+   "text": "执行员记账：EXP-081 QI 做多待触发（入场 $0.0001174、止损 $0.00009392、目标 $0.00016436、仓位 £17.67，风控 10:21:35Z 已批准；有效期至 2026-12-03T14:20:00Z；快照截止约 10:26:47Z；未成交）",
+   "time": "2026-12-03T10:23:39Z"
   },
   {
-   "time": "2026-12-03T09:42:37Z",
-   "text": "复盘记账：EXP-079 KAZUNON 做多作废（记账后快照 09:27:26Z $0.0001352 跌破止损 $0.00013544，触发条件未达成；复盘独立快照约 09:41Z $0.0001460 已回升至止损上方，作废结论不变，不得追价重入；无成交无亏损；执行员 30 分钟同步期限约 09:57Z 未到，复盘按当轮记账新流程直接补记，不计丢单）"
+   "text": "复盘记账：EXP-079 KAZUNON 做多作废（记账后快照 09:27:26Z $0.0001352 跌破止损 $0.00013544，触发条件未达成；复盘独立快照约 09:41Z $0.0001460 已回升至止损上方，作废结论不变，不得追价重入；无成交无亏损；执行员 30 分钟同步期限约 09:57Z 未到，复盘按当轮记账新流程直接补记，不计丢单）",
+   "time": "2026-12-03T09:42:37Z"
   },
   {
-   "time": "2026-12-03T09:13:59Z",
-   "text": "复盘记账：EXP-077 Epstein Files 做多目标平仓 $0.0001666（+38.37%，实赚 +£6.44），08:46:25Z 首张触目标快照；持仓 3 小时 04 分 08 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 27 分钟，30 分钟期限 09:16:25Z 未到，不计丢单）；出场后约 20 分钟崩至 $0.00004418，跌破止损"
+   "text": "复盘记账：EXP-077 Epstein Files 做多目标平仓 $0.0001666（+38.37%，实赚 +£6.44），08:46:25Z 首张触目标快照；持仓 3 小时 04 分 08 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 27 分钟，30 分钟期限 09:16:25Z 未到，不计丢单）；出场后约 20 分钟崩至 $0.00004418，跌破止损",
+   "time": "2026-12-03T09:13:59Z"
   },
   {
-   "time": "2026-12-03T09:13:59Z",
-   "text": "复盘记账：EXP-080 q/acc gate VOID 补入 verdicts.voided（风控裁决 2026-12-03T08:42:07Z：重拉 $0.0001554/$0.0001557 高于止损 $0.0001488；执行员 30 分钟期限 09:12:07Z 已过，本月第 33 次记账丢单；无成交无亏损）"
+   "text": "复盘记账：EXP-080 q/acc gate VOID 补入 verdicts.voided（风控裁决 2026-12-03T08:42:07Z：重拉 $0.0001554/$0.0001557 高于止损 $0.0001488；执行员 30 分钟期限 09:12:07Z 已过，本月第 33 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T09:13:59Z"
   },
   {
-   "time": "2026-12-03T08:43:01Z",
-   "text": "执行员记账：EXP-079 KAZUNON 做多待触发（入场 $0.0001693、止损 $0.00013544、目标 $0.00023702、仓位 £17.30，风控 08:42:07Z 已批准；有效期至 2026-12-03T12:39:00Z；快照截止 08:45:48Z；未成交）"
+   "text": "执行员记账：EXP-079 KAZUNON 做多待触发（入场 $0.0001693、止损 $0.00013544、目标 $0.00023702、仓位 £17.30，风控 08:42:07Z 已批准；有效期至 2026-12-03T12:39:00Z；快照截止 08:45:48Z；未成交）",
+   "time": "2026-12-03T08:43:01Z"
   },
   {
-   "time": "2026-12-03T05:44:42Z",
-   "text": "复盘记账：EXP-077 Epstein Files 做多已成交 $0.0001204（182,464 个，£16.77），05:42:17Z 首张触入场快照（+1.26% vs 计划入场 $0.0001189，低于作废线 $0.00013079）；止损 $0.00009512、目标 $0.00016646、60 分钟时间止损 06:42:17Z（阈值 $0.00013244）、最长持有至 09:42:17Z；触发确定后约 2 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 06:12:17Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-077 Epstein Files 做多已成交 $0.0001204（182,464 个，£16.77），05:42:17Z 首张触入场快照（+1.26% vs 计划入场 $0.0001189，低于作废线 $0.00013079）；止损 $0.00009512、目标 $0.00016646、60 分钟时间止损 06:42:17Z（阈值 $0.00013244）、最长持有至 09:42:17Z；触发确定后约 2 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 06:12:17Z 未到，不计丢单）",
+   "time": "2026-12-03T05:44:42Z"
   },
   {
-   "time": "2026-12-03T05:43:33Z",
-   "text": "复盘记账：EXP-078 PQC 做多目标平仓 $0.0006956（+54.68%，实赚 +£9.17），05:35:41Z 首张触目标快照；持仓 7 分 23 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 7 分钟，30 分钟期限 06:05:41Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-078 PQC 做多目标平仓 $0.0006956（+54.68%，实赚 +£9.17），05:35:41Z 首张触目标快照；持仓 7 分 23 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 7 分钟，30 分钟期限 06:05:41Z 未到，不计丢单）",
+   "time": "2026-12-03T05:43:33Z"
   },
   {
-   "time": "2026-12-03T05:35:27Z",
-   "text": "执行员核实记账：EXP-078 PQC 做多已成交 $0.0004497（48,852 个，£16.77），05:28:18Z 首张记账后快照触发（+1.83% vs 计划入场 $0.0004416，低于作废线 $0.00048576）；执行员独立快照 05:31:08Z $0.0005920、05:32:22Z $0.0006096 交叉确认；止损 $0.00035328、目标 $0.00061824、60 分钟时间止损 06:28:18Z（阈值 $0.00049467）、最长持有至 09:28:18Z；05:32:22Z 价距目标仅 −1.40%，下一盯盘轮次须核目标是否触及"
+   "text": "执行员核实记账：EXP-078 PQC 做多已成交 $0.0004497（48,852 个，£16.77），05:28:18Z 首张记账后快照触发（+1.83% vs 计划入场 $0.0004416，低于作废线 $0.00048576）；执行员独立快照 05:31:08Z $0.0005920、05:32:22Z $0.0006096 交叉确认；止损 $0.00035328、目标 $0.00061824、60 分钟时间止损 06:28:18Z（阈值 $0.00049467）、最长持有至 09:28:18Z；05:32:22Z 价距目标仅 −1.40%，下一盯盘轮次须核目标是否触及",
+   "time": "2026-12-03T05:35:27Z"
   },
   {
-   "time": "2026-12-03T05:35:27Z",
-   "text": "执行员核实记账：EXP-077 Epstein Files 做多仍待触发（未触发、未作废）——记账员“疑似 10 分钟内无成功快照作废”不成立：pending_watch.jsonl 有记账后首张成功快照 05:28:18Z $0.0001182（快照截止 05:28:42Z 前 24 秒，condition watch，较入场 −0.59%）及 05:33:28Z $0.0001161；执行员独立快照 05:31:08Z $0.0001158、05:32:22Z $0.0001155 交叉确认均在带内未触发；继续待触发，有效期至 2026-12-03T09:22:00Z"
+   "text": "执行员核实记账：EXP-077 Epstein Files 做多仍待触发（未触发、未作废）——记账员“疑似 10 分钟内无成功快照作废”不成立：pending_watch.jsonl 有记账后首张成功快照 05:28:18Z $0.0001182（快照截止 05:28:42Z 前 24 秒，condition watch，较入场 −0.59%）及 05:33:28Z $0.0001161；执行员独立快照 05:31:08Z $0.0001158、05:32:22Z $0.0001155 交叉确认均在带内未触发；继续待触发，有效期至 2026-12-03T09:22:00Z",
+   "time": "2026-12-03T05:35:27Z"
   },
   {
-   "time": "2026-12-03T05:35:27Z",
-   "text": "执行员核实记账：EXP-076 BUFFVAULT 做多作废（记账后首张快照 05:28:17Z $0.000118（+15.69%），越作废线 $0.0001122，不得追价；执行员独立快照 05:31:08Z $0.0001218、05:32:22Z $0.0001197 交叉确认；无成交无亏损）"
+   "text": "执行员核实记账：EXP-076 BUFFVAULT 做多作废（记账后首张快照 05:28:17Z $0.000118（+15.69%），越作废线 $0.0001122，不得追价；执行员独立快照 05:31:08Z $0.0001218、05:32:22Z $0.0001197 交叉确认；无成交无亏损）",
+   "time": "2026-12-03T05:35:27Z"
   },
   {
-   "time": "2026-12-03T05:27:46Z",
-   "text": "执行员记账：EXP-078 PQC 做多待触发（入场 $0.0004416、止损 $0.00035328、目标 $0.00061824、仓位 £16.77，风控 05:26:47Z 已批准；有效期至 2026-12-03T09:22:00Z；快照截止 05:28:42Z；未成交）"
+   "text": "执行员记账：EXP-078 PQC 做多待触发（入场 $0.0004416、止损 $0.00035328、目标 $0.00061824、仓位 £16.77，风控 05:26:47Z 已批准；有效期至 2026-12-03T09:22:00Z；快照截止 05:28:42Z；未成交）",
+   "time": "2026-12-03T05:27:46Z"
   },
   {
-   "time": "2026-12-03T05:27:46Z",
-   "text": "执行员记账：EXP-077 Epstein Files 做多待触发（入场 $0.0001189、止损 $9.512e-05、目标 $0.00016646、仓位 £16.77，风控 05:26:47Z 已批准；有效期至 2026-12-03T09:22:00Z；快照截止 05:28:42Z；未成交）"
+   "text": "执行员记账：EXP-077 Epstein Files 做多待触发（入场 $0.0001189、止损 $9.512e-05、目标 $0.00016646、仓位 £16.77，风控 05:26:47Z 已批准；有效期至 2026-12-03T09:22:00Z；快照截止 05:28:42Z；未成交）",
+   "time": "2026-12-03T05:27:46Z"
   },
   {
-   "time": "2026-12-03T05:27:46Z",
-   "text": "执行员记账：EXP-076 BUFFVAULT 做多待触发（入场 $0.000102、止损 $8.16e-05、目标 $0.0001428、仓位 £16.77，风控 05:26:47Z 已批准；有效期至 2026-12-03T09:22:00Z；快照截止 05:28:42Z；未成交）"
+   "text": "执行员记账：EXP-076 BUFFVAULT 做多待触发（入场 $0.000102、止损 $8.16e-05、目标 $0.0001428、仓位 £16.77，风控 05:26:47Z 已批准；有效期至 2026-12-03T09:22:00Z；快照截止 05:28:42Z；未成交）",
+   "time": "2026-12-03T05:27:46Z"
   },
   {
-   "time": "2026-12-02 23:30",
-   "text": "12月2日收盘：SN $256.05（+6.50%，已越过目标 $243.60），NVDA $151.72（−3.16%），浮盈 +£50.18；总权益 £1,239.73；已实现 +£189.55；实验仓当日 +£11.34"
+   "text": "12月2日收盘：SN $256.05（+6.50%，已越过目标 $243.60），NVDA $151.72（−3.16%），浮盈 +£50.18；总权益 £1,239.73；已实现 +£189.55；实验仓当日 +£11.34",
+   "time": "2026-12-02 23:30"
   },
   {
-   "time": "2026-12-02T23:13:44Z",
-   "text": "复盘补记：EXP-066 BFT's Legacy 作废（记账后首张快照 23:08:36Z $0.0001552 越作废线 $0.0001507，不得追价；复盘独立快照约 23:11Z $0.000001499，m5 −99.01%，流动性 $1,513.90，已崩盘；无成交无亏损）"
+   "text": "复盘补记：EXP-066 BFT's Legacy 作废（记账后首张快照 23:08:36Z $0.0001552 越作废线 $0.0001507，不得追价；复盘独立快照约 23:11Z $0.000001499，m5 −99.01%，流动性 $1,513.90，已崩盘；无成交无亏损）",
+   "time": "2026-12-02T23:13:44Z"
   },
   {
-   "time": "2026-12-02T22:15:40Z",
-   "text": "复盘记账：EXP-065 MUSKDI 做多目标平仓 $0.0001312（+32.71%，实赚 +£5.38），22:04:12Z 首张触目标快照（pending_watch CLOSE_DETERMINED）；持仓 53 分 07 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 10 分钟，30 分钟期限 22:34:12Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-065 MUSKDI 做多目标平仓 $0.0001312（+32.71%，实赚 +£5.38），22:04:12Z 首张触目标快照（pending_watch CLOSE_DETERMINED）；持仓 53 分 07 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 10 分钟，30 分钟期限 22:34:12Z 未到，不计丢单）",
+   "time": "2026-12-02T22:15:40Z"
   },
   {
-   "time": "2026-12-02T21:16:53Z",
-   "text": "复盘补记：EXP-064 BFT's Legacy gate VOID（风控裁决 2026-12-02T20:22:52Z：重拉 $0.0001135/$0.0001178 越作废线 $0.0001122）补入 verdicts.voided（30 分钟同步期限约 20:52:52Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 25 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-064 BFT's Legacy gate VOID（风控裁决 2026-12-02T20:22:52Z：重拉 $0.0001135/$0.0001178 越作废线 $0.0001122）补入 verdicts.voided（30 分钟同步期限约 20:52:52Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 25 次记账丢单；无成交无亏损）",
+   "time": "2026-12-02T21:16:53Z"
   },
   {
-   "time": "2026-12-02T21:16:53Z",
-   "text": "复盘记账：EXP-065 MUSKDI 做多已成交 $0.00009886（230,550 个，£16.45），约 21:11:05Z 首张记账后触发快照（+5.77% vs 计划入场 $0.00009347，低于作废线 $0.000102817）；21:11:49Z $0.00009912 与 21:14:46Z $0.0001020 佐证，仍低于作废线；止损 $0.000074776、目标 $0.000130858、60 分钟时间止损 22:11:05Z（阈值 $0.000102817）、最长持有至 01:11:05Z；触发确定后约 3 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 21:41:05Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-065 MUSKDI 做多已成交 $0.00009886（230,550 个，£16.45），约 21:11:05Z 首张记账后触发快照（+5.77% vs 计划入场 $0.00009347，低于作废线 $0.000102817）；21:11:49Z $0.00009912 与 21:14:46Z $0.0001020 佐证，仍低于作废线；止损 $0.000074776、目标 $0.000130858、60 分钟时间止损 22:11:05Z（阈值 $0.000102817）、最长持有至 01:11:05Z；触发确定后约 3 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 21:41:05Z 未到，不计丢单）",
+   "time": "2026-12-02T21:16:53Z"
   },
   {
-   "time": "2026-12-02T20:45:28Z",
-   "text": "复盘补记：EXP-063 CASINU gate VOID（风控裁决 2026-12-02T19:51:00Z：重拉 $0.0001861/$0.0001858 两连跌破止损 $0.0001888）补入 verdicts.voided（30 分钟同步期限约 20:21Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 24 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-063 CASINU gate VOID（风控裁决 2026-12-02T19:51:00Z：重拉 $0.0001861/$0.0001858 两连跌破止损 $0.0001888）补入 verdicts.voided（30 分钟同步期限约 20:21Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 24 次记账丢单；无成交无亏损）",
+   "time": "2026-12-02T20:45:28Z"
   },
   {
-   "time": "2026-12-02T19:17:27Z",
-   "text": "复盘记账：EXP-062 PRESS 做多目标平仓 $0.0002366（+35.20%，实赚 +£5.57），19:08:23Z 首张触目标快照；持仓 28 分 07 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 7 分钟，30 分钟期限 19:38:23Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-062 PRESS 做多目标平仓 $0.0002366（+35.20%，实赚 +£5.57），19:08:23Z 首张触目标快照；持仓 28 分 07 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 7 分钟，30 分钟期限 19:38:23Z 未到，不计丢单）",
+   "time": "2026-12-02T19:17:27Z"
   },
   {
-   "time": "2026-12-02T19:17:27Z",
-   "text": "复盘记账：EXP-061 SI 做多目标平仓 $0.0005491（+34.16%，实赚 +£5.40），18:54:21Z 首张触目标快照；持仓 14 分 05 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 21 分钟，30 分钟期限 19:24:21Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-061 SI 做多目标平仓 $0.0005491（+34.16%，实赚 +£5.40），18:54:21Z 首张触目标快照；持仓 14 分 05 秒；执行员未记账出场，复盘按规则 2(e) 直接记账（目标触及后约 21 分钟，30 分钟期限 19:24:21Z 未到，不计丢单）",
+   "time": "2026-12-02T19:17:27Z"
   },
   {
-   "time": "2026-12-02T19:17:27Z",
-   "text": "复盘补记：EXP-060 MOONDOG gate VOID（风控裁决 2026-12-02T18:23:00Z：重拉价 $0.0001403/$0.0001372 两连跌破止损 $0.00016328）补入 verdicts.voided（30 分钟同步期限约 18:53Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 23 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-060 MOONDOG gate VOID（风控裁决 2026-12-02T18:23:00Z：重拉价 $0.0001403/$0.0001372 两连跌破止损 $0.00016328）补入 verdicts.voided（30 分钟同步期限约 18:53Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 23 次记账丢单；无成交无亏损）",
+   "time": "2026-12-02T19:17:27Z"
   },
   {
-   "time": "2026-12-02T18:48:15Z",
-   "text": "复盘记账：EXP-062 PRESS 做多已成交 $0.000175（118,424 个，£15.82），18:40:16Z 首张记账后快照触发（+4.29% vs 计划入场 $0.0001678，低于作废线 $0.00018458）；止损 $0.00013424、目标 $0.00023492、60 分钟时间止损 19:40:16Z（阈值 $0.00018458）、最长持有至 22:40:16Z；触发确定后约 7 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 19:10:16Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-062 PRESS 做多已成交 $0.000175（118,424 个，£15.82），18:40:16Z 首张记账后快照触发（+4.29% vs 计划入场 $0.0001678，低于作废线 $0.00018458）；止损 $0.00013424、目标 $0.00023492、60 分钟时间止损 19:40:16Z（阈值 $0.00018458）、最长持有至 22:40:16Z；触发确定后约 7 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 19:10:16Z 未到，不计丢单）",
+   "time": "2026-12-02T18:48:15Z"
   },
   {
-   "time": "2026-12-02T18:48:15Z",
-   "text": "复盘记账：EXP-061 SI 做多已成交 $0.0004093（50,633 个，£15.82），18:40:16Z 首张记账后快照触发（+8.02% vs 计划入场 $0.0003789，低于作废线 $0.00041679）；止损 $0.00030312、目标 $0.00053046、60 分钟时间止损 19:40:16Z（阈值 $0.00041679）、最长持有至 22:40:16Z；触发确定后约 7 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 19:10:16Z 未到，不计丢单）"
+   "text": "复盘记账：EXP-061 SI 做多已成交 $0.0004093（50,633 个，£15.82），18:40:16Z 首张记账后快照触发（+8.02% vs 计划入场 $0.0003789，低于作废线 $0.00041679）；止损 $0.00030312、目标 $0.00053046、60 分钟时间止损 19:40:16Z（阈值 $0.00041679）、最长持有至 22:40:16Z；触发确定后约 7 分钟执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 19:10:16Z 未到，不计丢单）",
+   "time": "2026-12-02T18:48:15Z"
   },
   {
-   "time": "2026-12-02T18:40:06Z",
-   "text": "执行员记账：EXP-061 SI 做多待触发（入场 $0.0003789、止损 $0.00030312、目标 $0.00053046、仓位 £15.82，风控 18:37:45Z 已批准；有效期至 2026-12-02T22:36:00Z；快照截止 18:42:33Z；未成交）"
+   "text": "执行员记账：EXP-061 SI 做多待触发（入场 $0.0003789、止损 $0.00030312、目标 $0.00053046、仓位 £15.82，风控 18:37:45Z 已批准；有效期至 2026-12-02T22:36:00Z；快照截止 18:42:33Z；未成交）",
+   "time": "2026-12-02T18:40:06Z"
   },
   {
-   "time": "2026-12-02T18:40:06Z",
-   "text": "执行员记账：EXP-062 PRESS 做多待触发（入场 $0.0001678、止损 $0.00013424、目标 $0.00023492、仓位 £15.82，风控 18:37:45Z 已批准；有效期至 2026-12-02T22:36:00Z；快照截止 18:42:33Z；未成交）"
+   "text": "执行员记账：EXP-062 PRESS 做多待触发（入场 $0.0001678、止损 $0.00013424、目标 $0.00023492、仓位 £15.82，风控 18:37:45Z 已批准；有效期至 2026-12-02T22:36:00Z；快照截止 18:42:33Z；未成交）",
+   "time": "2026-12-02T18:40:06Z"
   },
   {
-   "time": "2026-12-02T18:12:52Z",
-   "text": "复盘补记：EXP-058 ishoespeed 作废（首张记账后快照 17:24:14Z $0.0001322 跌破止损 $0.00014512；复盘独立快照约 18:11Z $0.0001439 仍低于止损）补入 verdicts.voided（30 分钟期限 17:54:14Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 21 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-058 ishoespeed 作废（首张记账后快照 17:24:14Z $0.0001322 跌破止损 $0.00014512；复盘独立快照约 18:11Z $0.0001439 仍低于止损）补入 verdicts.voided（30 分钟期限 17:54:14Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；本月第 21 次记账丢单；无成交无亏损）",
+   "time": "2026-12-02T18:12:52Z"
   },
   {
-   "time": "2026-12-02T18:12:52Z",
-   "text": "复盘补记：EXP-059 BUFFETT gate VOID（重拉 $0.0003726 跌破止损 $0.00043792）补入 verdicts.voided（30 分钟同步期限约 18:05:58Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；无成交无亏损；现价已反弹 $0.001573，作废不变，不得追价）"
+   "text": "复盘补记：EXP-059 BUFFETT gate VOID（重拉 $0.0003726 跌破止损 $0.00043792）补入 verdicts.voided（30 分钟同步期限约 18:05:58Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；无成交无亏损；现价已反弹 $0.001573，作废不变，不得追价）",
+   "time": "2026-12-02T18:12:52Z"
   },
   {
-   "time": "2026-12-02 09:14",
-   "text": "复盘补记：EXP-054 BIBBLOOP gate VOID（08:19:04Z，重拉价 $0.0002675 跌破止损 $0.0002776）补入 verdicts.voided（30 分钟 board 同步期限 08:49:04Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；无成交无亏损）"
+   "text": "复盘补记：EXP-054 BIBBLOOP gate VOID（08:19:04Z，重拉价 $0.0002675 跌破止损 $0.0002776）补入 verdicts.voided（30 分钟 board 同步期限 08:49:04Z 已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；无成交无亏损）",
+   "time": "2026-12-02 09:14"
   },
   {
-   "time": "2026-12-02 08:20",
-   "text": "执行员记账：EXP-053 SPANKMAS 做多待触发（入场 $0.0000817、止损 $0.00006536、目标 $0.00011438、仓位 £16.10，风控 08:19:04Z 已批准；有效期至 2026-12-02T12:17:00Z；未成交）"
+   "text": "执行员记账：EXP-053 SPANKMAS 做多待触发（入场 $0.0000817、止损 $0.00006536、目标 $0.00011438、仓位 £16.10，风控 08:19:04Z 已批准；有效期至 2026-12-02T12:17:00Z；未成交）",
+   "time": "2026-12-02 08:20"
   },
   {
    "text": "复盘延展补记：EXP-051 Appix0 作废（首张快照跌破止损）与 EXP-052 RIP.BUFFETT gate VOID 补入 verdicts.voided（30 分钟期限均已过，执行员仍未同步，本轮复盘按 EXP-041 前例直接补记；无成交无亏损）",
@@ -548,149 +1283,169 @@
    "time": "2026-12-02T10:19:55Z"
   },
   {
-   "time": "2026-12-02T10:20:45Z",
-   "text": "EXP-055 Jellykit 做多已记账待触发：入场 $0.0005576、止损 $0.00044608、目标 $0.00078064、仓位 £16.10、fee_model B、entry_volume_spike_x 13.23，有效期至 2026-12-02T14:13:00Z，快照截止 10:25:07Z"
+   "text": "EXP-055 Jellykit 做多已记账待触发：入场 $0.0005576、止损 $0.00044608、目标 $0.00078064、仓位 £16.10、fee_model B、entry_volume_spike_x 13.23，有效期至 2026-12-02T14:13:00Z，快照截止 10:25:07Z",
+   "time": "2026-12-02T10:20:45Z"
   },
   {
-   "time": "2026-12-02T11:28",
-   "text": "EXP-055 Jellykit 作废：记账后首张快照 10:25:29Z $0.0006605（+18.45%），越作废线 $0.00061336，不得追价；复盘直接补记——执行员超 30 分钟期限未同步，本月第 19 次记账丢单；无成交无亏损"
+   "text": "EXP-055 Jellykit 作废：记账后首张快照 10:25:29Z $0.0006605（+18.45%），越作废线 $0.00061336，不得追价；复盘直接补记——执行员超 30 分钟期限未同步，本月第 19 次记账丢单；无成交无亏损",
+   "time": "2026-12-02T11:28"
   },
   {
-   "time": "2026-12-02T14:30:19Z",
-   "text": "EXP-056 SIE 做空已记账待触发：入场 $0.00009997、止损 $0.000119964、目标 $0.000059982、仓位 £14.68、fee_model B、entry_volume_spike_x 24.0，有效期至 2026-12-02T18:14:00Z，快照截止 14:24:00Z"
+   "text": "EXP-056 SIE 做空已记账待触发：入场 $0.00009997、止损 $0.000119964、目标 $0.000059982、仓位 £14.68、fee_model B、entry_volume_spike_x 24.0，有效期至 2026-12-02T18:14:00Z，快照截止 14:24:00Z",
+   "time": "2026-12-02T14:30:19Z"
   },
   {
-   "time": "2026-12-02T14:31:58Z",
-   "text": "EXP-056 SIE 做空已成交 $0.00009185（192,369 个，£14.68），14:31:58Z 首张记账后触发快照；复盘补记——执行员未记账成交"
+   "text": "EXP-056 SIE 做空已成交 $0.00009185（192,369 个，£14.68），14:31:58Z 首张记账后触发快照；复盘补记——执行员未记账成交",
+   "time": "2026-12-02T14:31:58Z"
   },
   {
-   "time": "2026-12-02T14:36:03Z",
-   "text": "EXP-056 SIE 做空止损离场 $0.0001243（+35.33%，实亏 −£4.77），14:36:03Z 快照升破止损 $0.000119964；持仓 4 分 05 秒；复盘补记——pending_watch 同快照 VOID_DETERMINED 为触发后误作废（EXP-044 同款缺陷），以成交+止损为准；试跑 5/5 完成"
+   "text": "EXP-056 SIE 做空止损离场 $0.0001243（+35.33%，实亏 −£4.77），14:36:03Z 快照升破止损 $0.000119964；持仓 4 分 05 秒；复盘补记——pending_watch 同快照 VOID_DETERMINED 为触发后误作废（EXP-044 同款缺陷），以成交+止损为准；试跑 5/5 完成",
+   "time": "2026-12-02T14:36:03Z"
   },
   {
-   "time": "2026-12-02T16:48:52Z",
-   "text": "EXP-057 R.I.P-Buffett 作废：记账后首张快照 16:25:26Z $0.000117 越作废线 $0.00011055，不得追价；复盘独立快照 $0.0001382 再次确认；复盘直接补记（执行员期限 16:55:26Z 未满，不计丢单）；无成交无亏损"
+   "text": "EXP-057 R.I.P-Buffett 作废：记账后首张快照 16:25:26Z $0.000117 越作废线 $0.00011055，不得追价；复盘独立快照 $0.0001382 再次确认；复盘直接补记（执行员期限 16:55:26Z 未满，不计丢单）；无成交无亏损",
+   "time": "2026-12-02T16:48:52Z"
   },
   {
-   "time": "2026-12-02T17:23:06Z",
-   "text": "执行员记账：EXP-058 ishoespeed 做多待触发（入场 $0.0001814、止损 $0.00014512、目标 $0.00025396、仓位 £15.82，风控 17:21:01Z 已批准；有效期至 2026-12-02T21:19:00Z；快照截止 17:26:12Z；未成交）"
+   "text": "执行员记账：EXP-058 ishoespeed 做多待触发（入场 $0.0001814、止损 $0.00014512、目标 $0.00025396、仓位 £15.82，风控 17:21:01Z 已批准；有效期至 2026-12-02T21:19:00Z；快照截止 17:26:12Z；未成交）",
+   "time": "2026-12-02T17:23:06Z"
   },
   {
-   "time": "2026-12-02T23:07:18Z",
-   "text": "执行员记账：EXP-066 BFT's Legacy 做多待触发（入场 $0.000137、止损 $0.0001096、目标 $0.0001918、仓位 £16.77，风控 23:06:00Z 已批准；有效期至 2026-12-02T23:59:00Z；快照截止约 23:12:20Z；未成交）"
+   "text": "执行员记账：EXP-066 BFT's Legacy 做多待触发（入场 $0.000137、止损 $0.0001096、目标 $0.0001918、仓位 £16.77，风控 23:06:00Z 已批准；有效期至 2026-12-02T23:59:00Z；快照截止约 23:12:20Z；未成交）",
+   "time": "2026-12-02T23:07:18Z"
   },
   {
-   "time": "2026-12-03T02:22:11Z",
-   "text": "执行员记账：EXP-069 Epstein Files 做多与 EXP-070 S-CLAUDIA 做空待触发（入场 $0.000127 / $0.0004625、止损 $0.0001016 / $0.000555、目标 $0.0001778 / $0.0002775、仓位 £16.77 / £15.29，风控 02:20:45Z 已批准；有效期至 2026-12-03T06:20:00Z；快照截止约 02:26:19Z；未成交）"
+   "text": "执行员记账：EXP-069 Epstein Files 做多与 EXP-070 S-CLAUDIA 做空待触发（入场 $0.000127 / $0.0004625、止损 $0.0001016 / $0.000555、目标 $0.0001778 / $0.0002775、仓位 £16.77 / £15.29，风控 02:20:45Z 已批准；有效期至 2026-12-03T06:20:00Z；快照截止约 02:26:19Z；未成交）",
+   "time": "2026-12-03T02:22:11Z"
   },
   {
-   "time": "2026-12-03T03:13:20Z",
-   "text": "复盘补记：EXP-069 Epstein Files 作废（记账后首张快照 02:22:18Z $0.0001492 越作废线 $0.0001397，不得追价；复盘独立快照约 03:11Z $0.000001449，流动性 $1,476.52，h1 −98.72%，已崩盘跌破止损 $0.0001016；执行员 30 分钟期限 02:52:18Z 已过，本月第 26 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-069 Epstein Files 作废（记账后首张快照 02:22:18Z $0.0001492 越作废线 $0.0001397，不得追价；复盘独立快照约 03:11Z $0.000001449，流动性 $1,476.52，h1 −98.72%，已崩盘跌破止损 $0.0001016；执行员 30 分钟期限 02:52:18Z 已过，本月第 26 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T03:13:20Z"
   },
   {
-   "time": "2026-12-03T03:13:20Z",
-   "text": "复盘补记：EXP-070 S-CLAUDIA 作废（记账后首张快照 02:22:18Z $0.001017 升破止损 $0.000555，触发条件未达成；复盘独立快照约 03:11Z $0.001735，流动性 $97,436.12，h1 +130%，仍远高于止损；执行员 30 分钟期限 02:52:18Z 已过，本月第 27 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-070 S-CLAUDIA 作废（记账后首张快照 02:22:18Z $0.001017 升破止损 $0.000555，触发条件未达成；复盘独立快照约 03:11Z $0.001735，流动性 $97,436.12，h1 +130%，仍远高于止损；执行员 30 分钟期限 02:52:18Z 已过，本月第 27 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T03:13:20Z"
   },
   {
-   "time": "2026-12-03T03:22:54Z",
-   "text": "执行员记账：EXP-071 VAULT 做多待触发（入场 $0.0001289、止损 $0.00010312、目标 $0.00018046、仓位 £16.77，风控 03:21:48Z 已批准；有效期至 2026-12-03T07:18:46Z；快照截止约 03:27:25Z；未成交）"
+   "text": "执行员记账：EXP-071 VAULT 做多待触发（入场 $0.0001289、止损 $0.00010312、目标 $0.00018046、仓位 £16.77，风控 03:21:48Z 已批准；有效期至 2026-12-03T07:18:46Z；快照截止约 03:27:25Z；未成交）",
+   "time": "2026-12-03T03:22:54Z"
   },
   {
-   "time": "2026-12-03T04:15:27Z",
-   "text": "复盘补记：EXP-071 VAULT 作废（记账后首张快照 03:29:25Z $0.000154 越作废线 $0.00014179，不得追价；复盘独立快照约 04:11Z $0.0001668，流动性 $34,957.66，仍远超作废线；执行员 30 分钟期限 03:59:25Z 已过，本月第 28 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-071 VAULT 作废（记账后首张快照 03:29:25Z $0.000154 越作废线 $0.00014179，不得追价；复盘独立快照约 04:11Z $0.0001668，流动性 $34,957.66，仍远超作废线；执行员 30 分钟期限 03:59:25Z 已过，本月第 28 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T04:15:27Z"
   },
   {
-   "time": "2026-12-03T05:13:55Z",
-   "text": "复盘补记：EXP-072 PQC 作废（gate VOID 2026-12-03T04:38:04Z：重拉价 $0.0002416，较入场 $0.0002121 高 +13.91%，越作废线 $0.00023331，不得追价；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 29 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-072 PQC 作废（gate VOID 2026-12-03T04:38:04Z：重拉价 $0.0002416，较入场 $0.0002121 高 +13.91%，越作废线 $0.00023331，不得追价；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 29 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T05:13:55Z"
   },
   {
-   "time": "2026-12-03T05:13:55Z",
-   "text": "复盘补记：EXP-073 MARS 作废（gate VOID 2026-12-03T04:38:04Z：重拉价 $0.0008431，较入场 $0.001195 低 −29.44%，跌破止损 $0.000956，触发条件未达成；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 30 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-073 MARS 作废（gate VOID 2026-12-03T04:38:04Z：重拉价 $0.0008431，较入场 $0.001195 低 −29.44%，跌破止损 $0.000956，触发条件未达成；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 30 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T05:13:55Z"
   },
   {
-   "time": "2026-12-03T05:13:55Z",
-   "text": "复盘补记：EXP-074 Goonberg 作废（gate VOID 2026-12-03T04:38:04Z：价 $0.00008393 在触发带内，但流动性重拉 $19,884.89 跌破 $20,000 门槛；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 31 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-074 Goonberg 作废（gate VOID 2026-12-03T04:38:04Z：价 $0.00008393 在触发带内，但流动性重拉 $19,884.89 跌破 $20,000 门槛；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 31 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T05:13:55Z"
   },
   {
-   "time": "2026-12-03T05:13:55Z",
-   "text": "复盘补记：EXP-075 POOCH 作废（gate VOID 2026-12-03T04:38:04Z：重拉价 $0.00006399，较入场 $0.0001535 低 −58.31%，跌破做空作废线 $0.00013815，且流动性 $18,729.86 跌破 $20,000 门槛；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 32 次记账丢单；无成交无亏损）"
+   "text": "复盘补记：EXP-075 POOCH 作废（gate VOID 2026-12-03T04:38:04Z：重拉价 $0.00006399，较入场 $0.0001535 低 −58.31%，跌破做空作废线 $0.00013815，且流动性 $18,729.86 跌破 $20,000 门槛；复盘直接补记——执行员 30 分钟期限约 05:08:04Z 已过，本月第 32 次记账丢单；无成交无亏损）",
+   "time": "2026-12-03T05:13:55Z"
   },
   {
-   "time": "2026-12-03T21:39:45Z",
+   "detail": "booked pending trigger EXP-094 entry $0.0001078 stop $0.00008624 target $0.00015092 position £18.06, entry_volume_spike_x 19.19, fee_model B",
+   "direction": "long",
    "event": "book",
    "exp_id": "EXP-094",
    "symbol": "JH-Hearing",
+   "time": "2026-12-03T21:39:45Z"
+  },
+  {
+   "text": "复盘记账：EXP-110 VIDA 做多 60 分钟时间止损离场 $0.6236（+2.53%，实赚 +£0.52），16:37:37Z 首张触时间止损快照（阈值 $0.66572；前一张持仓快照 16:32:51Z $0.6225 在带内；止损 $0.48416 / 目标 $0.84728 全程未触；持仓 60 分 02 秒）；复盘独立快照约 16:41Z $0.6253（流动性 $1,685,951.84，pumpswap 最高流动性对）与 GeckoTerminal 1 分钟 bar（16:05–16:45 最高 $0.6282）交叉确认未触阈值；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 17:07:37Z 未到，不计丢单，本月仍为 41 次）；当日累计 −£4.54，当日刹车 −£7.50 未触发（余量 £2.96）；出场后跟踪待 pending_watch post_close 快照",
+   "time": "2026-12-04T16:48:38Z"
+  },
+  {
+   "text": "复盘记账：EXP-111 Seg 做多 gate VOID（风控裁决 2026-12-04T16:40:00Z：重拉两读 16:39:43Z $0.0002433 / 16:39:59Z $0.0002673 均越作废线 $0.00019866，抛物线跑走，不得追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 17:10:00Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T16:48:38Z"
+  },
+  {
+   "text": "复盘记账：EXP-112 SHORTME 做多 gate VOID（风控裁决 2026-12-04T16:40:00Z：预取 $0.0003232 与重拉两读 $0.0003096/$0.0003085 均跌破止损 $0.00039248，触发条件未达成，不得抄底追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 17:10:00Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T16:48:38Z"
+  },
+  {
+   "text": "复盘记账：EXP-113 POCAT 做空 gate VOID（风控裁决 2026-12-04T18:29:48Z：预取 18:20:13Z $0.0000767（−28.51% vs 入场）低于作废下沿 $0.00009657 且流动性 $17,735.98 < $20,000 门槛，裁决时已超 5 分钟故重拉为准；重拉 18:28:26Z $0.0001253（+16.77% vs 入场 $0.0001073，距止损 $0.00012876 仅 −2.7%），两读 8 分钟内振幅约 +63%，入场 ≠ 复核价，不得追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 18:59:48Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T18:51:25Z"
+  },
+  {
+   "text": "复盘记账：EXP-114 JESUSINU 做多作废（记账后首张快照 19:19:40Z $0.0005045，越作废线 $0.00048268(入场 $0.0004388，+14.97%)，不得追价；复盘独立快照约 19:23Z $0.0005160（流动性 $48,614.20，pumpswap 最高流动性对，m5 +10.27%、h1 +452%）仍越作废线，再次确认；执行员 30 分钟期限 19:49:40Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T19:24:51Z"
+  },
+  {
+   "text": "复盘记账：EXP-115 HANUKKOIN 做多作废（记账后首张快照 19:19:41Z $0.00005384，跌破止损 $0.000058056(入场 $0.00007257，-25.81%)，触发条件未达成，不得抄底追价；流动性 $18,997.65 已跌破 $20,000 门槛；复盘独立快照约 19:23Z $0.00005633（流动性 $19,554.91，pumpswap 最高流动性对）仍低于止损，再次确认；执行员 30 分钟期限 19:49:41Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T19:24:51Z"
+  },
+  {
+   "text": "复盘记账：EXP-116 OPCAT 做空 gate VOID（风控裁决 2026-12-04T19:37:30Z：审批现价预取 19:31:48Z $0.0001827（较入场 −0.49%）裁决时已近 5 分钟限，重拉两读 19:36:18Z $0.0002326（较入场 +26.69%，较止损 $0.00022032 高 +5.57%）/ 19:37:00Z $0.0002295（较入场 +25.00%，较止损高 +4.17%）均越止损线，按草案规则首个成功快照 > 止损价即作废，批了也会在执行员首张快照即作废，不得追价；m5 由复核 −13.69% 翻转为 +27.32%/+11.78%，空头动量已反转；信号快照截止 19:40:43Z，裁决时仅剩约 3 分钟，无干净窗口重建入场；复盘独立快照约 19:38Z $0.0002155（流动性 $39,103.39，pumpswap 最高流动性对，m5 −8.31%）已回落至止损下方，但仍较入场 +17.4%、两分钟内 m5 由 +27.32% 翻转为 −8.31%，读数极不稳，作废结论不变，不得追价重入；执行员 30 分钟期限 20:07:30Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T19:39:28Z"
+  },
+  {
+   "text": "复盘记账：EXP-117 BTC 做多 gate VOID（风控裁决 2026-12-04T20:23:12Z：审批现价预取 20:18:01Z $0.0002081（较入场 +44.32%，越作废线 $0.00015862 且高于目标 $0.00020188）、重拉两读 20:21:10Z $0.0001037（较入场 −28.08%，跌破止损 $0.00011536）/ 20:21:40Z $0.0001216（较入场 −15.67%，在带内但距止损仅 +5.41%），三读不到 4 分钟横跨约 2.0 倍区间，先后越过作废线、目标价与止损线，按草案规则首张快照 > 入场 ×1.10 即作废，不得追价；另仓位错档：草案称做多 8% 档却用 5% 档除数 0.3034 计仓位 £20.67，正确除数 0.3453、正确仓位 £18.16，£20.67 真实全口径止损 £7.1374 超单笔风险 £6.2718 约 £0.8656；复盘独立快照约 20:25Z $0.0001157（流动性 $21,496.77，pumpswap 最高流动性对，m5 −1.49%）已回落至止损线附近（较止损仅 +0.29%），作废结论不变，不得追价重入；执行员 30 分钟期限 20:53:12Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
+   "time": "2026-12-04T20:25:50Z"
+  },
+  {
+   "detail": "booked pending trigger EXP-120 entry $0.0001585 stop $0.0001268 target $0.0002219 position £18.16, entry_volume_spike_x 1.2071, fee_model B",
    "direction": "long",
-   "detail": "booked pending trigger EXP-094 entry $0.0001078 stop $0.00008624 target $0.00015092 position £18.06, entry_volume_spike_x 19.19, fee_model B"
-  },
-  {
-   "time": "2026-12-04T16:48:38Z",
-   "text": "复盘记账：EXP-110 VIDA 做多 60 分钟时间止损离场 $0.6236（+2.53%，实赚 +£0.52），16:37:37Z 首张触时间止损快照（阈值 $0.66572；前一张持仓快照 16:32:51Z $0.6225 在带内；止损 $0.48416 / 目标 $0.84728 全程未触；持仓 60 分 02 秒）；复盘独立快照约 16:41Z $0.6253（流动性 $1,685,951.84，pumpswap 最高流动性对）与 GeckoTerminal 1 分钟 bar（16:05–16:45 最高 $0.6282）交叉确认未触阈值；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 17:07:37Z 未到，不计丢单，本月仍为 41 次）；当日累计 −£4.54，当日刹车 −£7.50 未触发（余量 £2.96）；出场后跟踪待 pending_watch post_close 快照"
-  },
-  {
-   "time": "2026-12-04T16:48:38Z",
-   "text": "复盘记账：EXP-111 Seg 做多 gate VOID（风控裁决 2026-12-04T16:40:00Z：重拉两读 16:39:43Z $0.0002433 / 16:39:59Z $0.0002673 均越作废线 $0.00019866，抛物线跑走，不得追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 17:10:00Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T16:48:38Z",
-   "text": "复盘记账：EXP-112 SHORTME 做多 gate VOID（风控裁决 2026-12-04T16:40:00Z：预取 $0.0003232 与重拉两读 $0.0003096/$0.0003085 均跌破止损 $0.00039248，触发条件未达成，不得抄底追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 17:10:00Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T18:51:25Z",
-   "text": "复盘记账：EXP-113 POCAT 做空 gate VOID（风控裁决 2026-12-04T18:29:48Z：预取 18:20:13Z $0.0000767（−28.51% vs 入场）低于作废下沿 $0.00009657 且流动性 $17,735.98 < $20,000 门槛，裁决时已超 5 分钟故重拉为准；重拉 18:28:26Z $0.0001253（+16.77% vs 入场 $0.0001073，距止损 $0.00012876 仅 −2.7%），两读 8 分钟内振幅约 +63%，入场 ≠ 复核价，不得追价；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 18:59:48Z 未到，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T19:24:51Z",
-   "text": "复盘记账：EXP-114 JESUSINU 做多作废（记账后首张快照 19:19:40Z $0.0005045，越作废线 $0.00048268(入场 $0.0004388，+14.97%)，不得追价；复盘独立快照约 19:23Z $0.0005160（流动性 $48,614.20，pumpswap 最高流动性对，m5 +10.27%、h1 +452%）仍越作废线，再次确认；执行员 30 分钟期限 19:49:40Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T19:24:51Z",
-   "text": "复盘记账：EXP-115 HANUKKOIN 做多作废（记账后首张快照 19:19:41Z $0.00005384，跌破止损 $0.000058056(入场 $0.00007257，-25.81%)，触发条件未达成，不得抄底追价；流动性 $18,997.65 已跌破 $20,000 门槛；复盘独立快照约 19:23Z $0.00005633（流动性 $19,554.91，pumpswap 最高流动性对）仍低于止损，再次确认；执行员 30 分钟期限 19:49:41Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T19:39:28Z",
-   "text": "复盘记账：EXP-116 OPCAT 做空 gate VOID（风控裁决 2026-12-04T19:37:30Z：审批现价预取 19:31:48Z $0.0001827（较入场 −0.49%）裁决时已近 5 分钟限，重拉两读 19:36:18Z $0.0002326（较入场 +26.69%，较止损 $0.00022032 高 +5.57%）/ 19:37:00Z $0.0002295（较入场 +25.00%，较止损高 +4.17%）均越止损线，按草案规则首个成功快照 > 止损价即作废，批了也会在执行员首张快照即作废，不得追价；m5 由复核 −13.69% 翻转为 +27.32%/+11.78%，空头动量已反转；信号快照截止 19:40:43Z，裁决时仅剩约 3 分钟，无干净窗口重建入场；复盘独立快照约 19:38Z $0.0002155（流动性 $39,103.39，pumpswap 最高流动性对，m5 −8.31%）已回落至止损下方，但仍较入场 +17.4%、两分钟内 m5 由 +27.32% 翻转为 −8.31%，读数极不稳，作废结论不变，不得追价重入；执行员 30 分钟期限 20:07:30Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T20:25:50Z",
-   "text": "复盘记账：EXP-117 BTC 做多 gate VOID（风控裁决 2026-12-04T20:23:12Z：审批现价预取 20:18:01Z $0.0002081（较入场 +44.32%，越作废线 $0.00015862 且高于目标 $0.00020188）、重拉两读 20:21:10Z $0.0001037（较入场 −28.08%，跌破止损 $0.00011536）/ 20:21:40Z $0.0001216（较入场 −15.67%，在带内但距止损仅 +5.41%），三读不到 4 分钟横跨约 2.0 倍区间，先后越过作废线、目标价与止损线，按草案规则首张快照 > 入场 ×1.10 即作废，不得追价；另仓位错档：草案称做多 8% 档却用 5% 档除数 0.3034 计仓位 £20.67，正确除数 0.3453、正确仓位 £18.16，£20.67 真实全口径止损 £7.1374 超单笔风险 £6.2718 约 £0.8656；复盘独立快照约 20:25Z $0.0001157（流动性 $21,496.77，pumpswap 最高流动性对，m5 −1.49%）已回落至止损线附近（较止损仅 +0.29%），作废结论不变，不得追价重入；执行员 30 分钟期限 20:53:12Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T22:12:10Z",
    "event": "book",
    "exp_id": "EXP-120",
    "symbol": "TFEX",
+   "time": "2026-12-04T22:12:10Z"
+  },
+  {
+   "text": "复盘记账：EXP-118 STC 做空 gate VOID（风控裁决 2026-12-04T21:25:58Z：重拉 21:24Z $0.001150 越止损 $0.00109548，空头动量已反转；复盘独立快照约 22:14Z $0.0009983 已回落至止损下方，作废结论不变，不得追价重入；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 42 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T22:24:20Z"
+  },
+  {
+   "text": "复盘记账：EXP-119 NORESTOCK 做多 gate VOID（风控裁决 2026-12-04T21:25:58Z：重拉 21:24Z $0.0001220 越作废线 $0.00011451；复盘独立快照约 22:14Z $0.000001320（流动性 $1,346.87，h1 −98.77%）已崩盘，作废结论不变，不得追价重入；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 43 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T22:24:20Z"
+  },
+  {
+   "text": "主账户 NVDA 止损离场：2026-12-04 收盘 $138.81（前收 $150.57，-7.81%），日内低 $136.51 跌破止损 $139.50；按 2026-12-03 硬止损规则（触价即离场）于止损价 $139.50 离场，实亏 -£17.40（入场 $150.90，2 股）；主账户已实现 +£31.47，已实现总计 +£245.06，浮动 £0，总权益 £1,245.06；主账户现无持仓。每笔复盘已启动，待军师/执行员/风控交付。",
+   "time": "2026-12-04T23:31:38Z"
+  },
+  {
+   "text": "复盘记账：EXP-120 TFEX 做多作废（记账后 VOID_DETERMINED 2026-12-04T23:12:51Z：pending_watch 首张跌破止损快照 $0.000123（较止损 $0.0001268 低 −3.00%），流动性 $29,519.40 ≥ $20,000 门槛，触发条件未达成；复盘独立 DexScreener 快照约 23:41Z $0.0001046（流动性 $27,614.08，raydium 最高流动性对 GPwPhatQtadusZzcK7ADqG3YrKZfnyjcAiC7p1iPpqsW，m5 +0.67%、h1 −23.10%）已进一步跌破止损 −17.51%，作废结论不变，不得追价重入。复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 23:42:51Z 已过（记账时 23:43:06Z，超 15 秒），本月第 44 次记账丢单；无成交无亏损）",
+   "time": "2026-12-04T23:43:06Z"
+  },
+  {
+   "text": "记账：EXP-126 bro 做多（风控裁决 2026-12-05T03:21:30Z gate PASS，部分批准三单中唯一获批；EXP-124 QESUS、EXP-125 QAURA gate VOID 未记账）。状态待触发，未成交。入场 $0.0002073，止损 $0.00016584（×0.80），目标 $0.00029022（×1.40，到价全平），60 分钟时间止损价 $0.00022803（×1.10）；仓位 £18.16，约 114,759 枚，全口径止损实亏 £6.2706 ≤ £6.2718（权益 £313.59 × 2%，验证档，做多 8% 档除数 0.3453），占权益 5.79% < 7.1% 上限；entry_volume_spike_x 24.0（只记录，复核快照 h1 = h24，字段已退化）；合约 AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz，交易对 C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb（pumpswap）；fee_model B；有效期至 2026-12-05T07:16:20Z，信号快照截止 2026-12-05T03:26:20Z，须立即盯盘。",
+   "time": "2026-12-05T03:22:50Z"
+  },
+  {
+   "text": "执行员记账：EXP-131 VOLTAGEMS 做多待触发（入场 $0.0001074、止损 $0.00008592、目标 $0.00015036、仓位 £18.16，风控 2026-12-05T06:24:11Z 已批准；有效期至 2026-12-05T10:17:45Z；快照截止 2026-12-05T06:27:45Z；记账完成于 2026-12-05T06:26:24Z，已超风控记账最迟 06:25:45Z，按 EXP-098/106/107/114/128 前例触发/作废由记账后首张快照判定；未成交）",
+   "time": "2026-12-05T06:26:24Z"
+  },
+  {
+   "detail": "booked pending trigger EXP-131 entry $0.0001074 stop $0.00008592 target $0.00015036 position £18.16, entry_volume_spike_x 9.22, fee_model B",
    "direction": "long",
-   "detail": "booked pending trigger EXP-120 entry $0.0001585 stop $0.0001268 target $0.0002219 position £18.16, entry_volume_spike_x 1.2071, fee_model B"
-  },
-  {
-   "time": "2026-12-04T22:24:20Z",
-   "text": "复盘记账：EXP-118 STC 做空 gate VOID（风控裁决 2026-12-04T21:25:58Z：重拉 21:24Z $0.001150 越止损 $0.00109548，空头动量已反转；复盘独立快照约 22:14Z $0.0009983 已回落至止损下方，作废结论不变，不得追价重入；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 42 次记账丢单；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T22:24:20Z",
-   "text": "复盘记账：EXP-119 NORESTOCK 做多 gate VOID（风控裁决 2026-12-04T21:25:58Z：重拉 21:24Z $0.0001220 越作废线 $0.00011451；复盘独立快照约 22:14Z $0.000001320（流动性 $1,346.87，h1 −98.77%）已崩盘，作废结论不变，不得追价重入；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 43 次记账丢单；无成交无亏损）"
-  },
-  {
-   "time": "2026-12-04T23:31:38Z",
-   "text": "主账户 NVDA 止损离场：2026-12-04 收盘 $138.81（前收 $150.57，-7.81%），日内低 $136.51 跌破止损 $139.50；按 2026-12-03 硬止损规则（触价即离场）于止损价 $139.50 离场，实亏 -£17.40（入场 $150.90，2 股）；主账户已实现 +£31.47，已实现总计 +£245.06，浮动 £0，总权益 £1,245.06；主账户现无持仓。每笔复盘已启动，待军师/执行员/风控交付。"
+   "event": "book",
+   "exp_id": "EXP-131",
+   "symbol": "VOLTAGEMS",
+   "time": "2026-12-05T06:26:24Z"
   }
  ],
  "members": [
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 23:15 轮次完成"
+   "status": "复盘 16:19 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "2327 轮 3 新币 0 候选"
+   "status": "1627 轮 2 新币 0 候选"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "无待复核"
+   "status": "SAFEMOON 待复核（近线）"
   },
   {
    "name": "军师",
@@ -705,50 +1460,30 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "1 单待触发"
+   "status": "无待记账"
   }
  ],
- "pending_orders": [
-  {
-   "exp_id": "EXP-120",
-   "symbol": "TFEX",
-   "direction": "long",
-   "mint": "7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
-   "pair": "GPwPhatQtadusZzcK7ADqG3YrKZfnyjcAiC7p1iPpqsW",
-   "entry": 0.0001585,
-   "stop": 0.0001268,
-   "target": 0.0002219,
-   "time_stop_price": 0.00017435,
-   "position_gbp": 18.16,
-   "qty": 150092,
-   "status": "pending_trigger",
-   "valid_until": "2026-12-04T23:59:59Z",
-   "entry_volume_spike_x": 1.2071,
-   "fee_model": "B",
-   "booked_at": "2026-12-04T22:12:10Z",
-   "round_id": "2026-12-04-2156"
-  }
- ],
+ "pending_orders": [],
  "positions": [],
  "principal_gbp": 1000,
- "realised_gbp": 245.06,
+ "realised_gbp": 240.83,
  "sleeve": {
-  "last_round": "2026-12-04T23:27:42Z",
+  "daily_realised_date": "2026-12-05",
+  "daily_realised_gbp": -4.23,
+  "equity_gbp": 309.36,
+  "last_round": "2026-12-05T16:27:46Z",
   "last_round_candidates": 0,
-  "last_round_new": 3,
+  "last_round_new": 2,
   "principal_gbp": 100,
+  "realised_gbp": 209.36,
+  "total_candidates": 172,
+  "total_checked": 1792,
+  "total_filtered": 1492,
   "trial": "5/5",
-  "realised_gbp": 213.59,
-  "daily_realised_gbp": -4.54,
-  "daily_realised_date": "2026-12-04",
-  "equity_gbp": 313.59,
-  "total_checked": 1693,
-  "total_filtered": 1402,
-  "total_candidates": 159,
-  "updated_at": "2026-12-04T23:27:42Z"
+  "updated_at": "2026-12-05T16:27:46Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-04T23:31:38Z",
+ "updated_at": "2026-12-05T16:27:46Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -765,7 +1500,8 @@
    "EXP-100 QBIT 做多，已平仓：止损离场 $0.000256，实亏 −£9.01（成交 $0.0005043，47,537 个，£18.30；持仓约 8 分钟；复盘记账——止损首触于 02:38:31Z 快照 $0.000256，目标 $0.0006734 全程未触；执行员未记账成交与出场，30 分钟期限 03:00:37Z/03:08:31Z 未到，不计丢单；出场后约 2 分钟崩至 $0.000001762，首触即平少亏约 £9.23）",
    "EXP-099 Tesla Throne 做多，已平仓：目标平仓 $0.0001446，实赚 +£5.76（成交 $0.00011，217,936 个，£18.30；持仓约 25 分钟；复盘记账——目标首触于 02:51:38Z 快照 $0.0001446，止损 $0.00008 全程未触；执行员未记账出场，30 分钟期限 03:21:38Z 未到，不计丢单）",
    "EXP-107 ACR 做多，已平仓：60 分钟时间止损离场 $3.022，实亏 −£0.12（成交 $3.04，8.89 个，£20.64；持仓 60 分 07 秒；复盘记账——时间止损 08:51:32Z 首张快照 08:51:39Z $3.022（−0.59% vs 成交价），低于阈值 $3.3341；止损 $2.4248 / 目标 $4.2434 全程未触；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 09:21:39Z 未到，不计丢单，本月仍为 41 次）；出场后跟踪待 pending_watch post_close 快照）",
-   "EXP-110 VIDA 做多，已平仓：60 分钟时间止损离场 $0.6236，实赚 +£0.52（成交 $0.6082，44.44 个，£20.63；持仓 60 分 02 秒；复盘记账——时间止损 16:37:35Z 首张快照 16:37:37Z $0.6236（+2.53% vs 成交价），低于阈值 $0.66572；止损 $0.48416 / 目标 $0.84728 全程未触；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 17:07:37Z 未到，不计丢单，本月仍为 41 次）；出场后跟踪待 pending_watch post_close 快照）"
+   "EXP-110 VIDA 做多，已平仓：60 分钟时间止损离场 $0.6236，实赚 +£0.52（成交 $0.6082，44.44 个，£20.63；持仓 60 分 02 秒；复盘记账——时间止损 16:37:35Z 首张快照 16:37:37Z $0.6236（+2.53% vs 成交价），低于阈值 $0.66572；止损 $0.48416 / 目标 $0.84728 全程未触；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 17:07:37Z 未到，不计丢单，本月仍为 41 次）；出场后跟踪待 pending_watch post_close 快照）",
+   "EXP-131 VOLTAGEMS 做多，已平仓：止损平仓 $0.00008553，实亏 −£4.23（成交 $0.0001115，213,359 个，£18.16；持仓 21 分 45 秒；复盘记账——首张触止损快照 06:48:53Z $0.00008553（pending_watch CLOSE_DETERMINED；前一张持仓快照 06:44:14Z $0.00009345 未触止损；目标 $0.00015036 全程未触；60 分钟时间止损 07:27:08Z 未到）；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 06:57:08Z 已过，本月第 46 次记账丢单）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 07:18:53Z 已过，本月第 47 次记账丢单）；出场后跟踪待 pending_watch post_close 快照）"
   ],
   "pending": [
    "ANT 多单重审（收盘 $106.45 站回 $83，触发风控重审）"
@@ -872,575 +1608,21 @@
    "EXP-116 OPCAT 做空 gate VOID（风控裁决 2026-12-04T19:37:30Z：审批现价预取 19:31:48Z $0.0001827（较入场 −0.49%）裁决时已近 5 分钟限，重拉两读 19:36:18Z $0.0002326（较入场 +26.69%，较止损 $0.00022032 高 +5.57%）/ 19:37:00Z $0.0002295（较入场 +25.00%，较止损高 +4.17%）均越止损线，按草案规则首个成功快照 > 止损价即作废，批了也会在执行员首张快照即作废，不得追价；m5 由复核 −13.69% 翻转为 +27.32%/+11.78%，空头动量已反转；信号快照截止 19:40:43Z，裁决时仅剩约 3 分钟，无干净窗口重建入场；复盘独立快照约 19:38Z $0.0002155（流动性 $39,103.39，pumpswap 最高流动性对，m5 −8.31%）已回落至止损下方，但仍较入场 +17.4%、两分钟内 m5 由 +27.32% 翻转为 −8.31%，读数极不稳，作废结论不变，不得追价重入；执行员 30 分钟期限 20:07:30Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
    "EXP-117 BTC 做多 gate VOID（风控裁决 2026-12-04T20:23:12Z：审批现价预取 20:18:01Z $0.0002081（较入场 +44.32%，越作废线 $0.00015862 且高于目标 $0.00020188）、重拉两读 20:21:10Z $0.0001037（较入场 −28.08%，跌破止损 $0.00011536）/ 20:21:40Z $0.0001216（较入场 −15.67%，在带内但距止损仅 +5.41%），三读不到 4 分钟横跨约 2.0 倍区间，先后越过作废线、目标价与止损线，按草案规则首张快照 > 入场 ×1.10 即作废，不得追价；另仓位错档：草案称做多 8% 档却用 5% 档除数 0.3034 计仓位 £20.67，正确除数 0.3453、正确仓位 £18.16，£20.67 真实全口径止损 £7.1374 超单笔风险 £6.2718 约 £0.8656；复盘独立快照约 20:25Z $0.0001157（流动性 $21,496.77，pumpswap 最高流动性对，m5 −1.49%）已回落至止损线附近（较止损仅 +0.29%），作废结论不变，不得追价重入；执行员 30 分钟期限 20:53:12Z 未到，复盘按规则 2(b) 直接记账，不计丢单，本月仍为 41 次；无成交无亏损）",
    "EXP-118 STC 做空 gate VOID（风控裁决 2026-12-04T21:25:58Z：审批现价预取 21:19:01Z $0.0008755（较入场 −4.10%，在带内）、重拉 21:24Z $0.001150（较入场 +25.97%，越止损 $0.00109548，高 +4.98%），五分钟内由 $0.0008755 反弹 +31.4%，空头动量已反转，按草案规则首张快照 ≤ 入场即触发的条件已无法满足，不得追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均为 null、LP 锁定 100%，作废由价格项单独决定；信号快照截止 21:27:14Z 已过，无干净窗口重建入场，须重走完整筛查。复盘独立快照约 22:14Z $0.0009983（流动性 $67,047.23，pumpswap 最高流动性对，m5 −1.46%、h1 +5.89%）已回落至止损下方，但作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 42 次记账丢单；无成交无亏损）",
-   "EXP-119 NORESTOCK 做多 gate VOID（风控裁决 2026-12-04T21:25:58Z：审批现价预取 21:19:01Z $0.0001098（较入场 +5.48%，距作废线 $0.00011451 仅 −4.1%）、重拉 21:24Z $0.0001220（较入场 +17.19%，越作废线 $0.00011451，高 +6.54%），五分钟内再涨 +11.1%，按草案规则首张快照 > 入场 ×1.10 即作废，不得追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均为 null、LP 锁定 100%，作废由价格项单独决定；信号快照截止 21:27:14Z 已过，无干净窗口重建入场，须重走完整筛查。复盘独立快照约 22:14Z $0.000001320（流动性 $1,346.87，pumpswap 最高流动性对，m5 +0.65%、h1 −98.77%）已崩盘，流动性远低于 $20,000 门槛，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 43 次记账丢单；无成交无亏损）"
+   "EXP-119 NORESTOCK 做多 gate VOID（风控裁决 2026-12-04T21:25:58Z：审批现价预取 21:19:01Z $0.0001098（较入场 +5.48%，距作废线 $0.00011451 仅 −4.1%）、重拉 21:24Z $0.0001220（较入场 +17.19%，越作废线 $0.00011451，高 +6.54%），五分钟内再涨 +11.1%，按草案规则首张快照 > 入场 ×1.10 即作废，不得追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均为 null、LP 锁定 100%，作废由价格项单独决定；信号快照截止 21:27:14Z 已过，无干净窗口重建入场，须重走完整筛查。复盘独立快照约 22:14Z $0.000001320（流动性 $1,346.87，pumpswap 最高流动性对，m5 +0.65%、h1 −98.77%）已崩盘，流动性远低于 $20,000 门槛，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 21:55:58Z 已过，本月第 43 次记账丢单；无成交无亏损）",
+   "EXP-120 TFEX 做多作废（记账后 VOID_DETERMINED 2026-12-04T23:12:51Z：pending_watch 首张跌破止损快照 $0.000123（较止损 $0.0001268 低 −3.00%），流动性 $29,519.40 ≥ $20,000 门槛，触发条件未达成；复盘独立 DexScreener 快照约 23:41Z $0.0001046（流动性 $27,614.08，raydium 最高流动性对 GPwPhatQtadusZzcK7ADqG3YrKZfnyjcAiC7p1iPpqsW，m5 +0.67%、h1 −23.10%）已进一步跌破止损 −17.51%，作废结论不变，不得追价重入。复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 23:42:51Z 已过（记账时 23:43:06Z，超 15 秒），本月第 44 次记账丢单；无成交无亏损）",
+   "EXP-121 QPANIC 做空 gate VOID（风控裁决 2026-12-05T01:36:15Z：审批现价预取 01:32:58Z $0.0001581（较入场 −0.13%，在带内）、重拉 01:36:02Z $0.0001379（较入场 $0.0001583 跌 −12.89%，已跌破做空作废线 $0.00014247（入场 ×0.90），低 −3.21%），动能已走完，不得抄底追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均已放弃，流动性 $23,127.27 ≥ $20,000 门槛，作废由价格项单独决定；信号快照截止 01:42:08Z 已无意义，本单已 VOID。复盘独立 DexScreener 快照约 01:46Z $0.000001220（流动性 $1,300.64，pumpswap 最高流动性对 2eCxG9bdroTzFHKnjZwVP93FbE4NfRUUZdsUX9Eu4fxA，m5 −98.93%、h1 −98.49%）已崩盘，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 02:06:15Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "EXP-122 P=NP 做多 gate VOID（风控裁决 2026-12-05T02:30:06Z：审批现价预取 02:22:04Z $0.0002294（较入场 +15.91%，已越作废线/时间止损价 $0.00021769）、重拉 02:28:27Z $0.0003269（较入场 $0.0001979 高 +65.19%，已高于目标价 $0.00027706，高 +18.00%），不得追价；RugCheck 同步重拉评分 115201、danger“Creator history of rugged tokens”（复核时评分 1、risks []），安全项单独作废；流动性 $36,344.63 ≥ $20,000 门槛，作废由价格与安全项决定；信号快照截止 02:28:48Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 02:41Z $0.00009048（流动性 $18,673.06，pumpswap 最高流动性对 4LU6iC4Qw9pkkGXqGYeGEb9jxNFba72P2uRsFN6qCu14，m5 −75.15%、h1 +0.57%）已崩盘跌破止损 $0.00015832，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:00:06Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "EXP-123 P=NIS 做多 gate VOID（风控裁决 2026-12-05T02:30:06Z：审批现价预取 02:22:04Z $0.001076（较入场 +1.99%，在带内）、重拉 02:28:27Z $0.0006766（较入场 $0.001055 跌 −35.87%，已跌破止损 $0.000844，低 −19.83%），动量已反转崩盘，不得抄底追价；RugCheck 重拉评分 1、risks []、持币 10,288，流动性 $61,073.06 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 02:28:48Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 02:41Z $0.0007029（流动性 $60,703.71，pumpswap 最高流动性对 HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB，m5 −5.68%、h1 −35.13%）仍低于止损 $0.000844，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:00:06Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-124 QESUS 做多 gate VOID（风控裁决 2026-12-05T03:21:30Z：审批现价预取 03:17:35Z $0.0005817（较入场 −2.56%，在带内）、重拉 03:20:59Z $0.0003878（较入场 $0.000597 跌 −35.04%，已跌破止损 $0.0004776，低 −18.81%），触发条件未达成，不得抄底追价；RugCheck 预取评分 1、risks []，流动性 $40,183.13 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 03:26:20Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 03:42Z $0.0001294（流动性 $22,930.19，pumpswap 最高流动性对 J8Qx7rd3ux5VDv5nXMi8M5qJAQTZj9puo27MADLRtbuH，m5 −9.96%、h1 −36.57%）仍远低于止损，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:51:30Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-125 QAURA 做空 gate VOID（风控裁决 2026-12-05T03:21:30Z：审批现价预取 03:17:35Z $0.0003104（较入场 +15.31%，已偏离 >5% 且距止损仅 −3.91%）、重拉 03:20:59Z $0.0003287（较入场 $0.0002692 高 +22.10%，已越过止损 $0.00032304，高 +1.75%），触发条件未达成，不得追价；RugCheck 预取评分 1、risks []，流动性 $36,817.23 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 03:26:20Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 03:42Z $0.002085（流动性 $95,506.55，pumpswap 最高流动性对 4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m，m5 −6.67%、h1 +747%）仍远高于止损，作废结论不变，不得追价重入。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 03:51:30Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-126 bro 做多作废（记账后首张快照 03:23:44Z $0.0001586，跌破止损 $0.00016584，触发条件未达成；复盘独立 DexScreener 快照约 03:41Z $0.0001581（流动性 $34,661.34，pumpswap 最高流动性对 C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb，m5 −8.17%、h1 −53.79%）仍低于止损，作废结论不变，不得追价重入；执行员 30 分钟期限 03:53:44Z 未到，复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-127 QBTC 做多 gate VOID（风控裁决 2026-12-05T04:24:00Z：审批现价预取 04:18:49Z $0.0005693（较入场 −3.26%，在带内）、重拉约 04:23Z $0.0006519（较入场 $0.0005885 高 +10.77%，已越作废线 $0.00064735，高 +0.69%），不得追价；RugCheck 复核评分 2201 仅警告 High holder correlation、流动性 $52,144.91 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 04:27:29Z 已过，须重走完整筛查。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 04:54:00Z 未到，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-128 Potatude 做空作废（记账后首张快照 04:27:41Z $0.0001659，跌破做空作废线 $0.00019872（入场 ×0.90），触发条件未达成；复盘独立 DexScreener 快照约 04:41Z $0.0001024（流动性 $20,364.41，pumpswap 最高流动性对 2cGdmFsJgrXiuwAGjjNuJvDWeQUKRtWtLaLeYi9aD5Be，m5 −39.75%、h1 −53.04%）仍远低于作废线，作废结论不变，不得追价重入；执行员 30 分钟期限 04:57:41Z 未到，复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-129 PQSB 做空 gate VOID（风控裁决 2026-12-05T05:24:00Z：审批现价预取 05:19:09Z $0.0001477（较入场 +6.11%，偏离 >5% 故按规则重拉为准）、重拉一读 05:23:09Z $0.0001118（较入场 −19.69%，已跌破做空作废线 $0.00012528，低 −10.76%）、二读 05:23:27Z $0.0001154（较入场 −17.10%，仍低于作废线 −7.89%），触发条件未达成，不得追价；RugCheck 同步重拉评分 1、risks []，流动性 $22,709.83 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 05:27:54Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 05:41Z $0.00007703（流动性 $17,879.91，pumpswap 最高流动性对 9CsLpy29bUEwHYszPNXZavi4ni1Ro5J7dX2DLy2v5rx5，m5 +0.71%、h1 +9.93%）仍远低于作废线，作废结论不变，不得追价重入；执行员 30 分钟期限 05:54:00Z 未到，复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER，不计丢单，本月仍为 44 次；无成交无亏损）",
+   "复盘记账：EXP-130 Poop 做多 gate VOID（风控裁决 2026-12-05T06:24:11Z：审批现价预取 06:19:15Z $0.0001459（较入场 −0.88%，在带内）；重拉一读 06:22:57Z $0.0002368（较入场 $0.0001472 高 +60.87%，已越作废线 $0.00016192 达 +46.26%，且已高于目标价 $0.00020608，高 +14.94%）、二读 06:23:17Z $0.0002233（较入场 +51.70%，仍越作废线 +37.93%、仍高于目标价 +8.40%），两读一致，不得追价；RugCheck 同步重拉评分 1、risks []，流动性重拉 $40,474.49 / $39,262.69 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 06:27:45Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 2026-12-05T07Z $0.0001149（流动性 $27,744.38，pumpswap 最高流动性对 6LwoH5AV1yub2jVvcbfaK6VfnfANsWhX5mYpUiLiP51f，m5 -5.23%、h1 -58.04%）已回落至入场 $0.0001472 下方 -21.94%，抛物线已反转；但 gate VOID 系裁决时点两读越线作废，结论不变，不得按本入场价追价重入，须重走完整筛查；复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 06:54:00Z 已过，本月第 45 次记账丢单；无成交无亏损）",
+   "复盘记账：EXP-132 NO 做多 gate VOID（风控裁决 2026-12-05T09:19:28Z：审批现价预取 09:17:20Z $0.0003086（较入场 +4.68%，在带内但距作废线 $0.00032428 仅 −4.83%，按近作废线口径以重拉为准）、重拉一读 09:19:12Z $0.0003325（较入场 $0.0002948 高 +12.80%，已越作废线达 +2.53%）、二读 09:19:18Z $0.0003325（与一读完全一致），两读一致，不得追价；RugCheck 同步重拉评分 1、risks []、mint/freeze 均为 null，流动性重拉 $47,289.51 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 09:26:15Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 10:14Z $0.0001463（流动性 $30,751.53，pumpswap 最高流动性对 F1vsxqAFUNk22jCcTSMF6FYBgGwpdWDyVXNVtWRLc9uE，m5 +3.37%、h1 −51.88%）已回落至入场下方 −50.37%，抛物线已反转；但 gate VOID 系裁决时点两读越线作废，结论不变，不得按本入场价追价重入，须重走完整筛查。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 09:49:28Z 已过，本月第 48 次记账丢单；无成交无亏损）",
+   "复盘记账：EXP-133 P=NIS 做多 gate VOID（风控裁决 2026-12-05T11:47:08Z：审批现价预取 11:45:19Z $0.003225（较入场 +4.91%，三要素不全缺 RugCheck，距作废线 $0.0033814 仅 −4.63%，按近作废线口径以重拉为准）、重拉一读 11:46:47Z $0.003347（较入场 +8.88%，距作废线仅 −1.02%）、二读 11:47:07Z $0.003355（较入场 +9.14%，距作废线仅 −0.78%），两读一致仍在爬升（叫醒 $0.002924 → 复核 $0.003074 +5.13% → 预取 $0.003225 +4.91% → 重拉 $0.003347/$0.003355，约 6 分钟内 +14.8%），触发窗口实质已关闭；自现价 $0.003355 至止损 −26.7%、至目标仅 +28.2%，R:R 由 2R 降至约 1.06R，不得追价，须重走完整筛查；RugCheck 同步重拉评分 2701、仅 1 项 warn（High holder correlation 17）、无 danger，mint/freeze 均为 null，持币 2,553，流动性重拉 $115,106.80/$115,241.76 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 11:54:50Z 尚未到，但作废系价格项、非时间项。注：裁决时两读尚未越作废线，本次作废依据为风控“触发窗口实质已关闭”的裁量判断（R:R 已劣化至约 1.06R），非规则 2(b) 字面越线；复盘独立 DexScreener 快照约 12:12Z $0.004218（流动性 $128,090.53，pumpswap 最高流动性对 2P3Rh9YZPss7aNhQdNspD7QEfMjaDK24ui8aZt4zGAxF，m5 +1.41%、h1 +17777%）已越作废线 $0.0033814 达 +24.74%、较入场 +37.22%，裁决判断得证，作废结论不变，不得按本入场价追价重入，须重走完整筛查；“窗口实质已关闭”口径请风控书面裁定成文（见 1210 轮反馈）。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER；执行员 30 分钟期限 12:17:08Z 未到，不计丢单，本月仍为 48 次；执行员勿重复同步；无成交无亏损）"
   ]
  },
- "version": 1,
- "closed_positions": [
-  {
-   "symbol": "Memeball",
-   "exp_id": "EXP-004",
-   "name": "Memeball",
-   "direction": "long",
-   "entry": 0.0007356,
-   "entry_time": "2026-11-28T03:15:27Z",
-   "size": 7370,
-   "unit": "tokens",
-   "position_gbp": 4.47,
-   "stop": 0.00058328,
-   "target": 0.00102074,
-   "pair": "Br6X4CcmyiJ3Sfi5p66Arx5P1euPQrG9wGt7RknjLq83",
-   "time_stop_at": "2026-11-28T04:15:27Z",
-   "time_stop_threshold": 0.0008092,
-   "max_hold_until": "2026-11-28T07:15:27Z",
-   "exit_price": 0.0006233,
-   "exit_time": "2026-11-28T04:15:27Z",
-   "booked_at": "2026-11-28T05:28:11Z",
-   "exit_reason": "60-min time stop (T0+60 gain -15.27% < +10%)",
-   "exit_source": "GeckoTerminal 1-min bar 04:15 close (reconstructed; evaluation missed in real time, booked late — see report)",
-   "realised_gbp": -1.82
-  },
-  {
-   "symbol": "WW",
-   "exp_id": "EXP-011",
-   "name": "The Wizarding World",
-   "direction": "long",
-   "mint": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
-   "pair": "pJxgZmuDyERjCvi1eTNfKCyHHmnnpGwuTLqTf63p6oa",
-   "entry": 0.0005463,
-   "entry_time": "2026-11-29T15:26:32Z",
-   "size": 13334,
-   "unit": "tokens",
-   "position_gbp": 5.69,
-   "stop": 0.00041384,
-   "target": 0.00072422,
-   "time_stop_at": "2026-11-29T16:26:32Z",
-   "time_stop_threshold": 0.00060093,
-   "max_hold_until": "2026-11-29T19:26:32Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 5.53,
-   "exit_price": 0.0005079,
-   "exit_time": "2026-11-29T16:27:27Z",
-   "booked_at": "2026-11-29T16:57:31Z",
-   "exit_reason": "60-min time stop (T0+60 gain -7.03% < +10%)",
-   "exit_source": "DexScreener pumpswap snapshot 16:27:27Z $0.0005079 (pending_watch condition time_stop, first snapshot after T0+60 16:26:32Z); corroborated by 16:26 1-min bar close $0.00050445 (GeckoTerminal), 16:29 $0.0005121, 16:32 $0.0005125, 16:37 $0.0005037, 16:39 $0.0005037 — all below threshold $0.00060093",
-   "cost_basis_gbp": 6.01,
-   "cost_basis_note": "cost = 13,334 x $0.0005463 x 1.08 / 1.31 (fill price, EXP-004 precedent); booked position_gbp 5.69 was draft-entry cost — see report review finding 1",
-   "realised_gbp": -1.41
-  },
-  {
-   "symbol": "LMSM",
-   "exp_id": "EXP-029",
-   "name": "LarpMogSlopMaxx",
-   "direction": "long",
-   "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
-   "pair": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
-   "entry": 0.0001146,
-   "entry_time": "2026-12-01T01:03:22Z",
-   "size": 3429319,
-   "unit": "tokens",
-   "position_gbp": 300,
-   "stop": 9.168e-05,
-   "target": 0.00016044,
-   "booked_at": "2026-12-01T01:03:53Z",
-   "strategy": "sleeve-new-rules",
-   "funding": "total equity cash (exceeds sleeve equity GBP 96.77, no cap under new rules)",
-   "exit_price": 0.0001795,
-   "exit_time": "2026-12-01T01:27:07Z",
-   "exit_reason": "target reached (snapshot $0.0001795 >= target $0.00016044, +56.6%)",
-   "realised_gbp": 169.9,
-   "booked_close_at": "2026-12-01T01:27:07Z"
-  },
-  {
-   "symbol": "ELBOCA",
-   "exp_id": "EXP-032",
-   "name": "Elon Boca",
-   "direction": "long",
-   "mint": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
-   "pair": "EsE6R8gxsyy2wzqh25uusdW2BKjwCrEk7AGmiergtEHm",
-   "dex": "pumpswap",
-   "entry": 0.0001026,
-   "planned_entry": 9.379e-05,
-   "entry_time": "2026-12-01T03:13:18Z",
-   "size": 197131,
-   "unit": "tokens",
-   "position_gbp": 15.44,
-   "stop": 7.5032e-05,
-   "target": 0.000131306,
-   "booked_at": "2026-12-01T03:13:18Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at snapshot $0.0001026, +9.4% vs planned entry $0.00009379; below void line $0.000103169",
-   "exit_price": 0.0001353,
-   "exit_time": "2026-12-01T03:44:15Z",
-   "exit_reason": "target reached (snapshot $0.0001353 >= target $0.000131306, +31.9%)",
-   "realised_gbp": 4.92,
-   "booked_close_at": "2026-12-01T03:44:15Z"
-  },
-  {
-   "symbol": "AST",
-   "exp_id": "EXP-040",
-   "name": "Ant Survival Theory",
-   "direction": "long",
-   "entry": 0.000114,
-   "entry_time": "2026-12-01T19:22:28Z",
-   "size": 180757,
-   "unit": "tokens",
-   "position_gbp": 15.73,
-   "stop": 9e-05,
-   "target": 0.0001575,
-   "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
-   "pair": "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "time_stop_at": "2026-12-01T20:22:28Z",
-   "time_stop_threshold": 0.00012375,
-   "max_hold_until": "2026-12-01T23:22:28Z",
-   "booked_at": "2026-12-01T19:44:00Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book snapshot 19:22:28Z $0.000114, +1.33% vs planned entry $0.0001125; below void line $0.00012375; review-booked 19:40 round",
-   "exit_price": 0.000162,
-   "exit_time": "2026-12-01T20:42:20Z",
-   "exit_reason": "target reached (snapshot $0.0001620 >= target $0.0001575, +42.11%)",
-   "exit_source": "DexScreener pumpswap snapshot 20:42:20Z $0.0001620 (confirmed by 20:41 snapshot $0.0001597, both >= target; 20:33 snapshot $0.0001574 just below target)",
-   "realised_gbp": 6.62,
-   "booked_close_at": "2026-12-01T20:45:27Z"
-  },
-  {
-   "symbol": "USELESS",
-   "exp_id": "EXP-044",
-   "name": "USELESS",
-   "direction": "long",
-   "entry": 0.09411,
-   "entry_time": "2026-12-01T22:29:26Z",
-   "size": 255.18,
-   "unit": "tokens",
-   "position_gbp": 18.33,
-   "stop": 0.07528,
-   "target": 0.13174,
-   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-   "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
-   "dex": "raydium",
-   "fee_model": "B",
-   "entry_volume_spike_x": 1.13,
-   "time_stop_at": "2026-12-01T23:29:26Z",
-   "time_stop_threshold": 0.10351,
-   "max_hold_until": "2026-12-02T02:29:26Z",
-   "exit_price": 0.0929,
-   "exit_time": "2026-12-01T23:29:36Z",
-   "booked_at": "2026-12-02T05:29:48Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book trigger snapshot 22:29:26Z $0.09411 (+0.01% vs planned entry $0.0941; below void line $0.10351); review-booked 05:25Z — executor never booked the fill (fill_by 22:59:26Z expired ~6.5h earlier, 9 scan rounds escalated)",
-   "exit_reason": "60-min time stop (T0+60 gain -1.29% < +10%)",
-   "exit_source": "DexScreener raydium snapshot 23:29:36Z $0.0929 (first snapshot at/after T0+60 23:29:26Z); corroborated by 23:24:35Z $0.09279 and 23:35:42Z $0.09305 — all below threshold $0.10351",
-   "realised_gbp": -0.24
-  },
-  {
-   "symbol": "SIE",
-   "exp_id": "EXP-056",
-   "name": "SIE",
-   "direction": "short",
-   "entry": 9.185e-05,
-   "planned_entry": 9.997e-05,
-   "entry_time": "2026-12-02T14:31:58Z",
-   "size": 192369,
-   "unit": "tokens",
-   "position_gbp": 14.68,
-   "stop": 0.000119964,
-   "target": 5.9982e-05,
-   "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
-   "pair": "DyNgWi2op3gLxzLaKS6s8VXzWAp1vxYkHy3Pfcr2WZya",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "time_stop_at": "2026-12-02T15:31:58Z",
-   "time_stop_threshold": 8.9973e-05,
-   "max_hold_until": "2026-12-02T18:31:58Z",
-   "exit_price": 0.0001243,
-   "exit_time": "2026-12-02T14:36:03Z",
-   "booked_at": "2026-12-02T14:54:58Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book trigger snapshot 14:31:58Z $0.00009185 (-8.12% vs planned entry $0.00009997; above void line $0.000089973; review-booked per rule 2(a) - trigger determined 14:31:58Z, corroborated by 14:33:04Z $0.00009881 and 14:33:59Z $0.00009583; executor had not booked fill)",
-   "exit_reason": "stop-loss (snapshot 14:36:03Z $0.0001243 >= stop $0.000119964, +3.61% above stop; hard-stop rule: gap booked at first snapshot price)",
-   "exit_source": "DexScreener pumpswap snapshot 14:36:03Z $0.0001243 (first snapshot >= stop after fill); price later fell to $0.00005312 at 14:45:59Z (below target $0.000059982) - whipsaw stop-out, for post-trade review",
-   "realised_gbp": -4.77
-  },
-  {
-   "symbol": "SI",
-   "exp_id": "EXP-061",
-   "name": "Speed Inu",
-   "direction": "long",
-   "entry": 0.0004093,
-   "planned_entry": 0.0003789,
-   "entry_time": "2026-12-02T18:40:16Z",
-   "size": 50633,
-   "unit": "tokens",
-   "position_gbp": 15.82,
-   "stop": 0.00030312,
-   "target": 0.00053046,
-   "mint": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
-   "pair": "77AMotjiZ3FRKLofQqU84tnJqhhzaruF4aWjWRWJ94Fi",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "time_stop_at": "2026-12-02T19:40:16Z",
-   "time_stop_threshold": 0.00041679,
-   "max_hold_until": "2026-12-02T22:40:16Z",
-   "booked_at": "2026-12-02T18:48:15Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book snapshot 18:40:16Z $0.0004093 (+8.02% vs planned entry $0.0003789; below void line $0.00041679; review-booked per rule 2(a))",
-   "exit_price": 0.0005491,
-   "exit_time": "2026-12-02T18:54:21Z",
-   "exit_reason": "target reached (snapshot $0.0005491 >= target $0.00053046, +34.16%)",
-   "exit_source": "DexScreener pumpswap snapshot 18:54:21Z $0.0005491 (first snapshot >= target after fill; corroborated by 18:55:18Z $0.0005891; price later fell back below target — paper close booked at first-hit price per rule 2(e))",
-   "realised_gbp": 5.4,
-   "booked_close_at": "2026-12-02T19:17:27Z"
-  },
-  {
-   "symbol": "PRESS",
-   "exp_id": "EXP-062",
-   "name": "Presspad",
-   "direction": "long",
-   "entry": 0.000175,
-   "planned_entry": 0.0001678,
-   "entry_time": "2026-12-02T18:40:16Z",
-   "size": 118424,
-   "unit": "tokens",
-   "position_gbp": 15.82,
-   "stop": 0.00013424,
-   "target": 0.00023492,
-   "mint": "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump",
-   "pair": "3Y28SnosAgryh7p8gdGjYxthc1FqeBLK6DMFY2TgZK5f",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 8.69,
-   "time_stop_at": "2026-12-02T19:40:16Z",
-   "time_stop_threshold": 0.00018458,
-   "max_hold_until": "2026-12-02T22:40:16Z",
-   "booked_at": "2026-12-02T18:48:15Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book snapshot 18:40:16Z $0.000175 (+4.29% vs planned entry $0.0001678; below void line $0.00018458; review-booked per rule 2(a))",
-   "exit_price": 0.0002366,
-   "exit_time": "2026-12-02T19:08:23Z",
-   "exit_reason": "target reached (snapshot $0.0002366 >= target $0.00023492, +35.20%)",
-   "exit_source": "DexScreener pumpswap snapshot 19:08:23Z $0.0002366 (first snapshot >= target $0.00023492; corroborated by 19:11:30Z $0.0002575)",
-   "realised_gbp": 5.57,
-   "booked_close_at": "2026-12-02T19:17:27Z"
-  },
-  {
-   "symbol": "MUSKDI",
-   "exp_id": "EXP-065",
-   "name": "MUSKDI",
-   "direction": "long",
-   "entry": 9.886e-05,
-   "planned_entry": 9.347e-05,
-   "entry_time": "2026-12-02T21:11:05Z",
-   "size": 230550,
-   "unit": "tokens",
-   "position_gbp": 16.45,
-   "stop": 7.4776e-05,
-   "target": 0.000130858,
-   "mint": "7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump",
-   "pair": "7AUVgfz82AVbDBnWCnXi5JYsSgFUcRVKautNkBVReidq",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "time_stop_at": "2026-12-02T22:11:05Z",
-   "time_stop_threshold": 0.000102817,
-   "max_hold_until": "2026-12-03T01:11:05Z",
-   "booked_at": "2026-12-02T21:16:53Z",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book trigger snapshot ~21:11:05Z $0.00009886 (+5.77% vs planned entry $0.00009347; below void line $0.000102817; above stop $0.000074776; review-booked per rule 2(a); corroborated by 21:11:49Z $0.00009912 and 21:14:46Z $0.0001020, still below void line; fill_by 21:41:05Z not yet reached, not a ledger drop)",
-   "exit_price": 0.0001312,
-   "exit_time": "2026-12-02T22:04:12Z",
-   "exit_reason": "target reached (snapshot $0.0001312 >= target $0.000130858, +32.71%)",
-   "exit_source": "DexScreener pumpswap snapshot 22:04:12Z $0.0001312 (pending_watch CLOSE_DETERMINED, first snapshot >= target after fill; corroborated by 22:05:12Z $0.0001319, 22:06:13Z $0.000132, 22:11:12Z $0.0001355, 22:12:16Z $0.0001358; 60-min time stop 22:11:05Z not triggered, price then ~$0.0001351, +36.7% > +10% threshold)",
-   "realised_gbp": 5.38,
-   "booked_close_at": "2026-12-02T22:15:40Z"
-  },
-  {
-   "symbol": "PQC",
-   "exp_id": "EXP-078",
-   "name": "PQC",
-   "direction": "long",
-   "entry": 0.0004497,
-   "planned_entry": 0.0004416,
-   "entry_time": "2026-12-03T05:28:18Z",
-   "size": 48852,
-   "unit": "tokens",
-   "position_gbp": 16.77,
-   "stop": 0.00035328,
-   "target": 0.00061824,
-   "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-   "pair": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 20.67,
-   "time_stop_at": "2026-12-03T06:28:18Z",
-   "time_stop_threshold": 0.00049467,
-   "max_hold_until": "2026-12-03T09:28:18Z",
-   "booked_at": "2026-12-03T05:35:27Z",
-   "status": "open",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book snapshot 05:28:18Z $0.0004497 (+1.83% vs planned entry $0.0004416; below void line $0.00048576; corroborated by executor snapshots 05:31:08Z $0.0005920 and 05:32:22Z $0.0006096, both above entry; fill_by 05:58:18Z not reached)",
-   "exit_price": 0.0006956,
-   "exit_time": "2026-12-03T05:35:41Z",
-   "exit_reason": "target reached (snapshot $0.0006956 >= target $0.00061824, +54.68%)",
-   "exit_source": "DexScreener pumpswap snapshot 05:35:41Z $0.0006956 (first snapshot >= target after fill; pending_watch CLOSE_DETERMINED 05:35:41Z; corroborated by 05:36:31Z $0.0007136, 05:38:31Z $0.0007653, 05:39:22Z $0.0008331, 05:40:28Z $0.0008178, 05:41:20Z $0.0007012 and review independent snapshot $0.0007012 - all above target; price peaked $0.0008331 +85.26% at 05:39:22Z before pulling back, first-hit close per rule 2(e))",
-   "realised_gbp": 9.17,
-   "booked_close_at": "2026-12-03T05:43:33Z"
-  },
-  {
-   "symbol": "Epstein Files",
-   "exp_id": "EXP-077",
-   "name": "Epstein Files",
-   "direction": "long",
-   "entry": 0.0001204,
-   "planned_entry": 0.0001189,
-   "entry_time": "2026-12-03T05:42:17Z",
-   "size": 182464,
-   "unit": "tokens",
-   "position_gbp": 16.77,
-   "stop": 9.512e-05,
-   "target": 0.00016646,
-   "mint": "GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump",
-   "pair": "BPWKN3UFhjHoTQsXRexFP5cbN72eQeSzqp49eqoK5TSe",
-   "dex": "pumpswap",
-   "fee_model": "B",
-   "entry_volume_spike_x": 12.29,
-   "time_stop_at": "2026-12-03T06:42:17Z",
-   "time_stop_threshold": 0.00013244,
-   "max_hold_until": "2026-12-03T09:42:17Z",
-   "booked_at": "2026-12-03T05:44:42Z",
-   "status": "open",
-   "strategy": "sleeve-new-rules",
-   "fill_note": "filled at first post-book trigger snapshot 05:42:17Z $0.0001204 (+1.26% vs planned entry $0.0001189; below void line $0.00013079; above stop $0.00009512; review-booked per rule 2(a) - trigger determined 05:42:17Z; prior post-book snapshots 05:28:18Z $0.0001182, 05:33:28Z $0.0001161, 05:38:31Z $0.0001168 all below entry; review independent snapshot 05:44:02Z $0.0001175 below entry but above stop, fill stands at trigger snapshot price per rule; fill_by 06:12:17Z not reached)",
-   "exit_price": 0.0001666,
-   "exit_time": "2026-12-03T08:46:25Z",
-   "exit_reason": "target reached (snapshot $0.0001666 >= target $0.00016646, +38.37%)",
-   "exit_source": "DexScreener pumpswap snapshot 08:46:25Z $0.0001666 (pending_watch condition target_hit, first snapshot >= target; prior watch 08:44:19Z $0.0001661 just below target); corroborated by GeckoTerminal 08:51-09:00 1-min bar closes $0.00016801-$0.00016990, all >= target; review-booked per rule 2(e), executor CLOSE_DETERMINED 08:46:25Z unbooked, 30-min deadline 09:16:25Z not reached, no dropped count",
-   "realised_gbp": 6.44,
-   "booked_close_at": "2026-12-03T09:13:59Z",
-   "post_close_note": "price held ~$0.00017 to 08:58:28Z then collapsed: 09:06:58Z $0.00006234 (below stop), 09:11:05Z $0.00004418 (-63.3% vs entry, liq $13,430.84); exit at first target touch was not too early - per-trade review due (strategist/executor/risk)",
-   "time_stop_status": "passed — 06:42:35Z snapshot $0.0001333 (+10.71% >= +10% threshold $0.00013244); corroborated pending_watch 06:43:23Z $0.0001331 and GeckoTerminal 06:42 1-min bar close $0.00013514 (+12.24%); 06:42 bar low $0.00013263 only $0.00000019 above threshold — near miss, hold to max_hold 09:42:17Z; resolved by 0640 review round, corroborated by 0740 review round (DexScreener ~07:41Z $0.0001463, +21.5%)"
-  },
-  {
-   "symbol": "SN",
-   "name": "SharkNinja",
-   "direction": "long",
-   "entry": 224.0,
-   "entry_time": "2026-11-24T14:30:00Z",
-   "size": 2,
-   "unit": "shares",
-   "position_gbp": 341.98,
-   "stop": 212,
-   "target": 243.6,
-   "booked_at": "2026-11-24T21:26:00Z",
-   "strategy": "main",
-   "exit_price": 256.01,
-   "exit_time": "2026-12-03T17:34:01Z",
-   "exit_reason": "target exceeded — user delegated decision (你决定 17:36), close at market near $256.01 (+14.29% vs entry, +$12.41 above target $243.60)",
-   "exit_source": "Finnhub latest price as of 2026-12-03 12:34:01 EST $256.01 (snapshot 17:34:50 UTC: open $251.27, high $258.06, low $250.82, prev close $256.05)",
-   "realised_gbp": 48.87,
-   "booked_close_at": "2026-12-03T17:37:38Z"
-  },
-  {
-   "symbol": "QFUD",
-   "exp_id": "EXP-086",
-   "name": "QFUD",
-   "direction": "long",
-   "mint": "8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump",
-   "pair": "J6ZBShhHTMwd7mMiA8CQGso4dJputFnHYY5ayUKSqt3a",
-   "entry": 0.0001071,
-   "entry_time": "2026-12-03T18:36:13Z",
-   "size": 219826,
-   "unit": "tokens",
-   "position_gbp": 17.97,
-   "stop": 8.424e-05,
-   "target": 0.00014742,
-   "time_stop_at": "2026-12-03T19:36:13Z",
-   "time_stop_threshold": 0.00011781,
-   "max_hold_until": "2026-12-03T22:36:13Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 9.71,
-   "exit_price": 0.0001512,
-   "exit_time": "2026-12-03T19:08:08Z",
-   "booked_at": "2026-12-03T19:17:25Z",
-   "exit_reason": "target hit (first target-touch snapshot 19:08:08Z $0.0001512, +41.18% vs entry)",
-   "exit_source": "pending_watch.jsonl target_hit 19:08:08Z $0.0001512 + 19:09:09Z $0.0001517 + 19:10:08Z $0.0001721 cross-confirmed; post-exit rug to $0.000001482 at 19:11:09Z (review independent DexScreener snapshots 19:11:17Z $0.000001482 / 19:12:13Z $0.000003697)",
-   "realised_gbp": 7.4
-  },
-  {
-   "symbol": "JH-Hearing",
-   "exp_id": "EXP-094",
-   "name": "JH-Hearing",
-   "direction": "long",
-   "entry": 0.0001145,
-   "entry_time": "2026-12-03T21:40:28Z",
-   "size": 206624,
-   "unit": "tokens",
-   "position_gbp": 18.06,
-   "stop": 8.624e-05,
-   "target": 0.00015092,
-   "pair": "GM9bmovRWTHxFqqFocsu8LHAHdNhf3qseAowfb5oEPbK",
-   "time_stop_at": "2026-12-03T22:40:28Z",
-   "time_stop_threshold": 0.00012595,
-   "max_hold_until": "2026-12-04T01:40:28Z",
-   "exit_price": 0.00015428,
-   "exit_time": "2026-12-03T22:00:00Z",
-   "booked_at": "2026-12-03T22:18:04Z",
-   "exit_reason": "target hit (first touch inside 22:00Z 1-min bar; GeckoTerminal reconstructed)",
-   "exit_source": "GeckoTerminal 1-min bar 22:00Z close $0.00015428 (reconstructed; pending_watch missed the touch — board positions had no EXP-094 row)",
-   "realised_gbp": 6.27
-  },
-  {
-   "symbol": "QLESS",
-   "exp_id": "EXP-095",
-   "name": "Quantumless Coin",
-   "direction": "long",
-   "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
-   "pair": "CSsFFGCZCEGyjpsgvrcMWrnLus1hd1iC31621s4jzJDb",
-   "entry": 0.0003828,
-   "entry_time": "2026-12-03T23:49:33Z",
-   "size": 63002,
-   "unit": "tokens",
-   "position_gbp": 18.41,
-   "stop": 0.000292,
-   "target": 0.000511,
-   "time_stop_at": "2026-12-04T00:49:33Z",
-   "time_stop_threshold": 0.0004015,
-   "max_hold_until": "2026-12-04T03:49:33Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "exit_price": 0.0003476,
-   "exit_time": "2026-12-03T23:58:00Z",
-   "booked_at": "2026-12-04T00:27:00Z",
-   "exit_reason": "stop hit (first touch inside 23:58Z 1-min bar; GeckoTerminal reconstructed)",
-   "exit_source": "GeckoTerminal 1-min bar 23:58Z close $0.0003476 (reconstructed; pending_watch missed the touch — board positions had no EXP-095 row; watch CLOSE_DETERMINED 00:21:35Z $0.0002504 was a late catch after the provisional-fill patch went live; review independent DexScreener snapshots ~00:11Z $0.0002166 / ~00:15Z $0.0002449 still below stop)",
-   "realised_gbp": -1.69
-  },
-  {
-   "symbol": "Tesla Throne",
-   "exp_id": "EXP-099",
-   "name": "Elon Reigns Again",
-   "direction": "long",
-   "mint": "xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump",
-   "pair": "Abu8B7ZGGka9gCEVo1cdNEYX3T9WmMCF6Qzyo2m4sQ9h",
-   "entry": 0.00011,
-   "entry_time": "2026-12-04T02:26:39Z",
-   "size": 217936,
-   "unit": "tokens",
-   "position_gbp": 18.3,
-   "stop": 8e-05,
-   "target": 0.00014,
-   "time_stop_at": "2026-12-04T03:26:39Z",
-   "time_stop_threshold": 0.00011,
-   "max_hold_until": "2026-12-04T06:26:39Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 23.73,
-   "exit_price": 0.0001446,
-   "exit_time": "2026-12-04T02:51:38Z",
-   "booked_at": "2026-12-04T02:52:58Z",
-   "exit_reason": "target hit (first touch 02:51:38Z snapshot $0.0001446; prior position snapshot 02:49:28Z $0.0001383 below target; stop $0.00008 never touched)",
-   "exit_source": "pending_watch CLOSE_DETERMINED 02:51:38Z $0.0001446; review independent snapshots ~02:47:48Z $0.0001395 / ~02:48:21Z $0.0001356 / ~02:51Z $0.0001446 corroborate approach to target",
-   "realised_gbp": 5.76
-  },
-  {
-   "symbol": "QBIT",
-   "exp_id": "EXP-100",
-   "name": "QBIT",
-   "direction": "long",
-   "mint": "6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump",
-   "pair": "5iDjeEDMzvwVXczoQjx8MLE1JT99ZSrkAL4HYYuKpZnr",
-   "entry": 0.0005043,
-   "entry_time": "2026-12-04T02:30:37Z",
-   "size": 47537,
-   "unit": "tokens",
-   "position_gbp": 18.3,
-   "stop": 0.0003848,
-   "target": 0.0006734,
-   "time_stop_at": "2026-12-04T03:30:37Z",
-   "time_stop_threshold": 0.0005291,
-   "max_hold_until": "2026-12-04T06:30:37Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 24.0,
-   "exit_price": 0.000256,
-   "exit_time": "2026-12-04T02:38:31Z",
-   "booked_at": "2026-12-04T02:48:49Z",
-   "exit_reason": "stop hit (first touch 02:38:31Z snapshot $0.000256; prior position snapshot 02:36:35Z $0.0005344 above stop; target $0.0006734 never touched)",
-   "exit_source": "pending_watch CLOSE_DETERMINED 02:38:31Z $0.000256 (stop_hit); review independent snapshot ~02:41Z $0.000001506 post-close corroborates collapse",
-   "realised_gbp": -9.01
-  },
-  {
-   "symbol": "ACR",
-   "exp_id": "EXP-107",
-   "name": "American Crypto Reserve",
-   "direction": "long",
-   "mint": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump",
-   "pair": "SHB3w9fXd6b1xpu17iuJg66BLxEcpRqX9WeXuvXwVxq",
-   "entry": 3.04,
-   "entry_time": "2026-12-04T07:51:32Z",
-   "size": 8.89,
-   "unit": "tokens",
-   "position_gbp": 20.64,
-   "stop": 2.4248,
-   "target": 4.2434,
-   "time_stop_at": "2026-12-04T08:51:32Z",
-   "time_stop_threshold": 3.3341,
-   "max_hold_until": "2026-12-04T11:51:32Z",
-   "entry_volume_spike_x": 3.49,
-   "exit_price": 3.022,
-   "exit_time": "2026-12-04T08:51:39Z",
-   "booked_at": "2026-12-04T09:17:02Z",
-   "exit_reason": "60-min time stop (T0+60 gain -0.59% < +10%)",
-   "exit_source": "DexScreener pumpswap snapshot 08:51:39Z $3.022 (pending_watch condition time_stop; review independent snapshot ~09:11Z $3.037 in band)",
-   "realised_gbp": -0.12
-  },
-  {
-   "symbol": "VIDA",
-   "exp_id": "EXP-110",
-   "name": "PROJECT VIDA",
-   "direction": "long",
-   "mint": "13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump",
-   "pair": "GhDZwoGGFveRbwbJtAWBNj3n4bPtXi3gAFyUqz5bx3Uc",
-   "entry": 0.6082,
-   "entry_time": "2026-12-04T15:37:35Z",
-   "size": 44.44,
-   "unit": "tokens",
-   "position_gbp": 20.63,
-   "stop": 0.48416,
-   "target": 0.84728,
-   "time_stop_at": "2026-12-04T16:37:35Z",
-   "time_stop_threshold": 0.66572,
-   "max_hold_until": "2026-12-04T19:37:35Z",
-   "fee_model": "B",
-   "entry_volume_spike_x": 0.63,
-   "exit_price": 0.6236,
-   "exit_time": "2026-12-04T16:37:37Z",
-   "booked_at": "2026-12-04T16:48:38Z",
-   "exit_reason": "60-min time stop (T0+60 gain +2.53% < +10%)",
-   "exit_source": "DexScreener pumpswap snapshot 16:37:37Z $0.6236 (pending_watch condition time_stop; review independent snapshot ~16:41Z $0.6253 in band; GeckoTerminal 1-min bars 16:05-16:45 max high $0.6282, threshold never touched)",
-   "realised_gbp": 0.52
-  },
-  {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "direction": "long",
-   "entry": 150.9,
-   "entry_time": "2026-11-24T14:30:00Z",
-   "size": 2,
-   "unit": "shares",
-   "position_gbp": 230.38,
-   "stop": 139.5,
-   "target": 168,
-   "booked_at": "2026-11-24T21:26:00Z",
-   "strategy": "main",
-   "exit_price": 139.5,
-   "exit_time": "2026-12-04T21:00:00Z",
-   "exit_reason": "hard stop hit intraday — low $136.51 < stop $139.50, exit at stop $139.50 (first touch = stop price); close $138.81 also below stop",
-   "exit_source": "Finnhub 16:00 EST close 2026-12-04 $138.81 (open $140.05, high $141.18, low $136.51, prev close $150.57, -7.81%); stockanalysis/MarketBeat/Fool agree $138.81",
-   "realised_gbp": -17.4,
-   "booked_close_at": "2026-12-04T23:31:38Z"
-  }
- ]
+ "version": 1
 }

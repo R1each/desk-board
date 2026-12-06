@@ -753,7 +753,8 @@
    "pair": "7X13sNKSTbmhTwDGcSBHJhVNWwRkFf3J1rEqVrzvZh2y",
    "planned_entry": 0.0002028,
    "position_gbp": 18.09,
-   "post_close_note": "post_close tracking to 2026-12-06T16:31:58Z: 12:33:21Z $0.0001747 (-1.19% vs exit); 12:49:21Z $0.0001882 (+6.45% vs exit, -7.70% vs entry, hold -£1.39, rebound £1.01); 13:04:57Z $0.0002032 (+14.93% vs exit, -0.34% vs entry, hold -£0.06, rebound £2.34); review independent DexScreener snapshot ~13:11Z $0.0002103 (liquidity $32,850.44, pumpswap highest-liquidity pair, m5 -3.57%, h1 +13.75%; +18.95% vs exit, +3.14% vs entry, hold +£0.57, rebound £2.97 vs realised -£2.40). Price recovered above entry ~40 min after the forced time-stop exit but stayed below both time-stop thresholds ($0.00022308 planned / $0.00022429 fill-based) and far below target $0.00028392: exit was at the local low yet not early in rule terms; the £2.97 rebound quantifies the time-stop cost on this low-volume (spike 2.3589) trade for the per-trade review. Per-trade review due (strategist/executor/risk) before next trade.",
+   "post_close_final_at": "2026-12-06T16:31:58Z",
+   "post_close_note": "post_close tracking to 2026-12-06T16:31:58Z: 12:33:21Z $0.0001747 (-1.19% vs exit); 12:49:21Z $0.0001882 (+6.45% vs exit, -7.70% vs entry, hold -£1.39, rebound £1.01); 13:04:57Z $0.0002032 (+14.93% vs exit, -0.34% vs entry, hold -£0.06, rebound £2.34); review independent DexScreener snapshot ~13:11Z $0.0002103 (liquidity $32,850.44, pumpswap highest-liquidity pair, m5 -3.57%, h1 +13.75%; +18.95% vs exit, +3.14% vs entry, hold +£0.57, rebound £2.97 vs realised -£2.40). Price recovered above entry ~40 min after the forced time-stop exit but stayed below both time-stop thresholds ($0.00022308 planned / $0.00022429 fill-based) and far below target $0.00028392: exit was at the local low yet not early in rule terms; the £2.97 rebound quantifies the time-stop cost on this low-volume (spike 2.3589) trade for the per-trade review. Per-trade review due (strategist/executor/risk) before next trade. 1410 review update: independent DexScreener snapshots ~14:13Z $0.0002220 (liq $33,633.78, m5 -4.11%, h1 +6.6%; +25.57% vs exit, +8.88% vs entry, hold +£1.61, rebound £4.01, -1.02% vs fill-based threshold $0.00022429) and ~14:17Z $0.0002111 (liq $32,792.15, m5 -7.1%, h1 -8.01%; +19.40% vs exit, +3.53% vs entry, hold +£0.64, rebound £3.04, -5.88% vs threshold, -25.65% vs target). Rebound persists but price never reached the +10% threshold or target; forced time-stop exit stands, rebound quantifies time-stop cost on this low-volume negative-momentum trade; final verdict at window end 16:31:58Z. 1440 review update: watcher 14:21:07Z $0.0002065 (liq $32,339.07, vs_entry +1.28%, hold +£0.23, rebound £2.63, patch-117 fields verified); review independent DexScreener snapshot ~14:41Z $0.0002160 (liq $33,208.70, pumpswap highest-liquidity pair, m5 +3.15%, h1 +16.17%; +22.17% vs exit, +5.93% vs entry, hold +£1.07, rebound £3.47, -3.70% vs fill-based threshold $0.00022429, -23.92% vs target). Price still never reached the +10% threshold or target; forced time-stop exit stands; final verdict at window end 16:31:58Z (next watcher snapshot 15:21:06Z). 1510 review update: review independent DexScreener snapshot ~15:13Z $0.0001970 (liquidity $31,669.73, pumpswap highest-liquidity pair, m5 -1.76%, h1 -13.28%; +11.43% vs exit, -3.38% vs entry, hold -£0.61, rebound £1.79, -12.17% vs fill-based threshold $0.00022429, -30.62% vs target). Rebound decaying; price never reached the +10% threshold or target; forced time-stop exit stands; final verdict at window end 16:31:58Z (next watcher snapshot 15:21:06Z). 1540 review update: watcher 15:21:06Z $0.0001866 (+5.54% vs exit, -8.48% vs entry, hold -£1.53, rebound £0.87); review independent DexScreener snapshot 15:42:18Z $0.0001863 (liquidity $30,970.97, pumpswap highest-liquidity pair, m5 +7.52%, h1 -11.54%; +5.37% vs exit, -8.63% vs entry, hold -£1.56, rebound £0.84, -16.94% vs fill-based threshold $0.00022429, -34.37% vs target). Rebound decayed from £4.01 peak (14:13Z) to £0.84; price never reached the +10% threshold or target; forced time-stop exit stands; final verdict at window end 16:31:58Z (next watcher snapshot 16:21:06Z). 1610 review update: review independent DexScreener snapshots 16:12:06Z $0.0001849 (liquidity $30,927.17, pumpswap highest-liquidity pair, m5 -4%, h1 -9.53%; +4.58% vs exit, -9.32% vs entry, hold -£1.69, rebound £0.71) and 16:20:54Z $0.0001824 (liquidity $30,691.56, m5 -1.54%, h1 -2.25%; +3.17% vs exit, -10.54% vs entry, hold -£1.91, rebound £0.49, -18.68% vs fill-based threshold $0.00022429, -35.76% vs target). Rebound decayed from £4.01 peak (14:13Z) to £0.49; price never reached the +10% threshold or target in 3h49m post-exit; forced time-stop exit stands; final verdict at window end 16:31:58Z (1640 review, watcher last snapshot 16:21:06Z). 1640 review final verdict: post_close window closed 2026-12-06T16:31:58Z (4h from exit 12:31:58Z); last in-window watcher snapshot 16:22:07Z $0.0001824 (liquidity $30,691.56, +3.17% vs exit, -10.54% vs entry, hold -GBP1.91, rebound GBP0.49); review independent post-window snapshot 16:41:15Z $0.0001905 (liquidity $31,585.54, +7.75% vs exit, -6.57% vs entry, hold -GBP1.19, rebound GBP1.21). Price never reached the +10% threshold ($0.00022308 planned / $0.00022429 fill-based) or target $0.00028392 in the full 4h window; rebound peaked GBP4.01 at 14:13Z and decayed to GBP0.49 at window end. Final: forced 60-min time-stop exit was at the local low yet not early in rule terms; time-stop cost at window end GBP0.49 (peak GBP4.01 quantifies intraday rebound given back); per-trade review already delivered 1340 round, no rule change from this final alone (low-volume negative-momentum pattern to 30-trade recut). Patch-124 live final snapshot 16:45:14Z $0.0001922 (liquidity $31,678.84, +8.71% vs exit, -5.74% vs entry, hold -GBP1.04, rebound GBP1.36, condition post_close_final) corroborates final verdict: still below threshold/target.",
    "qty": 116223.15,
    "realised_gbp": -2.4,
    "size": 116223.15,
@@ -766,6 +767,45 @@
    "time_stop_threshold": 0.00022308,
    "unit": "tokens",
    "valid_until": "2026-12-06T15:15:18Z"
+  },
+  {
+   "booked_at": "2026-12-06T16:40:47Z",
+   "booked_close_at": "2026-12-06T17:54:13Z",
+   "close_round_id": "2026-12-06-1751-hook",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.000598,
+   "entry_time": "2026-12-06T16:42:08Z",
+   "entry_volume_spike_x": 0.5079,
+   "exit_price": 0.00086,
+   "exit_reason": "target reached — first position snapshot 2026-12-06T17:51:09Z $0.00086 >= target $0.00083384 (+43.81% vs entry, pending_watch CLOSE_DETERMINED, condition target_hit); prior position snapshot 17:50:19Z $0.0007943 below target; 60-min time stop passed (T0+60 17:42:08Z, independent snapshot 17:42:34Z $0.0007906 +32.21% >= threshold $0.0006578); stop $0.00047648 never touched (position snapshots $0.0005841-$0.00086); hold 69m01s",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-06T17:51:09Z $0.00086 (liquidity $63,844.70, pumpswap highest-liquidity pair); near-target sequence 17:46:14Z $0.0008323 / 17:47:56Z $0.0008261 / 17:49:02Z $0.0008004 / 17:50:19Z $0.0007943 all below target, 17:51:09Z first >= target — paper close booked at first-hit price per rule 2(e); hook independent DexScreener snapshot 17:53:45Z $0.0008009 (liquidity $61,581.91, pumpswap highest-liquidity pair, m5 -0.27%, h1 +30.68%) corroborates pullback below target after first touch, first-touch close saved ~GBP0.89 vs holding to that snapshot",
+   "exit_time": "2026-12-06T17:51:09Z",
+   "exp_id": "EXP-147",
+   "fee_model": "B",
+   "fill_note": "filled at first post-booking trigger snapshot 16:42:08Z $0.000598 (+0.40% vs planned entry $0.0005956; below abandon line $0.00062538 and void line $0.00065516; above stop $0.00047648; pending_watch TRIGGER_DETERMINED 16:42:08Z, decisions.jsonl; prior post-booking snapshot 16:41:01Z $0.0005931 below entry; review-booked per rule 2(a) before fill_by 17:12:08Z, no missed booking; corroborated by review independent DexScreener snapshots 16:41:15Z $0.0005986 / 16:41:42Z $0.0006011 / 16:43:32Z $0.0006083, all in band, liquidity $53,408.10-$53,875.11 above $25,000 buffer; fill-price gross stop loss GBP1.8228, planned full-bore GBP3.0973 <= reduced-risk cap GBP3.0999)",
+   "max_hold_until": "2026-12-06T20:42:08Z",
+   "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+   "name": "Quantum Resistant Bitcoin",
+   "pair": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+   "planned_entry": 0.0005956,
+   "planned_time_stop_price": 0.00065516,
+   "position_gbp": 8.97,
+   "post_close_final_at": "2026-12-06T21:51:09Z",
+   "post_close_note": "post_close tracking to 2026-12-06T21:51:09Z (4h from exit 17:51:09Z): hook independent DexScreener snapshot 17:53:45Z $0.0008009 (-6.87% vs exit, +33.93% vs entry, hold +GBP3.04, first-touch saved GBP0.89); watcher post_close snapshots pending; per-trade review due (strategist/executor/risk) before next trade; spike<5 reduced-size trial sample 6 (bucket now 6 closes: 2 target / 4 time-stop)",
+   "qty": 19650.0,
+   "realised_gbp": 3.93,
+   "size": 19650.0,
+   "stop": 0.00047648,
+   "strategy": "experiment",
+   "symbol": "qrBTC",
+   "target": 0.00083384,
+   "time_stop_at": "2026-12-06T17:42:08Z",
+   "time_stop_price": 0.0006578,
+   "time_stop_status": "passed — T0+60 2026-12-06T17:42:08Z: review independent DexScreener snapshot 17:42:34Z $0.0007906 (liquidity $61,214.39, pumpswap highest-liquidity pair, +32.21% vs entry >= +10% threshold $0.0006578, +20.19% above threshold); watcher first post-T0+60 snapshot 17:43:05Z $0.0008117 (+35.74%, liquidity $62,033.94) corroborates; pre-T0+60 snapshots 17:41:15Z $0.0007649 / 17:41:30Z $0.0007890 / 17:41:58Z $0.0007828 all above threshold; hold to target $0.00083384 / stop $0.00047648 / max_hold 2026-12-06T20:42:08Z; 1740 review acceptance",
+   "time_stop_threshold": 0.0006578,
+   "unit": "tokens",
+   "valid_until": "2026-12-06T20:31:44Z"
   }
  ],
  "equity_history": [
@@ -812,6 +852,38 @@
  ],
  "floating_gbp": 0,
  "log": [
+  {
+   "text": "复盘核对（1740 轮）：EXP-147 qrBTC 60 分钟时间止损通过（T0+60 17:42:08Z，独立快照 17:42:34Z $0.0007906、+32.21%、高于阈值 $0.0006578 +20.19%；watcher 17:43:05Z $0.0008117 +35.74% 佐证），继续持有至目标 $0.00083384/止损/最长持有 20:42:08Z；17:45 独立快照 $0.0008142（+36.15%、距目标 −2.36%、流动性 $62,123.40、浮动毛约 +£3.24）。1711/1726 两轮 duty 通过（计数 1987/1644/185 一致、intake watching ELEPHANT、GNOCCHI/Nasduck 正确 dropped；实时 FTJZ(Hare) $17,234 未越线无漏选，下轮 intake 补录）。补丁 126 推行：pending_watch 近目标区与时间止损窗快照加密（137/137 测试通过）+ 机检 intake 裸格式解析与章节反引号修复（sync_status 恢复 synced）。侦察兵节奏响应与军师两读说明 17:00 总结升级后仍未交付，23:30 总结再升级。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结统一推，本轮不推送。",
+   "time": "2026-12-06T17:45:30Z"
+  },
+  {
+   "text": "复盘核对（1710 轮）：EXP-147 qrBTC 持仓盯盘正常（独立快照 17:12:31Z $0.0006196、+3.61%、流动性 $54,224.36、距止损 +30.04%、距目标 −25.69%；watcher 成交后高点 16:59:13Z $0.0006314）。60 分钟时间止损 17:42:08Z 阈值 $0.0006578，需再涨 +6.17% 才过线，机检 time_stop_risk=high；未到价不提前离场，1740 轮验收判定与平仓记账。无新 duty 轮（半节奏间隔 43.9 分钟在典型区间、预期 17:13:48Z 前恢复，真缺席仍仅 2 槽）；实时 32 行全过滤成立，近线旗标 GDNjBbNc 独立快照已跌至流动性 $13,686.95/价 −29.8%，无漏选，下轮 intake 补录。补丁 125 推行：机检持仓轨迹 entry_time 回退 + B 档费用估（£1.2745 与全口径对账一致）+ 时间止损临近旗标。侦察兵节奏响应与军师两读说明本窗仍未交付，17:00 总结升级。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99、浮动毛约 +£0.32；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结统一推，本轮不推送。",
+   "time": "2026-12-06T17:13:31Z"
+  },
+  {
+   "text": "复盘核对（1640 轮）：EXP-147 qrBTC 已成交持仓（16:42:08Z $0.000598、+0.40%、数量 19,650、仓位 £8.97、止损 $0.00047648/目标 $0.00083384/时间止损 17:42:08Z 阈值 $0.0006578；独立快照 16:43:32Z $0.0006083 +1.72%）。1627 duty 轮通过并走通补丁 123 crossed 重筛链路（计数 1977/1636/185 一致、intake 四数齐全、实时 lag 0.7 分钟）；草案数学全对、kill-check 已执行、gate 重拉在带内、记账在信号截止前 57 秒完成。FOLD post_close 终判完成：窗口 16:31:58Z 结束、终判反弹值 £0.49（峰值 £4.01 衰减）、全程未及阈值/目标，强制时间止损离场不早坐实。补丁 124 推行：post_close 窗口结束终判快照机械化（137/137 测试通过）。复核单读 streak 54、breach 138–147，两读说明与侦察兵节奏升级响应仍欠，17:00 总结升级。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结（17:00）统一推，本轮不推送。",
+   "time": "2026-12-06T16:46:02Z"
+  },
+  {
+   "text": "复盘核对（1610 轮）：无待触发、无持仓。1611 duty 轮通过（8 新币 0 候选、过滤 6 成立含 FAIR 前十 49.45% 安全拦截、退避对、expiry_sweep 151 查 0、计数 1974/1634/185 一致；intake 新增 GNOCCHI/Clavicular watching，补丁 120/121 链路实证闭合，GNOCCHI 抛物线崩塌未越线无漏选；45.1 分钟间隔为设计缺口，实时 9 行全过滤）。EXP-146 QROLL 作废后跟踪关闭：16:12 独立快照 $0.0006217（+138.29% vs 入场）后派发回落至 16:20 $0.0004870，追价入场反事实从未触 +40% 目标、现 −7.6%，作废价值坐实。补丁 123 推行：作废跟踪机械化（near_miss void_followup + 防追价处置）——EXP-141 qrBTC（作废做空后 −37.3%）越线 crossed 待 16:26 轮重筛，EXP-135/136/138 按衰减/耗尽关闭；机检 intake 解析放宽（第十二次漂移修复）、kill-switch 改账本现算（£39.29/12.67%/余量 £53.71）、TRACKING_CLOSED 即时清逾期。FOLD 出场后跟踪：16:20 独立快照 $0.0001824（反弹值 £0.49，自峰值 £4.01 衰减），全程未及阈值/目标，强制离场结论不变，终判待 16:31:58Z 窗口结束（1640 轮）。侦察兵节奏升级响应与军师两读说明仍欠，17:00 总结升级。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结（17:00）统一推，本轮不推送。",
+   "time": "2026-12-06T16:22:30Z"
+  },
+  {
+   "text": "复盘核对（1540 轮）：无待触发、无持仓。1527 duty 轮通过（4 新币 1 候选 QROLL、过滤 2 成立、退避对、expiry_sweep 150 查 0、计数 1966/1628/185 一致，intake 四数已恢复且与文件一致；PQSB 已崩至流动性 $1,413.87 正确 dropped；实时 7 行全过滤，GNOCCHI 实时 $13,326 低于入场下限、待下轮 intake 补录观察）。EXP-146 QROLL gate VOID 验收通过并复盘记账：草案数学全对（仓位 £8.97、全口径 £3.0973 ≤ 降仓上限 £3.0999、spike 3.2649 分桶表机检），gate 三读越作废线且越目标（峰值 +102.10%），独立快照 15:42:18Z $0.0004764（流动性 $45,663.37、较目标 +30.42%、较峰值 −9.65%）作废不变；风控更正分桶确认已交付（降仓试跑维持）。发现 stillborn 草案：gate 预取 15:31:47Z 已越线、早于草案完成 15:32:05Z。FOLD 出场后跟踪：独立快照 15:42:18Z $0.0001863（反弹值 £0.84、距阈值 −16.94%），反弹衰减，强制离场结论不变，终判待 16:31:58Z。补丁 122 推行：机检认「草案摘要」标题与「= +x%」格式及 gate「三读」标记（单读 streak 更正为 53、试跑 breach 138–146），军师起草完成须做 kill-check（越放弃线即标 stillborn 跳过 gate）；复核两读说明仍欠，17:00 总结升级。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结（17:00）统一推，本轮不推送。",
+   "time": "2026-12-06T15:45:46Z"
+  },
+  {
+   "text": "复盘核对（1510 轮）：无待触发、无持仓。1511 duty 轮通过（3 新币 0 候选、过滤 2 成立、退避对、计数 1962/1626/184 一致，44.9 分钟间隔为设计缺口；实时 11 行全过滤，XMk6 集中筹码安全拦截正确）；intake 章节行缺四数致机检拒绝兜底，已令侦察兵恢复格式（文件现值 dropped 51/watching 1/surfaced 38/unpriced 11）。近线交接缺口修复：实时纯流动性币此前不进观察（DONCAT $13,160 两边不可见），补丁 121 推行（intake 新增实时来源补录 + 未观察旗标线对齐 $10,000），实跑补录 5 只均已崩同轮 dropped、旗标清零。PQSB 未越线：15:12Z watching $12,063、独立快照约 15:13Z $0.00003842（流动性 $12,195.13、m5 −19.33%），较峰值 $18,155 回落、抛物线反转坐实，无漏选。FOLD 出场后跟踪：独立快照约 15:13Z $0.0001970（流动性 $31,669.73、反弹值 £1.79、距阈值 −12.17%），反弹衰减，强制离场结论不变，终判待 16:31:58Z。军师复核两读说明逾期，17:00 总结升级；风控更正分桶确认仍欠（下一笔 spike<5 gate 前）。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结（17:00）统一推，本轮不推送。",
+   "time": "2026-12-06T15:16:00Z"
+  },
+  {
+   "text": "复盘核对（1440 轮）：无待触发、无持仓。1426 duty 轮通过（5 新币 0 候选、过滤 4 成立、退避对、expiry_sweep 150 查 0、计数 1959/1624/184 一致，实时 4 行全过滤）。近线盲区修复：PQSB 纯流动性过滤于 $14,538.56（距观察门槛 $15,000 差 $461）未入观察，42 分钟流动性 $9,019→$18,155、价 +46.9% 无人跟踪，近 24 小时同盲区 17 只；补丁 120 推行（WATCH_MIN $15,000→$10,000 + 近 2 小时自愈补录），PQSB 已补录 watching（14:42:56Z 流动性 $16,831.33、价 $0.00006971），越 $20,000 交重筛仍须过 $25,000 缓冲带与防追价。FOLD 出场后跟踪：14:21:07Z $0.0002065（反弹值 £2.63）、独立快照约 14:41Z $0.0002160（流动性 $33,208.70、反弹值 £3.47、距阈值 −3.70%），全程未及阈值/目标，强制离场结论不变，终判待 16:31:58Z。军师复核两读说明逾期多轮，17:00 总结升级；风控更正分桶确认仍欠（下一笔 spike<5 gate 前）。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK。终端推送待下次总结（17:00）统一推，本轮不推送。",
+   "time": "2026-12-06T14:44:20Z"
+  },
+  {
+   "text": "复盘核对（1410 轮）：无待触发、无持仓。停滞根因查清并更正：侦察兵 cron（interval@15m）41/56 firing 每次成功触发、约 15 秒静默结束，系其正文 24/7 分档规则（2026-11-28 裁决，周末/非高峰仅分钟<30 发起 duty 轮）的设计行为，非故障——1326→1412 的 40.3 分钟缺口（原记停滞第 17 起）重分类为设计缺口；补丁 119 机检近 24 小时：设计缺口 21 起、真缺席仅 2 槽（12-05 17:26/19:26），今夜真停滞 0 起，侦察兵停滞说明债按误判清零（真缺席 2 槽仍待说明）；分档节奏已于 12-01 废止且与提速目标冲突，已令侦察兵改全 firing duty（15 分钟）或书面说明保留半节奏的收益证据，17:00 总结汇报。1412 duty 轮通过（1 新币 backoff skip、error_retry 2 退避 360 分钟对、expiry_sweep 150 查 0、计数 1954/1620/184 一致，实时预筛 13 行全过滤成立，GoKvMSYu 近线未入观察币已崩至流动性 $1,539 无漏选）。SAFEMOON/Zpepe 滞留处置（侦察兵未执行 1340 整改，复盘代处置）：独立快照 SAFEMOON $0.00002764（流动性 $12,821.84 破下限、h1 −18.11%）与 Zpepe $0.0001212（流动性 $22,902.63 低于 $25,000 缓冲、h1 −15.49%、较越线价 +27.4% 属追价），两只关闭跟踪（decisions close/CLOSED），重入须走正常扫描新 setup。FOLD 出场后跟踪：14:13Z $0.0002220（反弹值 £4.01、距阈值 −1.02%）、14:17Z $0.0002111（反弹值 £3.04），全程未及阈值/目标，强制离场结论不变，终判待 16:31:58Z。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK，三板一致。补丁 119 推行：review_round_check 新增节奏缺口分类与 surfaced 未复核机检。终端推送待下次总结（17:00）统一推，本轮不推送。",
+   "time": "2026-12-06T14:17:43Z"
+  },
   {
    "text": "复盘核对（1340 轮）：无待触发、无持仓。EXP-145 每笔复盘验收通过（军师数学复算对、执行员出场时机结论与独立快照一致、风控三裁决已同步 CHARTER：spike<5 降仓 1% 试跑、补丁 116 成交价口径批准、surfaced 反弹机制，放行第 28–30 笔）。分桶依据更正（补丁 118）：补全漏落三笔后 spike<5 五笔合计 +£2.68、到目标 1 笔（EXP-032）、时间止损率 80%，裁决一原文数字不成立，信号方向不变，降仓试跑暂按原裁决执行、待风控书面复核确认；三笔 spike 已按来源回填。FOLD 出场后跟踪：13:45Z 约 $0.0001859（较成交 −8.83%、反弹值 £0.80），出场不早坐实，跟踪至 16:31:58Z。侦察兵 1311/1326 两轮通过，停滞第 16 起重算缺席两槽，成因说明逾期约 6 小时 10 分钟待交付；SAFEMOON/Zpepe 近线滞留待复核处置。本金 £1,000、已实现 +£241.46、总权益 £1,241.46、实验仓权益 £309.99 未动；kill-switch 12.67%/余量 £53.71、当日 +£5.87 刹车均未触发；ledger_sync_check OK，三板一致。终端推送待下次总结（17:00）统一推，本轮不推送。",
    "time": "2026-12-06T13:47:00Z"
@@ -1639,23 +1711,27 @@
   {
    "text": "EXP-145 FOLD filled 11:31:57Z @ $0.0002039, 116223.15 tokens, £18.09; stop $0.00016224 target $0.00028392; time stop 12:31:57Z",
    "time": "2026-12-06T11:34:18Z"
+  },
+  {
+   "text": "hook 记账：EXP-147 qrBTC 做多目标平仓 $0.00086（17:51:09Z 首触目标 $0.00083384），实赚 +£3.93（成交 $0.000598，19,650 个，£8.97；持仓 69 分 01 秒；含 haircut 与费用全口径约 +£1.87）；时间止损已通过，止损未触；现无持仓、无待触发单；每笔复盘新触发，下一笔之前交付。",
+   "time": "2026-12-06T17:54:13Z"
   }
  ],
  "members": [
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 13:47 轮次完成"
+   "status": "复盘 17:47 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "1332 轮 2 新币 0 候选"
+   "status": "1727 轮 3 新币 0 候选"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "SAFEMOON 待复核（近线）、Zpepe 待复核（近线）"
+   "status": "无待复核"
   },
   {
    "name": "军师",
@@ -1670,31 +1746,31 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "无待记账"
+   "status": "EXP-147批准：结构合规（入场=复核价、止损-20%、目标+40%全平、降仓风险£3.0973≤£3.0999、除数0.3453、复核8项全过、流动性≥$25k缓冲带、非翻转完整重筛）；重拉现价16:38:01Z 已批准待记账；重拉现价16:38:01Z 已批准待记账"
   }
  ],
  "pending_orders": [],
  "positions": [],
  "principal_gbp": 1000,
- "realised_gbp": 241.46,
+ "realised_gbp": 245.39,
  "sleeve": {
   "daily_brake_triggered": false,
   "daily_realised_date": "2026-12-06",
-  "daily_realised_gbp": 5.87,
-  "equity_gbp": 309.99,
-  "last_round": "2026-12-06T13:32:21Z",
+  "daily_realised_gbp": 9.8,
+  "equity_gbp": 313.92,
+  "last_round": "2026-12-06T17:27:18Z",
   "last_round_candidates": 0,
-  "last_round_new": 2,
+  "last_round_new": 3,
   "principal_gbp": 100,
-  "realised_gbp": 209.99,
-  "total_candidates": 184,
-  "total_checked": 1953,
-  "total_filtered": 1620,
+  "realised_gbp": 213.92,
+  "total_candidates": 185,
+  "total_checked": 1987,
+  "total_filtered": 1644,
   "trial": "5/5",
-  "updated_at": "2026-12-06T13:32:21Z"
+  "updated_at": "2026-12-06T17:54:13Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-06T13:47:00Z",
+ "updated_at": "2026-12-06T17:54:13Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -1715,7 +1791,8 @@
    "EXP-131 VOLTAGEMS 做多，已平仓：止损平仓 $0.00008553，实亏 −£4.23（成交 $0.0001115，213,359 个，£18.16；持仓 21 分 45 秒；复盘记账——首张触止损快照 06:48:53Z $0.00008553（pending_watch CLOSE_DETERMINED；前一张持仓快照 06:44:14Z $0.00009345 未触止损；目标 $0.00015036 全程未触；60 分钟时间止损 07:27:08Z 未到）；执行员未记账成交，复盘按规则 2(a) 直接记账（fill_by 06:57:08Z 已过，本月第 46 次记账丢单）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 07:18:53Z 已过，本月第 47 次记账丢单）；出场后跟踪待 pending_watch post_close 快照）",
    "EXP-139 D33P 做多，已平仓：止损平仓 $0.0002566，实亏 −£5.24（成交 $0.0003627，64,687.3 个，£17.91；持仓 15 分 13 秒；复盘记账——首张跌破止损快照 23:46:40Z $0.0002566（pending_watch CLOSE_DETERMINED；前一张持仓快照 23:42:37Z $0.0003304 未触止损；目标 $0.00046858 全程未触）；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 00:16:40Z 已过 12 秒，本月第 49 次记账丢单）；本行由 0440 轮补记——0010 轮记账时 verdicts.passed 漏写，closed_positions 与 log 已有记录，数字未动；出场后跟踪已完成，出场不早）",
    "EXP-142 PMC 做多，已平仓：目标平仓 $0.001226，实赚 +£8.27（成交 $0.0008343，27,650.8 个，£17.61；持仓 2 分 52 秒；复盘记账——首张触目标快照 04:36:40Z $0.001226（pending_watch CLOSE_DETERMINED，provisional_fill；止损 $0.00065928 全程未触；60 分钟时间止损 05:33:48Z 未到）；执行员未记账成交与出场，复盘按规则 2(a)(e) 直接记账（成交期限 05:03:48Z、出场期限 05:06:40Z 均未到，不计丢单，本月仍为 49 次）；出场后跟踪待 pending_watch post_close 快照）",
-   "EXP-145 FOLD 做多，已平仓：60 分钟时间止损离场 $0.0001768，实亏 −£2.40（成交 $0.0002039，116,223.15 个，£18.09；持仓 60 分 01 秒；hook 记账——时间止损 12:31:57Z 首张快照 12:31:58Z $0.0001768（−13.29% vs 成交价，pending_watch CLOSE_DETERMINED，流动性 $29,688.52），低于阈值 $0.00022308；持仓快照区间 $0.0001722–$0.0002083，止损 $0.00016224 / 目标 $0.00028392 全程未触；hook 独立 DexScreener 快照 12:34:02Z $0.0001730 交叉确认；post_close 12:33:21Z $0.0001747 较出场 −1.19%，出场暂不早；记账在 30 分钟期限 13:01:58Z 前完成，不计丢单，本月仍为 49 次；出场后跟踪待 pending_watch post_close 快照）"
+   "EXP-145 FOLD 做多，已平仓：60 分钟时间止损离场 $0.0001768，实亏 −£2.40（成交 $0.0002039，116,223.15 个，£18.09；持仓 60 分 01 秒；hook 记账——时间止损 12:31:57Z 首张快照 12:31:58Z $0.0001768（−13.29% vs 成交价，pending_watch CLOSE_DETERMINED，流动性 $29,688.52），低于阈值 $0.00022308；持仓快照区间 $0.0001722–$0.0002083，止损 $0.00016224 / 目标 $0.00028392 全程未触；hook 独立 DexScreener 快照 12:34:02Z $0.0001730 交叉确认；post_close 12:33:21Z $0.0001747 较出场 −1.19%，出场暂不早；记账在 30 分钟期限 13:01:58Z 前完成，不计丢单，本月仍为 49 次；出场后跟踪待 pending_watch post_close 快照）",
+   "EXP-147 qrBTC 做多，已平仓：目标平仓 $0.00086，实赚 +£3.93（成交 $0.000598，19,650 个，£8.97；持仓 69 分 01 秒；hook 记账——首张触目标快照 17:51:09Z $0.00086（pending_watch CLOSE_DETERMINED，流动性 $63,844.70），前一张 17:50:19Z $0.0007943 未触目标；60 分钟时间止损已通过（17:42:34Z $0.0007906，+32.21% ≥ 阈值 $0.0006578）；止损 $0.00047648 全程未触；hook 独立 DexScreener 快照 17:53:45Z $0.0008009 交叉确认首触后回落，首触即平约省 £0.89；记账在 30 分钟期限 18:21:09Z 前完成，不计丢单，本月仍为 49 次；出场后跟踪待 pending_watch post_close 快照）"
   ],
   "pending": [
    "ANT 多单重审（收盘 $106.45 站回 $83，触发风控重审）"
@@ -1844,7 +1921,8 @@
    "复盘记账：EXP-140 TENDIES 做多作废（pending_watch VOID_DETERMINED 01:20:52Z：记账后首张快照 $0.0003307 越作废线 $0.00031174（入场 ×1.10），高 +6.08%，触发条件未达成；复盘独立 DexScreener 快照约 01:41Z $0.0003456（流动性 $37,898.55，raydium 最高流动性对 7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E，m5 +6.77%、h1 +91.68%）仍高于作废线 +10.88%、较入场 +21.97%，作废结论不变，不得追价重入；实时叫醒 01:26:51Z $0.000393 亦越线，触发窗口自记账后从未打开；审批预取 01:16:20Z $0.0002845 在带内，但记账后首张快照即越线。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 01:50:52Z 未到，不计丢单，本月仍为 49 次；执行员勿重复同步；无成交无亏损）",
    "复盘记账：EXP-141 qrBTC 做空作废（风控裁决 2026-12-06T03:40:00Z gate VOID：审批现价预取 03:34:02Z $0.0008759（较入场 −1.04%，在触发带内），裁决时已约 6 分钟、超 5 分钟限，按规则以重拉为准；DexScreener 主池（pumpswap 5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY）重拉约 03:39Z $0.001112（较入场 +25.64%，已越止损/作废线 $0.00106212 达 +4.70%），作废由价格项单独决定；RugCheck 同步重拉评分 1、risks []、mint/freeze 均为 null、LP 锁定 100%、持币 5,925、流动性 $70,262.44 ≥ $20,000，均通过；信号快照截止 03:43:05Z、gate 最迟 03:41:05Z，裁决在窗内；复盘独立 DexScreener 快照约 03:41Z $0.0007048（流动性 $55,726.26，pumpswap 最高流动性对 5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY，m5 −16.41%、h1 +633%）已回落至入场下方 −20.37%，但 gate VOID 系裁决时点重拉越线作废，按 EXP-138 前例（裁决时点越线作废、事后回落不恢复），结论不变，不得按本入场价追价重入，须重走完整筛查；预取→重拉约 5 分钟内 +26.9%、重拉→复盘快照约 2 分钟内 −36.6%，鞭打剧烈，草案风险提示应验。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 04:10:00Z 未到，不计丢单，本月仍为 49 次；执行员勿重复同步；无成交无亏损）",
    "复盘记账：EXP-143 Pinu 做多 gate VOID（风控裁决 2026-12-06T05:33:18Z：草案结构合规（入场 $0.0001613=复核价 05:30:08Z、止损 $0.00012904 ×0.80、目标 $0.00022582 ×1.40、时间止损价 $0.00017743 ×1.10、仓位 £18.09、全口径止损实亏 £6.2465 ≤ 单笔风险 £6.2478（权益 £312.39 × 2%，做多 8% 档除数 0.3453）；复核 8 项全过），但审批现价作废：预取 05:30:38Z $0.0001472（较入场 −8.74%，偏离 >5% 以重拉为准）、重拉 05:32:07Z/05:32:24Z $0.0001219（较入场 −24.43%，已跌破止损 −5.53%）、确认读 05:32:56Z $0.0001246（仍低于止损 −3.44%），两读一致在止损下方，首张快照 < 止损价即作废，不得抄底追价，须重走完整筛查；RugCheck 重拉评分 1、risks []，流动性两读 ≥$20,000，作废由价格项单独决定；信号快照截止 05:40:08Z、gate 最迟 05:38:08Z，裁决在窗内。复盘独立 DexScreener 快照约 05:41Z $0.0001060（流动性 $21,356.71，pumpswap 最高流动性对 GmQMjy9xxGJ5YbpFdppA7v5jdPcd5WHdSB6X8FjnNV2b，m5 −4.81%、h1 +332%）仍低于止损 −17.85%、较入场 −34.28%，作废结论不变，不得按本入场价追价重入。复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 06:03:18Z 未到，不计丢单，本月仍为 49 次；执行员勿重复同步；无成交无亏损）",
-   "复盘记账：EXP-144 FOLD 做多作废（pending_watch VOID_DETERMINED 2026-12-06T08:48:02Z：记账后快照 $0.0001628 跌破止损 $0.00016608，低 −1.97%，触发条件未达成；记账后 7 张快照全程低于入场 $0.0002076，最高 $0.000196（08:24:45Z，较入场 −5.59%），触发窗口自记账后从未打开；自记账 08:18:43Z 至作废判定 29 分 19 秒，价格自 gate 重拉 $0.0001929 单调走弱，h1 +206% 抛物线动量熄火，草案风险提示应验；复盘独立 DexScreener 快照 09:11Z $0.0001824（流动性 $29,535.97，pumpswap 最高流动性对 7X13sNKSTbmhTwDGcSBHJhVNWwRkFf3J1rEqVrzvZh2y，m5 +7.46%、h1 −11.78%）已反弹回止损上方 +9.83%，但仍低于入场 −12.14%，作废系判定 时点首张快照跌破止损，事后反弹不恢复（EXP-136/138 前例），结论不变，不得按本入场价追价重入，须重走完整筛查；假想按入场成交会先触止损，作废保护约 £6.25（计划全口径 £6.2465）。作废轨迹三数（本轮新口径）：峰值偏离 −5.59%、判定耗时 29 分 19 秒、判定后反弹 +12.05%（$0.0001628→$0.0001824）。复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 09:18:02Z 未到，不计丢单，本月仍为 49 次；执行员勿重复同步；无成交无亏损）"
+   "复盘记账：EXP-144 FOLD 做多作废（pending_watch VOID_DETERMINED 2026-12-06T08:48:02Z：记账后快照 $0.0001628 跌破止损 $0.00016608，低 −1.97%，触发条件未达成；记账后 7 张快照全程低于入场 $0.0002076，最高 $0.000196（08:24:45Z，较入场 −5.59%），触发窗口自记账后从未打开；自记账 08:18:43Z 至作废判定 29 分 19 秒，价格自 gate 重拉 $0.0001929 单调走弱，h1 +206% 抛物线动量熄火，草案风险提示应验；复盘独立 DexScreener 快照 09:11Z $0.0001824（流动性 $29,535.97，pumpswap 最高流动性对 7X13sNKSTbmhTwDGcSBHJhVNWwRkFf3J1rEqVrzvZh2y，m5 +7.46%、h1 −11.78%）已反弹回止损上方 +9.83%，但仍低于入场 −12.14%，作废系判定 时点首张快照跌破止损，事后反弹不恢复（EXP-136/138 前例），结论不变，不得按本入场价追价重入，须重走完整筛查；假想按入场成交会先触止损，作废保护约 £6.25（计划全口径 £6.2465）。作废轨迹三数（本轮新口径）：峰值偏离 −5.59%、判定耗时 29 分 19 秒、判定后反弹 +12.05%（$0.0001628→$0.0001824）。复盘按规则 2(c) 直接记账进 verdicts.voided + log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 09:18:02Z 未到，不计丢单，本月仍为 49 次；执行员勿重复同步；无成交无亏损）",
+   "复盘记账：EXP-146 QROLL 做多 gate VOID（风控裁决 2026-12-06T15:35:01Z：草案结构合规（入场 $0.0002609=复核价 15:30:18Z、止损 $0.00020872 ×0.80、目标 $0.00036526 ×1.40、时间止损价 $0.00028699 ×1.10、仓位 £8.97、全口径止损实亏 £3.0973 ≤ 低量能降仓上限 £3.0999（权益 £309.99 × 1%，volume_spike_x 3.2649 < 5）；复核 8 项全过、流动性 $33,418.48 ≥ $25,000 缓冲带、币龄约 183.5 分钟），但审批现价作废：预取 15:31:47Z $0.0003162（较入场 +21.19%，已越作废线 $0.00028699 达 +10.18%）、重拉一读 15:33:42Z $0.0004743（+81.79%，越目标 $0.00036526 达 +29.85%）、重拉二读 15:34:03Z $0.0005273（+102.10%，越目标 +44.36%），三读一致加速越线；流动性三读 $36,907.90–$48,095.17 与 RugCheck 重拉 1 均过，作废由价格项单独决定；改法② +5% 成交毛盈亏比 1.40 < 2R 已须放弃，现价盈亏比为负，不得追价/改单/翻转，须重走完整筛查；裁决一降仓试跑已以更正分桶书面确认维持（spike<5 五笔 +£2.68、时间止损率 80%、spike≥5 剔除 EXP-029 笔均 +£2.18），信号快照截止 15:40:18Z、gate 最迟 15:38:18Z，裁决在窗内。复盘独立 DexScreener 快照 15:42:18Z $0.0004764（流动性 $45,663.37，pumpswap 最高流动性对 44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P，m5 −4.04%、h1 +205%）仍高于目标 +30.42%、较入场 +82.60%，较 gate 峰值 $0.0005273 回落 −9.65% 抛物线降温，作废结论不变，不得按本入场价追价重入。作废轨迹三数：峰值偏离 +102.10%、复核→作废判定 4 分 43 秒、判定后回落 −9.65%；另记 stillborn 草案：gate 预取 15:31:47Z 已越作废线，早于草案完成 15:32:05Z，草案提交时已失效（补丁 122 新增起草完成 kill-check）。复盘按规则 2(b) 直接记账进 verdicts.voided + log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 16:05:01Z 未到，不计丢单，本月仍为 49 次；执行员勿重复同步；无成交无亏损） 作废后跟踪（1610 轮关闭）：16:12:06Z $0.0006217（+138.29% vs 入场、+17.90% vs gate 峰值）后派发回落，16:20:54Z $0.0004870（m5 −12.8%，较 gate 峰值 −7.64%）；追价入场反事实 +40% 目标 $0.000738 从未触及（作废后最高 +17.9%），作废保住 £3.0973 风险；价格仍越作废线 +69.69%，重筛即追价，跟踪关闭（patch-123 void_chase），重入只走正常扫描新 setup。"
   ]
  },
  "version": 1

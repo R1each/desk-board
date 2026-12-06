@@ -656,6 +656,39 @@
    "time_stop_price": 0.00011814,
    "time_stop_threshold": 0.00011814,
    "unit": "tokens"
+  },
+  {
+   "booked_at": "2026-12-05T23:45:30Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.0003627,
+   "entry_time": "2026-12-05T23:31:27Z",
+   "entry_volume_spike_x": 24.0,
+   "exp_id": "EXP-139",
+   "fee_model": "B",
+   "fill_note": "filled at first post-booking trigger snapshot 23:31:27Z $0.0003627 (+8.37% vs planned entry $0.0003347; below void line $0.00036817; above stop $0.00026776; pending_watch TRIGGER_DETERMINED 23:31:27Z, decisions.jsonl; review-booked per rule 2(a); corroborated by position snapshot 23:32:29Z $0.000285 and review independent DexScreener snapshots ~23:41Z $0.0003347 / ~23:42Z $0.0003304, both in band, above stop)",
+   "max_hold_until": "2026-12-06T03:31:27Z",
+   "mint": "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump",
+   "name": "D33P",
+   "pair": "DgtF9gaDsPa4PWwyn29fqrCAHrDDLfXNuBjoRSEs4mVs",
+   "planned_entry": 0.0003347,
+   "position_gbp": 17.91,
+   "qty": 64687.3,
+   "size": 64687.3,
+   "stop": 0.00026776,
+   "strategy": "experiment",
+   "symbol": "D33P",
+   "target": 0.00046858,
+   "time_stop_at": "2026-12-06T00:31:27Z",
+   "time_stop_threshold": 0.00036817,
+   "unit": "tokens",
+   "booked_close_at": "2026-12-06T00:16:52Z",
+   "exit_price": 0.0002566,
+   "exit_reason": "stop-loss hit — first position snapshot 2026-12-05T23:46:40Z $0.0002566 crossed stop $0.00026776 (pending_watch CLOSE_DETERMINED); target $0.00046858 untouched; hold 15m13s; exit $0.00001116 below stop (slippage £0.55 vs fill-price full-bore £4.6881, still ≤ planned £6.1843)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-05T23:46:40Z $0.0002566; prior position snapshot 23:42:37Z $0.0003304 above stop; post_close 23:47:29Z $0.0002507 and 00:02:53Z $0.0001159; review independent DexScreener snapshot ~00:14Z $0.00009706 (liq $19,535.91, pumpswap highest-liquidity pair, m5 +1.05%, h1 -72.68%) — first-touch close saved ~£7.88 vs current price",
+   "exit_time": "2026-12-05T23:46:40Z",
+   "realised_gbp": -5.24,
+   "post_close_note": "price kept collapsing after exit: 23:47:29Z $0.0002507 (-2.30% vs exit), 00:02:53Z $0.0001159 (-54.83% vs exit), ~00:14Z $0.00009706 (-62.18% vs exit); exit was not too early — first-touch stop saved ~£7.88; per-trade review due (strategist/executor/risk)"
   }
  ],
  "equity_history": [
@@ -693,7 +726,7 @@
   },
   {
    "date": "2026-12-05",
-   "equity_gbp": 1240.83
+   "equity_gbp": 1235.59
   }
  ],
  "floating_gbp": 0,
@@ -1457,18 +1490,22 @@
   {
    "time": "2026-12-05T19:50:56Z",
    "text": "复盘记账：EXP-136 P=syop 做多 gate VOID（风控裁决 2026-12-05T19:31:04Z：审批现价预取 19:22:11Z $0.0001648（较入场 +19.51%，已越作废线 $0.00015169），裁决时已超 5 分钟限，按规则以重拉为准；重拉一读约 19:28:44Z $0.0001546（较入场 +12.10%，越作废线 +1.92%）、二读 19:31:04Z $0.0001697（较入场 +23.06%，越作废线 +11.88%），两读均越作废线，不得追价；RugCheck 同步重拉评分 1、risks []，流动性重拉 $24,126.07/$25,321.50 ≥ $20,000，均通过，作废由价格项单独决定；信号快照截止 19:30:02Z 已过，须重走完整筛查。复盘独立 DexScreener 快照约 19:47Z $0.0001336（流动性 $22,382.82，pumpswap 最高流动性对 BKwCE4Ec31yZyEPw9h8y4MWQgnhPWMXPp5ZvTfRnbfDH，m5 −17.13%、h1 +31.91%）已回落至入场 $0.0001379 下方 −3.12%、低于作废线 $0.00015169；但 gate VOID 系裁决时点两读越线作废，结论不变，不得按本入场价追价重入，须重走完整筛查。复盘按规则 2(b) 直接记账进 verdicts.voided（110 → 111 条）+ log + LEDGER + decisions.jsonl void 行；执行员 30 分钟期限 20:01:04Z 未到，不计丢单，本月仍为 48 次；执行员勿重复同步；无成交无亏损）"
+  },
+  {
+   "time": "2026-12-06T00:16:52Z",
+   "text": "复盘记账：EXP-139 D33P 做多止损平仓 $0.0002566（−29.25% vs 成交价 $0.0003627，实亏 −£5.24），23:46:40Z 首张触止损快照（pending_watch CLOSE_DETERMINED；前一张持仓快照 23:42:37Z $0.0003304 未触止损；目标 $0.00046858 全程未触；持仓 15 分 13 秒）；出场价较止损低 $0.00001116（−4.17%），滑点 £0.55，实亏仍 ≤ 计划 £6.1843；出场后价格继续崩盘（post_close 23:47:29Z $0.0002507、00:02:53Z $0.0001159；复盘独立快照约 00:14Z $0.00009706，h1 −72.68%），首触即平正确，约省 £7.88；执行员未记账出场，复盘按规则 2(e) 直接记账（30 分钟期限 00:16:40Z 已过 12 秒，本月第 49 次记账丢单；执行员勿重复同步）；伦敦 2026-12-05 当日累计 −£9.47，已触发当日刹车 −£7.50（超 £1.97）——暂停当日实验仓新开单，次日（12-06）恢复；总权益 £1,235.59（已实现 £235.59），实验仓权益 £304.12（已实现 £204.12）；kill-switch 累计亏 £36.89（权益 12.13%，30% 线 £91.24 未触发，余量 £54.35）"
   }
  ],
  "members": [
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 23:21 轮次完成"
+   "status": "复盘 00:43 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "2329 轮 1 新币 0 候选"
+   "status": "0028 轮 1 新币 0 候选"
   },
   {
    "name": "看图员",
@@ -1488,57 +1525,32 @@
   {
    "name": "执行员",
    "role": "记账",
-   "status": "1 单待触发"
+   "status": "无待记账"
   }
  ],
  "pending_orders": [],
- "positions": [
-  {
-   "booked_at": "2026-12-05T23:45:30Z",
-   "dex": "pumpswap",
-   "direction": "long",
-   "entry": 0.0003627,
-   "entry_time": "2026-12-05T23:31:27Z",
-   "entry_volume_spike_x": 24.0,
-   "exp_id": "EXP-139",
-   "fee_model": "B",
-   "fill_note": "filled at first post-booking trigger snapshot 23:31:27Z $0.0003627 (+8.37% vs planned entry $0.0003347; below void line $0.00036817; above stop $0.00026776; pending_watch TRIGGER_DETERMINED 23:31:27Z, decisions.jsonl; review-booked per rule 2(a); corroborated by position snapshot 23:32:29Z $0.000285 and review independent DexScreener snapshots ~23:41Z $0.0003347 / ~23:42Z $0.0003304, both in band, above stop)",
-   "max_hold_until": "2026-12-06T03:31:27Z",
-   "mint": "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump",
-   "name": "D33P",
-   "pair": "DgtF9gaDsPa4PWwyn29fqrCAHrDDLfXNuBjoRSEs4mVs",
-   "planned_entry": 0.0003347,
-   "position_gbp": 17.91,
-   "qty": 64687.3,
-   "size": 64687.3,
-   "stop": 0.00026776,
-   "strategy": "experiment",
-   "symbol": "D33P",
-   "target": 0.00046858,
-   "time_stop_at": "2026-12-06T00:31:27Z",
-   "time_stop_threshold": 0.00036817,
-   "unit": "tokens"
-  }
- ],
+ "positions": [],
  "principal_gbp": 1000,
- "realised_gbp": 240.83,
+ "realised_gbp": 235.59,
  "sleeve": {
   "daily_realised_date": "2026-12-05",
-  "daily_realised_gbp": -4.23,
-  "equity_gbp": 309.36,
-  "last_round": "2026-12-05T23:29:33Z",
+  "daily_realised_gbp": -9.47,
+  "equity_gbp": 304.12,
+  "last_round": "2026-12-06T00:28:22Z",
   "last_round_candidates": 0,
   "last_round_new": 1,
   "principal_gbp": 100,
-  "realised_gbp": 209.36,
-  "total_candidates": 179,
-  "total_checked": 1861,
-  "total_filtered": 1548,
+  "realised_gbp": 204.12,
+  "total_candidates": 180,
+  "total_checked": 1870,
+  "total_filtered": 1556,
   "trial": "5/5",
-  "updated_at": "2026-12-05T23:29:33Z"
+  "updated_at": "2026-12-06T00:28:22Z",
+  "daily_brake_triggered": true,
+  "daily_brake_triggered_at": "2026-12-05T23:46:40Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-05T23:45:30Z",
+ "updated_at": "2026-12-06T00:28:22Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",

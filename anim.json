@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-09 18:00:01",
+ "asof": "2026-12-09 18:00:47",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 7 DRY / 0 LIVE · 策略持仓 0",
  "paper": true,
@@ -17,7 +17,7 @@
    "src": "data/backtest_event_20261209.md",
    "src_short": "backtest_event_20261209.md",
    "ts": "2026-12-09 17:55",
-   "age_label": "4分钟前",
+   "age_label": "5分钟前",
    "detail": "事件类机会评估 — 回测结果；最近写入 data/backtest_event_20261209.md 17:55"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261209.md",
    "src_short": "状态_20261209.md",
    "ts": "2026-12-09 17:45",
-   "age_label": "14分钟前",
+   "age_label": "15分钟前",
    "detail": "17:50 保活复核 + opt_ibs：心跳 12:00–17:44 只有 13:01→13:04 一段 3 分钟断档（开盘前），14:00 后连续。保活有效。「盘中连续保活」的运行记录显示被中断，但心跳没断，以心跳为准，继续观察。"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:59"
+   "state_mtime": "18:00"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:00"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:00"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:00"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "17:59"
+   "state_mtime": "18:00"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,8 +123,8 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-09 17:59:01",
-  "age_sec": 60,
+  "last": "2026-12-09 18:00:01",
+  "age_sec": 46,
   "ok": true,
   "gaps_today": 20,
   "gaps": [

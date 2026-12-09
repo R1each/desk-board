@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-09 22:45:01",
+ "asof": "2026-12-09 23:14:19",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 0",
  "paper": true,
@@ -17,18 +17,18 @@
    "src": "research-work/tests/mock_test_pilots.py",
    "src_short": "mock_test_pilots.py",
    "ts": "2026-12-09 22:34",
-   "age_label": "10分钟前",
+   "age_label": "39分钟前",
    "detail": "补充说明：ovn_pilot v2 分配修正；最近写入 research-work/tests/mock_test_pilots.py 22:34"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-09 22:34：审核裁定：ovn_pilot v2（候选按 |chg_bp| 从大到小分配名义）",
-   "src": "rulings/ovn_alloc_v2-review.md",
-   "src_short": "ovn_alloc_v2-review.md",
-   "ts": "2026-12-09 22:34",
-   "age_label": "10分钟前",
-   "detail": "最近裁定 12-09 22:34：审核裁定：ovn_pilot v2（候选按 |chg_bp| 从大到小分配名义）"
+   "status": "最近裁定 12-09 22:51：审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）",
+   "src": "rulings/abort-cid-review.md",
+   "src_short": "abort-cid-review.md",
+   "ts": "2026-12-09 22:51",
+   "age_label": "22分钟前",
+   "detail": "最近裁定 12-09 22:51：审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "22:30 GO_LIVE 打开 + 保活调整：22:23 Nova 转 Ryan「改！0笔成交 要他们干嘛？」，建了 8 个 GO_LIVE（crypto、alt、ibs、flatten、noise_qqq、opt_ibs、ovn_down、ovn_up）。我不删…",
    "src": "status/状态_20261209.md",
    "src_short": "状态_20261209.md",
-   "ts": "2026-12-09 22:34",
-   "age_label": "10分钟前",
+   "ts": "2026-12-09 22:53",
+   "age_label": "20分钟前",
    "detail": "22:30 GO_LIVE 打开 + 保活调整：22:23 Nova 转 Ryan「改！0笔成交 要他们干嘛？」，建了 8 个 GO_LIVE（crypto、alt、ibs、flatten、noise_qqq、opt_ibs、ovn_down、ovn_up）。我不删…"
   }
  ],
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:44"
+   "state_mtime": "22:54"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:44"
+   "state_mtime": "22:54"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,16 +123,11 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-09 22:45:01",
+  "last": "2026-12-09 23:14:19",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 22,
+  "gaps_today": 23,
   "gaps": [
-   {
-    "from": "08:32",
-    "to": "08:50",
-    "min": 18.3
-   },
    {
     "from": "08:57",
     "to": "09:11",
@@ -157,12 +152,17 @@
     "from": "19:58",
     "to": "20:05",
     "min": 7.8
+   },
+   {
+    "from": "22:54",
+    "to": "23:14",
+    "min": 20.3
    }
   ],
   "last_gap": {
-   "from": "19:58",
-   "to": "20:05",
-   "min": 7.8
+   "from": "22:54",
+   "to": "23:14",
+   "min": 20.3
   },
   "longest_min": 41.4
  },
@@ -546,7 +546,17 @@
    "txt": "ovn_pilot_v2_alloc_20261209_c1.md：补充说明：ovn_pilot v2 分配修正（审核员 C1）",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-09 22:51",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 37
+ "n_today": 38
 }

@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-09 19:45:01",
+ "asof": "2026-12-09 20:15:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 7 DRY / 0 LIVE · 策略持仓 0",
  "paper": true,
@@ -27,7 +27,7 @@
    "src": "rulings/refactor-20261209-review.md",
    "src_short": "refactor-20261209-review.md",
    "ts": "2026-12-09 18:47",
-   "age_label": "57分钟前",
+   "age_label": "1小时前",
    "detail": "最近裁定 12-09 18:47：裁定：交易平台重构替换方案 + CX05 + CX06（审核员，2026-12-09 18:15 伦敦）"
   },
   {
@@ -50,7 +50,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "19:44"
+   "state_mtime": "20:14"
   },
   {
    "id": "crypto_tsmom",
@@ -60,7 +60,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "18:21"
+   "state_mtime": "20:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -70,7 +70,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "19:44"
+   "state_mtime": "20:14"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "19:44"
+   "state_mtime": "20:14"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "19:44"
+   "state_mtime": "20:14"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "19:44"
+   "state_mtime": "20:14"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "18:22"
+   "state_mtime": "20:05"
   }
  ],
  "totals": {
@@ -123,16 +123,11 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-09 19:45:01",
+  "last": "2026-12-09 20:15:01",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 21,
+  "gaps_today": 22,
   "gaps": [
-   {
-    "from": "08:11",
-    "to": "08:30",
-    "min": 19.4
-   },
    {
     "from": "08:32",
     "to": "08:50",
@@ -157,12 +152,17 @@
     "from": "18:57",
     "to": "19:06",
     "min": 9.4
+   },
+   {
+    "from": "19:58",
+    "to": "20:05",
+    "min": 7.8
    }
   ],
   "last_gap": {
-   "from": "18:57",
-   "to": "19:06",
-   "min": 9.4
+   "from": "19:58",
+   "to": "20:05",
+   "min": 7.8
   },
   "longest_min": 41.4
  },

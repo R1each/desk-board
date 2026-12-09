@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-09 19:30:01",
+ "asof": "2026-12-09 19:45:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 7 DRY / 0 LIVE · 策略持仓 0",
  "paper": true,
@@ -27,7 +27,7 @@
    "src": "rulings/refactor-20261209-review.md",
    "src_short": "refactor-20261209-review.md",
    "ts": "2026-12-09 18:47",
-   "age_label": "42分钟前",
+   "age_label": "57分钟前",
    "detail": "最近裁定 12-09 18:47：裁定：交易平台重构替换方案 + CX05 + CX06（审核员，2026-12-09 18:15 伦敦）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261209.md",
    "src_short": "状态_20261209.md",
    "ts": "2026-12-09 18:41",
-   "age_label": "48分钟前",
+   "age_label": "1小时前",
    "detail": "18:21 异常：线上 code/ 是未过审的 v1.9：18:11–18:12 有 7 个文件被改，sha 和 HANDOFF（最新 v1.8）不符，只有 flatten_1555 和 weekly_review 一致。common.py 实算 9dcc854d，裁定写的是…"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "19:29"
+   "state_mtime": "19:44"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "19:29"
+   "state_mtime": "19:44"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "19:29"
+   "state_mtime": "19:44"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "19:29"
+   "state_mtime": "19:44"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": false,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "19:29"
+   "state_mtime": "19:44"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-09 19:30:01",
+  "last": "2026-12-09 19:45:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 21,

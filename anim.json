@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-10 02:07:01",
+ "asof": "2026-12-10 03:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 0",
  "paper": true,
@@ -27,7 +27,7 @@
    "src": "rulings/abort-cid-review.md",
    "src_short": "abort-cid-review.md",
    "ts": "2026-12-09 22:51",
-   "age_label": "3小时前",
+   "age_label": "4小时前",
    "detail": "最近裁定 12-09 22:51：审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）"
   },
   {
@@ -36,8 +36,8 @@
    "status": "00:16 Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。",
    "src": "status/状态_20261210.md",
    "src_short": "状态_20261210.md",
-   "ts": "2026-12-10 02:00",
-   "age_label": "6分钟前",
+   "ts": "2026-12-10 03:01",
+   "age_label": "5分钟前",
    "detail": "00:16 Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "02:05"
+   "state_mtime": "03:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "02:06"
+   "state_mtime": "03:06"
   }
  ],
  "totals": {
@@ -123,21 +123,26 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-10 02:07:01",
+  "last": "2026-12-10 03:07:01",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 1,
+  "gaps_today": 2,
   "gaps": [
    {
     "from": "01:51",
     "to": "01:59",
     "min": 8.6
+   },
+   {
+    "from": "02:51",
+    "to": "02:53",
+    "min": 2.6
    }
   ],
   "last_gap": {
-   "from": "01:51",
-   "to": "01:59",
-   "min": 8.6
+   "from": "02:51",
+   "to": "02:53",
+   "min": 2.6
   },
   "longest_min": 8.6
  },

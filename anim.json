@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-10 22:30:01",
+ "asof": "2026-12-10 22:45:02",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 5",
  "paper": true,
@@ -17,7 +17,7 @@
    "src": "research-work/ovn_alloc/code_copy/ovn_pilot.py",
    "src_short": "ovn_pilot.py",
    "ts": "2026-12-10 04:37",
-   "age_label": "17小时前",
+   "age_label": "18小时前",
    "detail": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ovn_alloc/code_copy/ovn_pilot.py 04:37"
   },
   {
@@ -27,7 +27,7 @@
    "src": "rulings/v1.2-and-prereg-v1.1-review.md",
    "src_short": "v1.2-and-prereg-v1.1-review.md",
    "ts": "2026-12-10 04:37",
-   "age_label": "17小时前",
+   "age_label": "18小时前",
    "detail": "最近裁定 12-10 04:37：审核：预登记 v1.1 ×2、仓位口径修订、代码 v1.2（E_CAP=1000）（审核员，2026-12-08 伦敦）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261210.md",
    "src_short": "状态_20261210.md",
    "ts": "2026-12-10 21:48",
-   "age_label": "41分钟前",
+   "age_label": "56分钟前",
    "detail": "21:47 巡检（执行运维，伦敦时间）：sha 9/9 与 HANDOFF 末条（abort-cid 22:52）一致；crontab 标记段在；GO_LIVE 8/8 在。"
   }
  ],
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:29"
+   "state_mtime": "22:44"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:29"
+   "state_mtime": "22:44"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,8 +123,8 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-10 22:30:01",
-  "age_sec": 0,
+  "last": "2026-12-10 22:45:01",
+  "age_sec": 1,
   "ok": true,
   "gaps_today": 6,
   "gaps": [

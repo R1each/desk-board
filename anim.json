@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-10 04:07:01",
+ "asof": "2026-12-10 08:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 0",
  "paper": true,
@@ -12,23 +12,23 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "unknown",
-   "status": "无今日记录",
-   "src": "",
-   "src_short": "",
-   "ts": "",
-   "age_label": "无数据",
-   "detail": "无今日记录"
+   "state": "on_duty",
+   "status": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ovn_alloc/code_copy/ovn_pilot.py 04:37",
+   "src": "research-work/ovn_alloc/code_copy/ovn_pilot.py",
+   "src_short": "ovn_pilot.py",
+   "ts": "2026-12-10 04:37",
+   "age_label": "3小时前",
+   "detail": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ovn_alloc/code_copy/ovn_pilot.py 04:37"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-09 22:51：审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）",
-   "src": "rulings/abort-cid-review.md",
-   "src_short": "abort-cid-review.md",
-   "ts": "2026-12-09 22:51",
-   "age_label": "5小时前",
-   "detail": "最近裁定 12-09 22:51：审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）"
+   "status": "最近裁定 12-10 04:37：审核：预登记 v1.1 ×2、仓位口径修订、代码 v1.2（E_CAP=1000）（审核员，2026-12-08 伦敦）",
+   "src": "rulings/v1.2-and-prereg-v1.1-review.md",
+   "src_short": "v1.2-and-prereg-v1.1-review.md",
+   "ts": "2026-12-10 04:37",
+   "age_label": "3小时前",
+   "detail": "最近裁定 12-10 04:37：审核：预登记 v1.1 ×2、仓位口径修订、代码 v1.2（E_CAP=1000）（审核员，2026-12-08 伦敦）"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "00:16 Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。",
    "src": "status/状态_20261210.md",
    "src_short": "状态_20261210.md",
-   "ts": "2026-12-10 03:01",
-   "age_label": "1小时前",
+   "ts": "2026-12-10 07:26",
+   "age_label": "40分钟前",
    "detail": "00:16 Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "21:59"
+   "state_mtime": "04:37"
   },
   {
    "id": "crypto_tsmom",
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "04:05"
+   "state_mtime": "08:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:54"
+   "state_mtime": "04:37"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:54"
+   "state_mtime": "04:37"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:59"
+   "state_mtime": "04:36"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "21:59"
+   "state_mtime": "04:37"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "04:06"
+   "state_mtime": "08:06"
   }
  ],
  "totals": {
@@ -123,10 +123,10 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-10 04:07:01",
+  "last": "2026-12-10 08:07:01",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 2,
+  "gaps_today": 3,
   "gaps": [
    {
     "from": "01:51",
@@ -137,14 +137,19 @@
     "from": "02:51",
     "to": "02:53",
     "min": 2.6
+   },
+   {
+    "from": "04:36",
+    "to": "07:23",
+    "min": 167.0
    }
   ],
   "last_gap": {
-   "from": "02:51",
-   "to": "02:53",
-   "min": 2.6
+   "from": "04:36",
+   "to": "07:23",
+   "min": 167.0
   },
-  "longest_min": 8.6
+  "longest_min": 167.0
  },
  "frac_test": null,
  "books": [],
@@ -160,7 +165,467 @@
    "txt": "Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：代码 v1.3 零股（审核员，2026-12-08 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：2026-12-09 批次（RULES 更新、5 份预登记、代码 v1.4）（审核员，2026-12-09 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：2026-12-09 第二批（期权试跑、noise 修订、共用代码期权改动）（审核员，2026-12-09 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "裁定：交易平台重构替换方案 + CX05 + CX06（审核员，2026-12-09 18:15 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：crypto_tsmom v1 预登记（审核员，2026-12-08 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：ibs_meanrev v1 预登记（审核员，2026-12-08 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核裁定：ovn_pilot v2（候选按 |chg_bp| 从大到小分配名义）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "pilot_gross_scan_20261209.md：已测变体的毛利扫描（选试跑用）— 2026-12-09 策略研究员",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "weekend_plan_20261209.md：周末腿预先声明（weekend plan）— 2026-12-09 策略研究员（先写，之后才取数、才跑回测；只跑一次，不改）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_alt_tsmom_filter_20261209.md：回测：alt_tsmom 的 BTC 趋势过滤器（3 个变体，各跑一次）— 2026-12-09",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_event_20261209.md：事件类机会评估 — 回测结果（2026-12-09 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_weekend_20261209.md：回测：周末腿（5 个变体，只跑一次）— 2026-12-09",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "event_plan_20261209.md：事件类机会评估 — 回测前计划（2026-12-09 17:55 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_noise_qqq_20261208.md：回测：日内噪声区动量（QQQ，小时线版）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "options_plan_20261209.md：期权试跑计划（预先声明，2026-12-09 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_crypto_fast_20261208.md：回测：快速加密策略（5m/15m，24/7）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_crypto_h_20261208.md：回测：BTC/ETH 1 小时 / 4 小时策略（crypto_h）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_us_orb_20261208.md：回测：美股“热门股”5 分钟开盘区间突破（us_orb）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_crypto_tsmom_20261208.md：回测：加密时序动量（BTC / ETH 唐奇安突破，只做多，日线）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "alt_tsmom_filter_plan_20261209.md：alt_tsmom 过滤器预先声明（2026-12-09 01:10 伦敦，策略研究员；先写，之后才取 BTC 数据、才跑；每个变体只跑一次）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_tsmom_v1.md：预登记：crypto_tsmom v1（BTC/ETH 唐奇安突破时序动量，只做多）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ovn_pilot_v2_alloc_20261209_c1.md：补充说明：ovn_pilot v2 分配修正（审核员 C1）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ibs_meanrev_v1.md：预登记：ibs_meanrev v1（IBS 短线均值回归）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "risk_fixes_amend_20261209.md：修正预登记：下单地址、全台在险、期权指派（2026-12-09 18:2x 伦敦，策略研究员；v1.9）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "opt_ibs_pilot_v1_amend_20261209.md：修订：opt_ibs_pilot v1 — 2026-12-09（审核员有条件通过 + 执行运维 3 个 bug）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_tsmom_v1.1.md：预登记：crypto_tsmom v1.1（BTC/ETH 唐奇安突破时序动量，只做多）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ibs_meanrev_v1.1.md：预登记：ibs_meanrev v1.1（IBS 短线均值回归）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ovn_up_pilot_v1.md：预登记（试跑 / 学习优先）：ovn_up_pilot v1 — ETF 隔夜效应，当天不跌的（B1 减 B2 的补集）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "alt_tsmom_pilot_v1.md：预登记（试跑 / 学习优先）：alt_tsmom_pilot v1 — 山寨币日线趋势（唐奇安 20/10，只做多）+ BTC 100 日均线过滤",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "risk_fixes_amend_20261209_b3.md：修正预登记：risk_fixes_amend_20261209 第 2c 条（opt_ibs 避让 ibs）口径变更（B3）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ovn_pilot_v2_alloc_20261209.md：修正预登记：ovn_pilot v2 — 名义额度按信号强弱分配（2026-12-09 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ibs_meanrev_v1.2.md：预登记：ibs_meanrev v1.2（IBS 短线均值回归）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "opt_ibs_pilot_v1.md：预登记（试跑 / 学习优先）：opt_ibs_pilot v1 — IBS 反转信号 × call 借方价差",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "sizing_amendment_20261208.md：仓位口径修订（2026-12-08 18:25，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:36",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "noise_qqq_pilot_v1.md：预登记（试跑 / 学习优先）：noise_qqq_pilot v1 — QQQ 日内噪声区动量（小时决策点，多空双向）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核裁定：common._req 连接超时/连接错误重试（staging-req-retry，common b2321652）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：预登记 v1.1 ×2、仓位口径修订、代码 v1.2（E_CAP=1000）（审核员，2026-12-08 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_ibs_meanrev_20261208.md：回测：IBS 短线均值回归（SPY / IWM / DIA，日线）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "noise_qqq_v2_plan_20261209.md：noise_qqq 降成本版（v2）— 回测前预登记（2026-12-09 01:15 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_us_overnight_20261208.md：回测：ETF 隔夜效应（us_overnight）— 2026-12-08",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_options_20261209.md：期权试跑回测（一次性，2026-12-09 策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_noise_qqq_v2_20261209.md：回测：noise_qqq 降成本版（v2）4 个变体 — 2026-12-09",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_tsmom_v1.2.md：预登记：crypto_tsmom v1.2（BTC/ETH 唐奇安突破时序动量，只做多）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ovn_down_pilot_v1.md：预登记（试跑 / 学习优先）：ovn_down_pilot v1 — ETF 隔夜效应，只做当天收跌的",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-10 04:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "noise_qqq_pilot_v1_amend_20261209.md：预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径（2026-12-09）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 1
+ "n_today": 47
 }

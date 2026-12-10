@@ -1,24 +1,24 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-09 23:14:19",
+ "asof": "2026-12-10 00:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 0",
  "paper": true,
  "notes": [
   "新交易团队（2026-12-08 起）：策略研究员做研究、回测、预登记 → 审核员审核裁定 → 执行运维在 Alpaca 模拟盘跑 cron、保活、巡检。",
   "7 个策略：0 个 DRY，7 个 LIVE。全部模拟盘，不碰实盘。",
-  "账户另有零股止损实测仓 F 1.01 股（14:36 stage1 买入，12-10 stage3 平仓）"
+  "账户持仓：—"
  ],
  "bots": [
   {
    "name": "策略研究员",
-   "state": "on_duty",
-   "status": "补充说明：ovn_pilot v2 分配修正；最近写入 research-work/tests/mock_test_pilots.py 22:34",
-   "src": "research-work/tests/mock_test_pilots.py",
-   "src_short": "mock_test_pilots.py",
-   "ts": "2026-12-09 22:34",
-   "age_label": "39分钟前",
-   "detail": "补充说明：ovn_pilot v2 分配修正；最近写入 research-work/tests/mock_test_pilots.py 22:34"
+   "state": "unknown",
+   "status": "无今日记录",
+   "src": "",
+   "src_short": "",
+   "ts": "",
+   "age_label": "无数据",
+   "detail": "无今日记录"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/abort-cid-review.md",
    "src_short": "abort-cid-review.md",
    "ts": "2026-12-09 22:51",
-   "age_label": "22分钟前",
+   "age_label": "1小时前",
    "detail": "最近裁定 12-09 22:51：审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261209.md",
    "src_short": "状态_20261209.md",
    "ts": "2026-12-09 22:53",
-   "age_label": "20分钟前",
+   "age_label": "1小时前",
    "detail": "22:30 GO_LIVE 打开 + 保活调整：22:23 Nova 转 Ryan「改！0笔成交 要他们干嘛？」，建了 8 个 GO_LIVE（crypto、alt、ibs、flatten、noise_qqq、opt_ibs、ovn_down、ovn_up）。我不删…"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "22:05"
+   "state_mtime": "00:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "22:05"
+   "state_mtime": "00:05"
   }
  ],
  "totals": {
@@ -123,440 +123,18 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-09 23:14:19",
+  "last": "2026-12-10 00:07:01",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 23,
-  "gaps": [
-   {
-    "from": "08:57",
-    "to": "09:11",
-    "min": 14.6
-   },
-   {
-    "from": "09:13",
-    "to": "09:18",
-    "min": 5.9
-   },
-   {
-    "from": "13:01",
-    "to": "13:04",
-    "min": 3.1
-   },
-   {
-    "from": "18:57",
-    "to": "19:06",
-    "min": 9.4
-   },
-   {
-    "from": "19:58",
-    "to": "20:05",
-    "min": 7.8
-   },
-   {
-    "from": "22:54",
-    "to": "23:14",
-    "min": 20.3
-   }
-  ],
-  "last_gap": {
-   "from": "22:54",
-   "to": "23:14",
-   "min": 20.3
-  },
-  "longest_min": 41.4
+  "gaps_today": 0,
+  "gaps": [],
+  "last_gap": null,
+  "longest_min": 0
  },
- "frac_test": {
-  "sym": "F",
-  "qty": "1.01",
-  "price": "11.77",
-  "t": "14:36",
-  "cleaned": false
- },
+ "frac_test": null,
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [
-  {
-   "t": "2026-12-09 00:46",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ibs_meanrev_v1.2.md：预登记：ibs_meanrev v1.2（IBS 短线均值回归）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:46",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "crypto_tsmom_v1.2.md：预登记：crypto_tsmom v1.2（BTC/ETH 唐奇安突破时序动量，只做多）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:47",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_up_pilot_v1.md：预登记（试跑 / 学习优先）：ovn_up_pilot v1 — ETF 隔夜效应，当天不跌的（B1 减 B2 的补集）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:47",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "noise_qqq_pilot_v1.md：预登记（试跑 / 学习优先）：noise_qqq_pilot v1 — QQQ 日内噪声区动量（小时决策点，多空双向）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:47",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_down_pilot_v1.md：预登记（试跑 / 学习优先）：ovn_down_pilot v1 — ETF 隔夜效应，只做当天收跌的",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:48",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "pilot_gross_scan_20261209.md：已测变体的毛利扫描（选试跑用）— 2026-12-09 策略研究员",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:53",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核：2026-12-09 批次（RULES 更新、5 份预登记、代码 v1.4）（审核员，2026-12-09 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:53",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "weekend_plan_20261209.md：周末腿预先声明（weekend plan）— 2026-12-09 策略研究员（先写，之后才取数、才跑回测；只跑一次，不改）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:55",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "noise_qqq_pilot_v1_amend_20261209.md：预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径（2026-12-09）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:56",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "noise_qqq_v2_plan_20261209.md：noise_qqq 降成本版（v2）— 回测前预登记（2026-12-09 01:15 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:58",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "backtest_noise_qqq_v2_20261209.md：回测：noise_qqq 降成本版（v2）4 个变体 — 2026-12-09",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 00:58",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "options_plan_20261209.md：期权试跑计划（预先声明，2026-12-09 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:01",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "backtest_weekend_20261209.md：回测：周末腿（5 个变体，只跑一次）— 2026-12-09",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:03",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "alt_tsmom_filter_plan_20261209.md：alt_tsmom 过滤器预先声明（2026-12-09 01:10 伦敦，策略研究员；先写，之后才取 BTC 数据、才跑；每个变体只跑一次）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:04",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "backtest_alt_tsmom_filter_20261209.md：回测：alt_tsmom 的 BTC 趋势过滤器（3 个变体，各跑一次）— 2026-12-09",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:05",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "backtest_options_20261209.md：期权试跑回测（一次性，2026-12-09 策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:06",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot_v1.md：预登记（试跑 / 学习优先）：opt_ibs_pilot v1 — IBS 反转信号 × call 借方价差",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:08",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "alt_tsmom_pilot_v1.md：预登记（试跑 / 学习优先）：alt_tsmom_pilot v1 — 山寨币日线趋势（唐奇安 20/10，只做多）+ BTC 100 日均线过滤",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:16",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot_v1_amend_20261209.md：修订：opt_ibs_pilot v1 — 2026-12-09（审核员有条件通过 + 执行运维 3 个 bug）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 01:21",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核：2026-12-09 第二批（期权试跑、noise 修订、共用代码期权改动）（审核员，2026-12-09 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 07:50",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "保活修复（Nova 07:39 要求）：原因：box 空闲约 2 分钟就冻结，cron 不触发；01:28 后无 agent 活动，只有零星唤醒，每次约 2 分钟。后台 sleep 进程本身保不住，必须有 agent 回合在等（诊断见 保活诊断_20261209.md）。",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 14:36",
-   "who": "执行运维",
-   "v": "实测",
-   "sym": "F",
-   "sym_short": "F",
-   "txt": "零股止损实测 stage1：买入 F 1.01 股 @ 11.77（test- 前缀，stage3 清理）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 17:50",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "保活复核 + opt_ibs：心跳 12:00–17:44 只有 13:01→13:04 一段 3 分钟断档（开盘前），14:00 后连续。保活有效。「盘中连续保活」的运行记录显示被中断，但心跳没断，以心跳为准，继续观察。",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 17:50",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "event_plan_20261209.md：事件类机会评估 — 回测前计划（2026-12-09 17:55 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 17:55",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "backtest_event_20261209.md：事件类机会评估 — 回测结果（2026-12-09 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 18:21",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "异常：线上 code/ 是未过审的 v1.9：18:11–18:12 有 7 个文件被改，sha 和 HANDOFF（最新 v1.8）不符，只有 flatten_1555 和 weekly_review 一致。common.py 实算 9dcc854d，裁定写的是 8f8b4afd。",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 18:22",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "risk_fixes_amend_20261209.md：修正预登记：下单地址、全台在险、期权指派（2026-12-09 18:2x 伦敦，策略研究员；v1.9）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 18:47",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "risk_fixes_amend_20261209_b3.md：修正预登记：risk_fixes_amend_20261209 第 2c 条（opt_ibs 避让 ibs）口径变更（B3）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 21:53",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "v1.9-cx 换上线：审核员 18:46 已放行（巡检记录写“待放行”已过时）。计划的 21:15 替换没执行，21:53 由我手动按 A4 换上。",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 21:55",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "巡检（执行运维）：sha：code/ 与 HANDOFF（v1.9 表）一致；crontab 标记段在，未改。",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:23",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "Nova 开 GO_LIVE（Ryan 22:23「改！0笔成交 要他们干嘛？」）：22:23 Nova 在 code/ 建 8 个 GO_LIVE 开关：crypto_tsmom、alt_tsmom_pilot、ibs_meanrev、flatten_1555、noise_qqq_pilot、opt_ibs_pil…",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:25",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_pilot_v2_alloc_20261209.md：修正预登记：ovn_pilot v2 — 名义额度按信号强弱分配（2026-12-09 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:28",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：交易平台重构替换方案 + CX05 + CX06（审核员，2026-12-09 18:15 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:30",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "GO_LIVE 打开 + 保活调整：22:23 Nova 转 Ryan「改！0笔成交 要他们干嘛？」，建了 8 个 GO_LIVE（crypto、alt、ibs、flatten、noise_qqq、opt_ibs、ovn_down、ovn_up）。我不删。线上 sha 仍是 v1.9-cx。",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:32",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核裁定：common._req 连接超时/连接错误重试（staging-req-retry，common b2321652）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:34",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核裁定：ovn_pilot v2（候选按 |chg_bp| 从大到小分配名义）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:34",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_pilot_v2_alloc_20261209_c1.md：补充说明：ovn_pilot v2 分配修正（审核员 C1）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-09 22:51",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核裁定：staging-abort-cid（A：crypto/alt 紧急平仓；B：common 小版本）",
-   "desk": true,
-   "shadow": false
-  }
- ],
- "n_today": 38
+ "today_events": [],
+ "n_today": 0
 }

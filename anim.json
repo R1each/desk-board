@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-10 13:45:01",
+ "asof": "2026-12-10 14:01:40",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 0",
  "paper": true,
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "13:44"
+   "state_mtime": "13:57"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "13:44"
+   "state_mtime": "13:57"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "13:44"
+   "state_mtime": "13:57"
   },
   {
    "id": "noise_qqq_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "13:44"
+   "state_mtime": "13:57"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,10 +123,10 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-10 13:45:01",
+  "last": "2026-12-10 14:01:40",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 3,
+  "gaps_today": 5,
   "gaps": [
    {
     "from": "01:51",
@@ -142,12 +142,22 @@
     "from": "04:36",
     "to": "07:23",
     "min": 167.0
+   },
+   {
+    "from": "13:53",
+    "to": "13:57",
+    "min": 4.2
+   },
+   {
+    "from": "13:57",
+    "to": "14:01",
+    "min": 4.4
    }
   ],
   "last_gap": {
-   "from": "04:36",
-   "to": "07:23",
-   "min": 167.0
+   "from": "13:57",
+   "to": "14:01",
+   "min": 4.4
   },
   "longest_min": 167.0
  },

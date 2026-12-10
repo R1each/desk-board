@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-10 14:45:01",
+ "asof": "2026-12-10 15:02:03",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 0",
  "paper": true,
@@ -36,8 +36,8 @@
    "status": "00:16 Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。",
    "src": "status/状态_20261210.md",
    "src_short": "状态_20261210.md",
-   "ts": "2026-12-10 07:26",
-   "age_label": "7小时前",
+   "ts": "2026-12-10 14:52",
+   "age_label": "9分钟前",
    "detail": "00:16 Nova 转 Ryan 00:13 三条：现象：00:05:13 crypto dry=False，日志「拿不到全台在险锁（等待 10 秒），本轮不新开仓」。"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "14:44"
+   "state_mtime": "14:58"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:58"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:58"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:58"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "14:44"
+   "state_mtime": "14:58"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,10 +123,10 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-10 14:45:01",
+  "last": "2026-12-10 15:02:03",
   "age_sec": 0,
   "ok": true,
-  "gaps_today": 5,
+  "gaps_today": 6,
   "gaps": [
    {
     "from": "01:51",
@@ -152,12 +152,17 @@
     "from": "13:57",
     "to": "14:01",
     "min": 4.4
+   },
+   {
+    "from": "14:58",
+    "to": "15:02",
+    "min": 4.0
    }
   ],
   "last_gap": {
-   "from": "13:57",
-   "to": "14:01",
-   "min": 4.4
+   "from": "14:58",
+   "to": "15:02",
+   "min": 4.0
   },
   "longest_min": 167.0
  },

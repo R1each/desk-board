@@ -1,8 +1,8 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-11 14:30:01",
+ "asof": "2026-12-11 14:45:01",
  "tz": "Europe/London",
- "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 5",
+ "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 3",
  "paper": true,
  "notes": [
   "新交易团队（2026-12-08 起）：策略研究员做研究、回测、预登记 → 审核员审核裁定 → 执行运维在 Alpaca 模拟盘跑 cron、保活、巡检。",
@@ -17,7 +17,7 @@
    "src": "research-work/tests/daystop_risk_test.py",
    "src_short": "daystop_risk_test.py",
    "ts": "2026-12-11 07:40",
-   "age_label": "6小时前",
+   "age_label": "7小时前",
    "detail": "无今日记录；最近写入 research-work/tests/daystop_risk_test.py 07:40"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261211.md",
    "src_short": "状态_20261211.md",
    "ts": "2026-12-11 07:43",
-   "age_label": "6小时前",
+   "age_label": "7小时前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 3,
    "risk": "1%E=$10",
-   "state_mtime": "14:29"
+   "state_mtime": "14:44"
   },
   {
    "id": "crypto_tsmom",
@@ -68,9 +68,9 @@
    "tier": "试跑",
    "mode": "LIVE",
    "go_live_file": true,
-   "open": 1,
+   "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:29"
+   "state_mtime": "14:44"
   },
   {
    "id": "ovn_up_pilot",
@@ -78,9 +78,9 @@
    "tier": "试跑",
    "mode": "LIVE",
    "go_live_file": true,
-   "open": 1,
+   "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:29"
+   "state_mtime": "14:44"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "14:29"
+   "state_mtime": "14:44"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "14:29"
+   "state_mtime": "14:44"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": 0.0,
-  "closed_trades": 0,
+  "total": 0.25,
+  "closed_trades": 2,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-11 14:30:01",
+  "last": "2026-12-11 14:45:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,

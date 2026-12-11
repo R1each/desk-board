@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-11 22:00:01",
+ "asof": "2026-12-11 22:15:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 6",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记 ovn_pilot_v3_notional_20261211；最近写入 research-work/tests/daystop_risk_test.py 07:40",
-   "src": "research-work/tests/daystop_risk_test.py",
-   "src_short": "daystop_risk_test.py",
-   "ts": "2026-12-11 07:40",
-   "age_label": "14小时前",
-   "detail": "预登记 ovn_pilot_v3_notional_20261211；最近写入 research-work/tests/daystop_risk_test.py 07:40"
+   "status": "预登记补充页 ovn_pilot_v3b_notional_20261211；最近写入 research-work/ovn_v3b/tests_copy/mock_test_pilots.py 22:12",
+   "src": "research-work/ovn_v3b/tests_copy/mock_test_pilots.py",
+   "src_short": "mock_test_pilots.py",
+   "ts": "2026-12-11 22:12",
+   "age_label": "2分钟前",
+   "detail": "预登记补充页 ovn_pilot_v3b_notional_20261211；最近写入 research-work/ovn_v3b/tests_copy/mock_test_pilots.py 22:12"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-10 04:37：审核：预登记 v1.1 ×2、仓位口径修订、代码 v1.2（E_CAP=1000）（审核员，2026-12-08 伦敦）",
-   "src": "rulings/v1.2-and-prereg-v1.1-review.md",
-   "src_short": "v1.2-and-prereg-v1.1-review.md",
-   "ts": "2026-12-10 04:37",
-   "age_label": "1天前",
-   "detail": "最近裁定 12-10 04:37：审核：预登记 v1.1 ×2、仓位口径修订、代码 v1.2（E_CAP=1000）（审核员，2026-12-08 伦敦）"
+   "status": "最近裁定 12-11 22:05：审核裁定：ovn_pilot v3 名义分桶（prereg/ovn_pilot_v3_notional_20261211.md）",
+   "src": "rulings/ovn_v3_notional-review.md",
+   "src_short": "ovn_v3_notional-review.md",
+   "ts": "2026-12-11 22:05",
+   "age_label": "9分钟前",
+   "detail": "最近裁定 12-11 22:05：审核裁定：ovn_pilot v3 名义分桶（prereg/ovn_pilot_v3_notional_20261211.md）"
   },
   {
    "name": "执行运维",
@@ -37,7 +37,7 @@
    "src": "status/状态_20261211.md",
    "src_short": "状态_20261211.md",
    "ts": "2026-12-11 21:49",
-   "age_label": "10分钟前",
+   "age_label": "25分钟前",
    "detail": "21:48 晚间巡检：sha 9/9 与 HANDOFF 一致（common a8c5e8f5 为今早 v1.10）；crontab 标记段在；GO_LIVE 8/8 在。"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "21:05"
+   "state_mtime": "22:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:59"
+   "state_mtime": "22:14"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 3,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:59"
+   "state_mtime": "22:14"
   },
   {
    "id": "noise_qqq_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:06"
+   "state_mtime": "22:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-11 22:00:01",
+  "last": "2026-12-11 22:15:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -155,7 +155,37 @@
    "txt": "ovn_pilot_v3_notional_20261211.md：预登记 ovn_pilot_v3_notional_20261211（策略研究员，2026-12-11 22:00 伦敦）",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-11 22:03",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "规则同步清单裁定：2026-12-09（12 条）+ 2026-12-10（3 条）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-11 22:05",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核裁定：ovn_pilot v3 名义分桶（prereg/ovn_pilot_v3_notional_20261211.md）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-11 22:14",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ovn_pilot_v3b_notional_20261211.md：预登记补充页 ovn_pilot_v3b_notional_20261211（策略研究员，2026-12-11 伦敦）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 2
+ "n_today": 5
 }

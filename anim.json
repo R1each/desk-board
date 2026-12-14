@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-14 22:15:01",
+ "asof": "2026-12-14 22:30:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -13,32 +13,32 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记修订 2：noise_qqq_pilot — 入场加「最小止损距离」过滤；最近写入 research-work/ops_ovn_risk_20261215/送审说明.md 22:12",
-   "src": "research-work/ops_ovn_risk_20261215/送审说明.md",
-   "src_short": "送审说明.md",
-   "ts": "2026-12-14 22:12",
-   "age_label": "2分钟前",
-   "detail": "预登记修订 2：noise_qqq_pilot — 入场加「最小止损距离」过滤；最近写入 research-work/ops_ovn_risk_20261215/送审说明.md 22:12"
+   "status": "预登记修订 2：noise_qqq_pilot — 入场加「最小止损距离」过滤；最近写入 research-work/ops_ovn_risk_20261215/测试并入.md 22:19",
+   "src": "research-work/ops_ovn_risk_20261215/测试并入.md",
+   "src_short": "测试并入.md",
+   "ts": "2026-12-14 22:19",
+   "age_label": "10分钟前",
+   "detail": "预登记修订 2：noise_qqq_pilot — 入场加「最小止损距离」过滤；最近写入 research-work/ops_ovn_risk_20261215/测试并入.md 22:19"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-14 22:08：裁定：noise_qqq_pilot amend2（最小止损距离过滤）— 审核员 2026-12-14 22:05 伦敦",
-   "src": "rulings/noise_amend2-review.md",
-   "src_short": "noise_amend2-review.md",
-   "ts": "2026-12-14 22:08",
-   "age_label": "6分钟前",
-   "detail": "最近裁定 12-14 22:08：裁定：noise_qqq_pilot amend2（最小止损距离过滤）— 审核员 2026-12-14 22:05 伦敦"
+   "status": "最近裁定 12-14 22:17：裁定：2026-12-14 晚间两处异常（审核员）",
+   "src": "rulings/anomaly_20261214-review.md",
+   "src_short": "anomaly_20261214-review.md",
+   "ts": "2026-12-14 22:17",
+   "age_label": "12分钟前",
+   "detail": "最近裁定 12-14 22:17：裁定：2026-12-14 晚间两处异常（审核员）"
   },
   {
    "name": "执行运维",
    "state": "on_duty",
-   "status": "21:40 巡检（21:55 伦敦，只读）：sha：9 个 py + zero_fill_2h af63658b 全部与 HANDOFF 最新一致；crontab sha b0bad4d4 = canonical ✔；GO_LIVE 9 个都在（另有 SUBLE…",
-   "src": "status/状态_20261214.md",
-   "src_short": "状态_20261214.md",
-   "ts": "2026-12-14 22:08",
-   "age_label": "6分钟前",
-   "detail": "21:40 巡检（21:55 伦敦，只读）：sha：9 个 py + zero_fill_2h af63658b 全部与 HANDOFF 最新一致；crontab sha b0bad4d4 = canonical ✔；GO_LIVE 9 个都在（另有 SUBLE…"
+   "status": "无状态文件",
+   "src": "status/状态_20261215.md",
+   "src_short": "状态_20261215.md",
+   "ts": "2026-12-14 22:19",
+   "age_label": "10分钟前",
+   "detail": "无状态文件"
   }
  ],
  "strategies": [
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 6,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-14 22:15:01",
+  "last": "2026-12-14 22:30:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -267,16 +267,6 @@
    "shadow": false
   },
   {
-   "t": "2026-12-14 21:40",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "巡检（21:55 伦敦，只读）：sha：9 个 py + zero_fill_2h af63658b 全部与 HANDOFF 最新一致；crontab sha b0bad4d4 = canonical ✔；GO_LIVE 9 个都在（另有 SUBLEV2、SUBFRAC）。",
-   "desk": true,
-   "shadow": false
-  },
-  {
    "t": "2026-12-14 21:54",
    "who": "策略研究员",
    "v": "研究",
@@ -297,16 +287,6 @@
    "shadow": false
   },
   {
-   "t": "2026-12-14 22:01",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：2026-12-14 晚间两处异常（审核员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
    "t": "2026-12-14 22:08",
    "who": "审核员",
    "v": "裁定",
@@ -315,7 +295,17 @@
    "txt": "裁定：noise_qqq_pilot amend2（最小止损距离过滤）— 审核员 2026-12-14 22:05 伦敦",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-14 22:17",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "裁定：2026-12-14 晚间两处异常（审核员）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 18
+ "n_today": 17
 }

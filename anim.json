@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-14 21:45:01",
+ "asof": "2026-12-14 22:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -13,12 +13,12 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记补充页 3：crypto_eq_short_pilot v1.3 反向 ETF 替代腿的样本与判定；最近写入 research-work/ops_eqshort_sub1_20261214/送审说明.md 18:04",
-   "src": "research-work/ops_eqshort_sub1_20261214/送审说明.md",
-   "src_short": "送审说明.md",
-   "ts": "2026-12-14 18:04",
-   "age_label": "3小时前",
-   "detail": "预登记补充页 3：crypto_eq_short_pilot v1.3 反向 ETF 替代腿的样本与判定；最近写入 research-work/ops_eqshort_sub1_20261214/送审说明.md 18:04"
+   "status": "预登记补充页 3：crypto_eq_short_pilot v1.3 反向 ETF 替代腿的样本与判定；最近写入 research-work/ops_ovn_risk_20261215/probe_tf.py 21:59",
+   "src": "research-work/ops_ovn_risk_20261215/probe_tf.py",
+   "src_short": "probe_tf.py",
+   "ts": "2026-12-14 21:59",
+   "age_label": "刚刚",
+   "detail": "预登记补充页 3：crypto_eq_short_pilot v1.3 反向 ETF 替代腿的样本与判定；最近写入 research-work/ops_ovn_risk_20261215/probe_tf.py 21:59"
   },
   {
    "name": "审核员",
@@ -33,12 +33,12 @@
   {
    "name": "执行运维",
    "state": "on_duty",
-   "status": "无状态文件",
+   "status": "21:40 巡检（21:55 伦敦，只读）：sha：9 个 py + zero_fill_2h af63658b 全部与 HANDOFF 最新一致；crontab sha b0bad4d4 = canonical ✔；GO_LIVE 9 个都在（另有 SUBLE…",
    "src": "status/状态_20261214.md",
    "src_short": "状态_20261214.md",
-   "ts": "2026-12-14 21:20",
-   "age_label": "24分钟前",
-   "detail": "无状态文件"
+   "ts": "2026-12-14 21:52",
+   "age_label": "7分钟前",
+   "detail": "21:40 巡检（21:55 伦敦，只读）：sha：9 个 py + zero_fill_2h af63658b 全部与 HANDOFF 最新一致；crontab sha b0bad4d4 = canonical ✔；GO_LIVE 9 个都在（另有 SUBLE…"
   }
  ],
  "strategies": [
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 3,
    "risk": "1%E=$10",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 6,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-14 21:45:01",
+  "last": "2026-12-14 22:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -267,7 +267,17 @@
    "shadow": false
   },
   {
-   "t": "2026-12-14 18:15",
+   "t": "2026-12-14 21:40",
+   "who": "执行运维",
+   "v": "状态",
+   "sym": "",
+   "sym_short": "",
+   "txt": "巡检（21:55 伦敦，只读）：sha：9 个 py + zero_fill_2h af63658b 全部与 HANDOFF 最新一致；crontab sha b0bad4d4 = canonical ✔；GO_LIVE 9 个都在（另有 SUBLEV2、SUBFRAC）。",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 21:54",
    "who": "策略研究员",
    "v": "研究",
    "sym": "",
@@ -277,5 +287,5 @@
    "shadow": false
   }
  ],
- "n_today": 14
+ "n_today": 15
 }

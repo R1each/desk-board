@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-14 00:07:01",
+ "asof": "2026-12-14 01:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 6",
  "paper": true,
@@ -12,33 +12,33 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "unknown",
-   "status": "无今日记录",
-   "src": "",
-   "src_short": "",
-   "ts": "",
-   "age_label": "无数据",
-   "detail": "无今日记录"
+   "state": "on_duty",
+   "status": "预登记补充页：crypto_eq_short_pilot v1 追加 D1 + v1.1 代码修订；最近写入 research-work/bear/PROGRESS.md 00:55",
+   "src": "research-work/bear/PROGRESS.md",
+   "src_short": "PROGRESS.md",
+   "ts": "2026-12-14 00:55",
+   "age_label": "11分钟前",
+   "detail": "预登记补充页：crypto_eq_short_pilot v1 追加 D1 + v1.1 代码修订；最近写入 research-work/bear/PROGRESS.md 00:55"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-11 22:20：审核裁定：ovn_pilot v3 名义分桶（prereg/ovn_pilot_v3_notional_20261211.md）",
-   "src": "rulings/ovn_v3_notional-review.md",
-   "src_short": "ovn_v3_notional-review.md",
-   "ts": "2026-12-11 22:20",
-   "age_label": "2天前",
-   "detail": "最近裁定 12-11 22:20：审核裁定：ovn_pilot v3 名义分桶（prereg/ovn_pilot_v3_notional_20261211.md）"
+   "status": "最近裁定 12-14 01:03：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）",
+   "src": "rulings/crypto_eq_short_pilot-review.md",
+   "src_short": "crypto_eq_short_pilot-review.md",
+   "ts": "2026-12-14 01:03",
+   "age_label": "3分钟前",
+   "detail": "最近裁定 12-14 01:03：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）"
   },
   {
    "name": "执行运维",
    "state": "on_duty",
-   "status": "02:48 心跳断档排查（Nova 02:48）：现象：12-13 02:42:01 → 02:45:42（221 秒，约 3.7 分钟）心跳断档，02:45:42 同秒补写 3 行，02:46:01 起恢复正常（最新 02:48:01）。",
-   "src": "status/状态_20261213.md",
-   "src_short": "状态_20261213.md",
-   "ts": "2026-12-13 02:49",
-   "age_label": "21小时前",
-   "detail": "02:48 心跳断档排查（Nova 02:48）：现象：12-13 02:42:01 → 02:45:42（221 秒，约 3.7 分钟）心跳断档，02:45:42 同秒补写 3 行，02:46:01 起恢复正常（最新 02:48:01）。"
+   "status": "无状态文件",
+   "src": "status/状态_20261214.md",
+   "src_short": "状态_20261214.md",
+   "ts": "2026-12-14 01:00",
+   "age_label": "6分钟前",
+   "detail": "无状态文件"
   }
  ],
  "strategies": [
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "00:05"
+   "state_mtime": "01:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "00:06"
+   "state_mtime": "01:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-14 00:07:01",
+  "last": "2026-12-14 01:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -135,6 +135,107 @@
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [],
- "n_today": 0
+ "today_events": [
+  {
+   "t": "2026-12-14 00:27",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "规则同步清单裁定：2026-12-11（6 条）+ 2026-12-12（0 条）+ 2026-12-13（0 条）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:29",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "bear_plan_20261214.md：熊市/震荡新策略计划（2026-12-14 伦敦，策略研究员）— 先写后跑，每个回测只跑一次",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:31",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "relax_plan_20261214.md：放宽/对称变体扫描计划（先写后跑，2026-12-14 策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:34",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_bear_20261214.md：回测：熊市/震荡新策略（bear，2026-12-14 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:35",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_eq_short_pilot_v1.md：预登记：crypto_eq_short_pilot v1（试跑，0.5%E）— 2026-12-14 伦敦，策略研究员",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:50",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：opp_scan.py v1（只读机会扫描）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:50",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "backtest_relax_20261214.md：回测：现有策略放宽 / 对称做空扫描（一次性，2026-12-14 策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:54",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_eq_short_pilot_v1_amend_20261214.md：预登记补充页：crypto_eq_short_pilot v1 追加 D1 + v1.1 代码修订（2026-12-14 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 00:57",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：线上缺陷修复 prevbar（日线 end 含今天）+ noise 处置",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 01:03",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）",
+   "desk": true,
+   "shadow": false
+  }
+ ],
+ "n_today": 10
 }

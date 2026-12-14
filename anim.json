@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-14 01:07:01",
+ "asof": "2026-12-14 02:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 6",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记补充页：crypto_eq_short_pilot v1 追加 D1 + v1.1 代码修订；最近写入 research-work/bear/PROGRESS.md 00:55",
-   "src": "research-work/bear/PROGRESS.md",
-   "src_short": "PROGRESS.md",
-   "ts": "2026-12-14 00:55",
-   "age_label": "11分钟前",
-   "detail": "预登记补充页：crypto_eq_short_pilot v1 追加 D1 + v1.1 代码修订；最近写入 research-work/bear/PROGRESS.md 00:55"
+   "status": "预登记补充页 2：crypto_eq_short_pilot v1.2 代码修订；最近写入 research-work/tests/mock_test_crypto_eq_short.py 01:13",
+   "src": "research-work/tests/mock_test_crypto_eq_short.py",
+   "src_short": "mock_test_crypto_eq_short.py",
+   "ts": "2026-12-14 01:13",
+   "age_label": "53分钟前",
+   "detail": "预登记补充页 2：crypto_eq_short_pilot v1.2 代码修订；最近写入 research-work/tests/mock_test_crypto_eq_short.py 01:13"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-14 01:03：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）",
+   "status": "最近裁定 12-14 01:12：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）",
    "src": "rulings/crypto_eq_short_pilot-review.md",
    "src_short": "crypto_eq_short_pilot-review.md",
-   "ts": "2026-12-14 01:03",
-   "age_label": "3分钟前",
-   "detail": "最近裁定 12-14 01:03：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）"
+   "ts": "2026-12-14 01:12",
+   "age_label": "54分钟前",
+   "detail": "最近裁定 12-14 01:12：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261214.md",
    "src_short": "状态_20261214.md",
-   "ts": "2026-12-14 01:00",
-   "age_label": "6分钟前",
+   "ts": "2026-12-14 01:16",
+   "age_label": "50分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "01:05"
+   "state_mtime": "02:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "01:06"
+   "state_mtime": "02:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-14 01:07:01",
+  "last": "2026-12-14 02:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -227,7 +227,17 @@
    "shadow": false
   },
   {
-   "t": "2026-12-14 01:03",
+   "t": "2026-12-14 01:09",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_eq_short_pilot_v1_amend2_20261214.md：预登记补充页 2：crypto_eq_short_pilot v1.2 代码修订（2026-12-14 伦敦，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-14 01:12",
    "who": "审核员",
    "v": "裁定",
    "sym": "",
@@ -237,5 +247,5 @@
    "shadow": false
   }
  ],
- "n_today": 10
+ "n_today": 11
 }

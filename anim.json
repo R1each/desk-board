@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-15 22:00:01",
+ "asof": "2026-12-15 22:15:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 14",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "无今日记录；最近写入 research-work/bear/opp_reply_20261215_0217.md 02:17",
-   "src": "research-work/bear/opp_reply_20261215_0217.md",
-   "src_short": "opp_reply_20261215_0217.md",
-   "ts": "2026-12-15 02:17",
-   "age_label": "19小时前",
-   "detail": "无今日记录；最近写入 research-work/bear/opp_reply_20261215_0217.md 02:17"
+   "status": "opt_ibs_pilot v1 补充页 amend2；最近写入 research-work/ops_opt_ibs_amend2_20261215/送审说明.md 22:09",
+   "src": "research-work/ops_opt_ibs_amend2_20261215/送审说明.md",
+   "src_short": "送审说明.md",
+   "ts": "2026-12-15 22:09",
+   "age_label": "5分钟前",
+   "detail": "opt_ibs_pilot v1 补充页 amend2；最近写入 research-work/ops_opt_ibs_amend2_20261215/送审说明.md 22:09"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-15 17:10：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）",
-   "src": "rulings/crypto_eq_short_pilot-review.md",
-   "src_short": "crypto_eq_short_pilot-review.md",
-   "ts": "2026-12-15 17:10",
-   "age_label": "4小时前",
-   "detail": "最近裁定 12-15 17:10：审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）"
+   "status": "最近裁定 12-15 22:04：opt_ibs_pilot v1 amend2 预登记审核（审核员，2026-12-15 22:04 伦敦）",
+   "src": "rulings/opt_ibs_amend2-review.md",
+   "src_short": "opt_ibs_amend2-review.md",
+   "ts": "2026-12-15 22:04",
+   "age_label": "10分钟前",
+   "detail": "最近裁定 12-15 22:04：opt_ibs_pilot v1 amend2 预登记审核（审核员，2026-12-15 22:04 伦敦）"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "21:40 巡检（21:49 伦敦）：sha：12 个文件与 HANDOFF 总表一致（alt a6685508、common a27588f6、crypto 728572a7、eq_short 6aa64e9d、flatten bd18efee、ibs …",
    "src": "status/状态_20261215.md",
    "src_short": "状态_20261215.md",
-   "ts": "2026-12-15 21:49",
-   "age_label": "10分钟前",
+   "ts": "2026-12-15 22:09",
+   "age_label": "5分钟前",
    "detail": "21:40 巡检（21:49 伦敦）：sha：12 个文件与 HANDOFF 总表一致（alt a6685508、common a27588f6、crypto 728572a7、eq_short 6aa64e9d、flatten bd18efee、ibs …"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "21:05"
+   "state_mtime": "22:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 10,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:59"
+   "state_mtime": "22:14"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:59"
+   "state_mtime": "22:14"
   },
   {
    "id": "noise_qqq_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:06"
+   "state_mtime": "22:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-15 22:00:01",
+  "last": "2026-12-15 22:15:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -185,7 +185,27 @@
    "txt": "巡检（21:49 伦敦）：sha：12 个文件与 HANDOFF 总表一致（alt a6685508、common a27588f6、crypto 728572a7、eq_short 6aa64e9d、flatten bd18efee、ibs 65c7ebe6、noise 38ed7a8e、opp_scan e4b2…",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-15 22:02",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "opt_ibs_pilot_v1_amend2_20261215.md：opt_ibs_pilot v1 补充页 amend2（2026-12-15，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-15 22:04",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "opt_ibs_pilot v1 amend2 预登记审核（审核员，2026-12-15 22:04 伦敦）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 5
+ "n_today": 7
 }

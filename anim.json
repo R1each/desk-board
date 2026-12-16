@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-16 17:45:01",
+ "asof": "2026-12-16 18:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 4",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "补充页：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件；最近写入 research-work/ops_ovn_v4_amend1_20261216/sandbox_new/research-work/tests/ovn_amend1_shadow_test.py 17:44",
-   "src": "research-work/ops_ovn_v4_amend1_20261216/sandbox_new/research-work/tests/ovn_amend1_shadow_test.py",
-   "src_short": "ovn_amend1_shadow_test.py",
-   "ts": "2026-12-16 17:44",
-   "age_label": "刚刚",
-   "detail": "补充页：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件；最近写入 research-work/ops_ovn_v4_amend1_20261216/sandbox_new/research-work/tests/ovn_amend1_shadow_test.py 17:44"
+   "status": "补充页：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件；最近写入 research-work/ops_ovn_v4_amend1_20261216/送审说明.md 17:45",
+   "src": "research-work/ops_ovn_v4_amend1_20261216/送审说明.md",
+   "src_short": "送审说明.md",
+   "ts": "2026-12-16 17:45",
+   "age_label": "14分钟前",
+   "detail": "补充页：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件；最近写入 research-work/ops_ovn_v4_amend1_20261216/送审说明.md 17:45"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-16 17:37：裁定：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件（2026-12-16 伦敦 17:4x，审核员）",
+   "status": "最近裁定 12-16 17:47：裁定：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件（2026-12-16 伦敦 17:4x，审核员）",
    "src": "rulings/ovn_v4_amend1_shadow-review.md",
    "src_short": "ovn_v4_amend1_shadow-review.md",
-   "ts": "2026-12-16 17:37",
-   "age_label": "7分钟前",
-   "detail": "最近裁定 12-16 17:37：裁定：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件（2026-12-16 伦敦 17:4x，审核员）"
+   "ts": "2026-12-16 17:47",
+   "age_label": "12分钟前",
+   "detail": "最近裁定 12-16 17:47：裁定：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件（2026-12-16 伦敦 17:4x，审核员）"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261216.md",
    "src_short": "状态_20261216.md",
-   "ts": "2026-12-16 08:59",
-   "age_label": "8小时前",
+   "ts": "2026-12-16 17:47",
+   "age_label": "12分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 3,
    "risk": "1%E=$10",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-16 17:45:01",
+  "last": "2026-12-16 18:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -177,7 +177,7 @@
    "shadow": false
   },
   {
-   "t": "2026-12-16 17:37",
+   "t": "2026-12-16 17:47",
    "who": "审核员",
    "v": "裁定",
    "sym": "",

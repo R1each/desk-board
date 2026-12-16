@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-15 23:07:01",
+ "asof": "2026-12-16 00:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 14",
  "paper": true,
@@ -12,13 +12,13 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "on_duty",
-   "status": "预登记修订：ibs_meanrev 与 opt_ibs_pilot 同标的共存；最近写入 research-work/tests/cx_fix_pilots_test.py 22:58",
-   "src": "research-work/tests/cx_fix_pilots_test.py",
-   "src_short": "cx_fix_pilots_test.py",
-   "ts": "2026-12-15 22:58",
-   "age_label": "8分钟前",
-   "detail": "预登记修订：ibs_meanrev 与 opt_ibs_pilot 同标的共存；最近写入 research-work/tests/cx_fix_pilots_test.py 22:58"
+   "state": "unknown",
+   "status": "无今日记录",
+   "src": "",
+   "src_short": "",
+   "ts": "",
+   "age_label": "无数据",
+   "detail": "无今日记录"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/ovn_v4_limit-review.md",
    "src_short": "ovn_v4_limit-review.md",
    "ts": "2026-12-15 22:58",
-   "age_label": "8分钟前",
+   "age_label": "1小时前",
    "detail": "最近裁定 12-15 22:58：裁定：ovn_pilot v4 入场限价 3bp（2026-12-15 伦敦 22:4x，审核员）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261215.md",
    "src_short": "状态_20261215.md",
    "ts": "2026-12-15 22:59",
-   "age_label": "7分钟前",
+   "age_label": "1小时前",
    "detail": "21:40 巡检（21:49 伦敦）：sha：12 个文件与 HANDOFF 总表一致（alt a6685508、common a27588f6、crypto 728572a7、eq_short 6aa64e9d、flatten bd18efee、ibs …"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "23:05"
+   "state_mtime": "00:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "23:06"
+   "state_mtime": "00:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-15 23:07:01",
+  "last": "2026-12-16 00:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -135,127 +135,6 @@
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [
-  {
-   "t": "2026-12-15 17:10",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：crypto_eq_short_pilot 预登记补充页 amend3（反向 ETF 替代腿的样本与判定）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 17:10",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：2026-12-14 晚间两处异常（审核员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 17:10",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "规则同步清单裁定：2026-12-14（11 条）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 17:10",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核：crypto_eq_short_pilot v1（加密相关股/ETF 做空试跑，0.5%E）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 21:40",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "巡检（21:49 伦敦）：sha：12 个文件与 HANDOFF 总表一致（alt a6685508、common a27588f6、crypto 728572a7、eq_short 6aa64e9d、flatten bd18efee、ibs 65c7ebe6、noise 38ed7a8e、opp_scan e4b2…",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:02",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot_v1_amend2_20261215.md：opt_ibs_pilot v1 补充页 amend2（2026-12-15，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:30",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_pilot_v4_limit_20261215.md：预登记修订 ovn_pilot v4：入场改限价（滑点上限 3bp），覆盖 ovn_up_pilot 和 ovn_down_pilot（2026-12-15 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:31",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ibs_opt_ibs_coexist_20261215.md：预登记修订：ibs_meanrev 与 opt_ibs_pilot 同标的共存（2026-12-15 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:33",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot v1 amend2 预登记审核（审核员，2026-12-15 22:04 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:48",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "规则同步清单裁定：2026-12-15（8 条）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:57",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ibs_meanrev × opt_ibs_pilot 同标的共存 预登记审核（审核员，2026-12-15 22:40 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-15 22:58",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：ovn_pilot v4 入场限价 3bp（2026-12-15 伦敦 22:4x，审核员）",
-   "desk": true,
-   "shadow": false
-  }
- ],
- "n_today": 12
+ "today_events": [],
+ "n_today": 0
 }

@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-17 01:07:01",
+ "asof": "2026-12-17 02:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 14",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记补页 3：winrate_push supp3 — 补量腿并进 ovn_pilot，四只今晚一起上；最近写入 research-work/volume_push_20261217/trades_K3_crypto_xs_reversal.csv 01:06",
-   "src": "research-work/volume_push_20261217/trades_K3_crypto_xs_reversal.csv",
-   "src_short": "trades_K3_crypto_xs_reversal.csv",
-   "ts": "2026-12-17 01:06",
-   "age_label": "刚刚",
-   "detail": "预登记补页 3：winrate_push supp3 — 补量腿并进 ovn_pilot，四只今晚一起上；最近写入 research-work/volume_push_20261217/trades_K3_crypto_xs_reversal.csv 01:06"
+   "status": "补页：volume_winrate_bundle supp2 — 按裁定分期部署；最近写入 research-work/ops_ibs_expand1_20261217/snap_after_ibsext.json 01:44",
+   "src": "research-work/ops_ibs_expand1_20261217/snap_after_ibsext.json",
+   "src_short": "snap_after_ibsext.json",
+   "ts": "2026-12-17 01:44",
+   "age_label": "22分钟前",
+   "detail": "补页：volume_winrate_bundle supp2 — 按裁定分期部署；最近写入 research-work/ops_ibs_expand1_20261217/snap_after_ibsext.json 01:44"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-17 00:55：代码审：ovn_pilot_with_fill.py（补量腿并入 ovn_pilot）+ prereg/winrate_push_supp3_20261217.md（审核员，20…",
-   "src": "rulings/ovn_fill_pilot_code-review.md",
-   "src_short": "ovn_fill_pilot_code-review.md",
-   "ts": "2026-12-17 00:55",
-   "age_label": "11分钟前",
-   "detail": "最近裁定 12-17 00:55：代码审：ovn_pilot_with_fill.py（补量腿并入 ovn_pilot）+ prereg/winrate_push_supp3_20261217.md（审核员，20…"
+   "status": "最近裁定 12-17 01:37：代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只",
+   "src": "rulings/ops_ibs_expand1_flatten_code-review.md",
+   "src_short": "ops_ibs_expand1_flatten_code-review.md",
+   "ts": "2026-12-17 01:37",
+   "age_label": "29分钟前",
+   "detail": "最近裁定 12-17 01:37：代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261217.md",
    "src_short": "状态_20261217.md",
-   "ts": "2026-12-17 01:05",
-   "age_label": "1分钟前",
+   "ts": "2026-12-17 01:44",
+   "age_label": "22分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "01:05"
+   "state_mtime": "02:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "01:06"
+   "state_mtime": "02:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-17 01:07:01",
+  "last": "2026-12-17 02:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -225,7 +225,67 @@
    "txt": "代码审：ovn_pilot_with_fill.py（补量腿并入 ovn_pilot）+ prereg/winrate_push_supp3_20261217.md（审核员，2026-12-17 伦敦 01:0x）",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-17 01:10",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "volume_winrate_bundle_20261217.md：预登记：加量 + 提胜率打包 volume_winrate_bundle（策略研究员，2026-12-17 伦敦 01:2x）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-17 01:11",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "volume_winrate_bundle_supp1_20261217.md：补页：volume_winrate_bundle supp1 — F3 改为只记影子（策略研究员，2026-12-17 伦敦 01:1x）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-17 01:17",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "裁定：volume_winrate_bundle_20261217 ＋ supp1",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-17 01:21",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "volume_winrate_bundle_20261217_supp2_deploy.md：补页：volume_winrate_bundle supp2 — 按裁定分期部署（策略研究员，2026-12-17 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-17 01:29",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "代码审：ibs_ext_pilot 第一期（12 只）＋ supp2_deploy",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-17 01:37",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 9
+ "n_today": 15
 }

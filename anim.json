@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-17 22:15:01",
+ "asof": "2026-12-17 22:30:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 9",
  "paper": true,
@@ -17,7 +17,7 @@
    "src": "research-work/ovn_livequote_20261217/selftest_sb/tmpj86aq8kl/ovn_down_pilot_state.json",
    "src_short": "ovn_down_pilot_state.json",
    "ts": "2026-12-17 22:04",
-   "age_label": "10分钟前",
+   "age_label": "25分钟前",
    "detail": "预登记修订：ovn 入场限价基准改用实时报价；最近写入 research-work/ovn_livequote_20261217/selftest_sb/tmpj86aq8kl/ovn_down_pilot_state.json 22:04"
   },
   {
@@ -27,7 +27,7 @@
    "src": "rulings/ovn_pilot_v4_amend2_livequote_20261217-review.md",
    "src_short": "ovn_pilot_v4_amend2_livequote_20261217-review.md",
    "ts": "2026-12-17 22:04",
-   "age_label": "10分钟前",
+   "age_label": "25分钟前",
    "detail": "最近裁定 12-17 22:04：prereg/ovn_pilot_v4_amend2_livequote_20261217.md 审核裁定（审核员，2026-12-17 22:01 伦敦）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261217.md",
    "src_short": "状态_20261217.md",
    "ts": "2026-12-17 22:04",
-   "age_label": "10分钟前",
+   "age_label": "25分钟前",
    "detail": "21:40 巡检（执行运维，21:5x 伦敦）：sha 与 code/HANDOFF.md 文末最新条目一致：ovn_pilot 0e96e056、ibs_ext_pilot dc3db558、flatten_1555 a5591ec0、ibs_meanrev c7…"
   }
  ],
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 8,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-17 22:15:01",
+  "last": "2026-12-17 22:30:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,

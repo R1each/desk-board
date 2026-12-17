@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-17 14:45:01",
+ "asof": "2026-12-17 15:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 5",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "补页：volume_winrate_bundle supp2 — 按裁定分期部署；最近写入 research-work/notes/夜间窗口机会_20261217.md 02:17",
-   "src": "research-work/notes/夜间窗口机会_20261217.md",
-   "src_short": "夜间窗口机会_20261217.md",
-   "ts": "2026-12-17 02:17",
-   "age_label": "12小时前",
-   "detail": "补页：volume_winrate_bundle supp2 — 按裁定分期部署；最近写入 research-work/notes/夜间窗口机会_20261217.md 02:17"
+   "status": "补页：volume_winrate_bundle supp2 — 按裁定分期部署；最近写入 research-work/ops_ovnfill_golive_sb_20261217/snap_after.json 14:59",
+   "src": "research-work/ops_ovnfill_golive_sb_20261217/snap_after.json",
+   "src_short": "snap_after.json",
+   "ts": "2026-12-17 14:59",
+   "age_label": "刚刚",
+   "detail": "补页：volume_winrate_bundle supp2 — 按裁定分期部署；最近写入 research-work/ops_ovnfill_golive_sb_20261217/snap_after.json 14:59"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-17 01:37：代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只",
-   "src": "rulings/ops_ibs_expand1_flatten_code-review.md",
-   "src_short": "ops_ibs_expand1_flatten_code-review.md",
-   "ts": "2026-12-17 01:37",
-   "age_label": "13小时前",
-   "detail": "最近裁定 12-17 01:37：代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只"
+   "status": "最近裁定 12-17 14:58：ovn_fill_pilot GO_LIVE dry 证据裁定（审核员，2026-12-17 15:00 伦敦）",
+   "src": "rulings/ovn_fill_pilot_golive_evidence-ruling.md",
+   "src_short": "ovn_fill_pilot_golive_evidence-ruling.md",
+   "ts": "2026-12-17 14:58",
+   "age_label": "1分钟前",
+   "detail": "最近裁定 12-17 14:58：ovn_fill_pilot GO_LIVE dry 证据裁定（审核员，2026-12-17 15:00 伦敦）"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261217.md",
    "src_short": "状态_20261217.md",
-   "ts": "2026-12-17 09:11",
-   "age_label": "5小时前",
+   "ts": "2026-12-17 14:59",
+   "age_label": "刚刚",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 3,
    "risk": "1%E=$10",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-17 14:45:01",
+  "last": "2026-12-17 15:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -285,7 +285,17 @@
    "txt": "代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-17 14:58",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "ovn_fill_pilot GO_LIVE dry 证据裁定（审核员，2026-12-17 15:00 伦敦）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 15
+ "n_today": 16
 }

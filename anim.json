@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-16 23:07:01",
+ "asof": "2026-12-17 00:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 14",
  "paper": true,
@@ -12,13 +12,13 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "on_duty",
-   "status": "预登记补页：胜率优化 rule13 amend2 supp1；最近写入 research-work/ops_ovn_rule13_downhold_20261216/送审说明.md 22:45",
-   "src": "research-work/ops_ovn_rule13_downhold_20261216/送审说明.md",
-   "src_short": "送审说明.md",
-   "ts": "2026-12-16 22:45",
-   "age_label": "21分钟前",
-   "detail": "预登记补页：胜率优化 rule13 amend2 supp1；最近写入 research-work/ops_ovn_rule13_downhold_20261216/送审说明.md 22:45"
+   "state": "unknown",
+   "status": "无今日记录",
+   "src": "",
+   "src_short": "",
+   "ts": "",
+   "age_label": "无数据",
+   "detail": "无今日记录"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/winrate_rule13_amend2_code-review.md",
    "src_short": "winrate_rule13_amend2_code-review.md",
    "ts": "2026-12-16 22:47",
-   "age_label": "19分钟前",
+   "age_label": "1小时前",
    "detail": "最近裁定 12-16 22:47：代码审：ovn_down rule13 amend2 + supp1（执行运维送审，2026-12-16 伦敦 22:4x，审核员）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261216.md",
    "src_short": "状态_20261216.md",
    "ts": "2026-12-16 22:58",
-   "age_label": "8分钟前",
+   "age_label": "1小时前",
    "detail": "21:40 巡检（执行运维，21:5x 伦敦）：sha 全部与 HANDOFF 最新条目一致：alt a6685508、common 5a7ec119、crypto 728572a7、crypto_eq_short 6aa64e9d、flatten 55551d8c…"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "23:05"
+   "state_mtime": "00:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "23:06"
+   "state_mtime": "00:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-16 23:07:01",
+  "last": "2026-12-17 00:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -135,177 +135,6 @@
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [
-  {
-   "t": "2026-12-16 08:59",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：flatten_1555 登记 crypto_eq_short_pilot 仓位 + zero_fill_2h 识别 skip_slip（2026-12-16 送审）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 17:34",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ibs_opt_ibs_coexist_amend1_20261216.md：补充页：ibs_meanrev × opt_ibs_pilot 同标的共存 amend1（2026-12-16 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 17:34",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_pilot_v4_amend1_shadow_20261216.md：补充页：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件（2026-12-16 伦敦，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 17:36",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：ibs_meanrev × opt_ibs_pilot 同标的共存 amend1（2026-12-16 送审）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 17:47",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：ovn_pilot v4 amend1 — 被挡信号影子记账 + 升级条件（2026-12-16 伦敦 17:4x，审核员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 21:40",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "巡检（执行运维，21:5x 伦敦）：sha 全部与 HANDOFF 最新条目一致：alt a6685508、common 5a7ec119、crypto 728572a7、crypto_eq_short 6aa64e9d、flatten 55551d8c、ibs 38e68821、noise 38ed7a8e、opt…",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 21:57",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot_v1_amend3_20261216.md：预登记修订：opt_ibs_pilot v1 amend3（2026-12-16，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:00",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot v1 amend3（2026-12-16，流动性过滤 LSR）预登记审核（审核员，2026-12-16 22:05 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:01",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot_v1_amend4_20261216.md：预登记修订：opt_ibs_pilot v1 amend4（2026-12-16，流动性只记录版，策略研究员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:02",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs_pilot v1 amend4（2026-12-16，流动性只记录版）预登记复核（审核员，2026-12-16 22:05 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:14",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "opt_ibs amend4 代码送审复核（审核员，2026-12-16 22:16 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:27",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_rule13_amend_20261216.md：预登记修订：胜率优化 rule13 amend1（2026-12-16 伦敦 22:2x，Nova 起草；22:3x 策略研究员修订）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:28",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：winrate_rule13 amend1 — ovn_down 低开持有到 15:50–15:55 ET 卖出（2026-12-16 伦敦 22:3x，审核员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:30",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_rule13_amend2_20261216.md：预登记修订补页：胜率优化 rule13 amend2 — ovn_down 低开持有到收盘前卖出，小额真实试跑（策略研究员，2026-12-16 伦敦 22:3x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:32",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_rule13_amend2_supp1_20261216.md：预登记补页：胜率优化 rule13 amend2 supp1（策略研究员，2026-12-16 伦敦 22:3x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:33",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：winrate_rule13 amend2 — ovn_down 低开持有到收盘前卖出，小额真实试跑（2026-12-16 伦敦 22:3x，审核员）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-16 22:47",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "代码审：ovn_down rule13 amend2 + supp1（执行运维送审，2026-12-16 伦敦 22:4x，审核员）",
-   "desk": true,
-   "shadow": false
-  }
- ],
- "n_today": 17
+ "today_events": [],
+ "n_today": 0
 }

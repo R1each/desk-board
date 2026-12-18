@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-18 22:15:01",
+ "asof": "2026-12-18 22:30:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ops_bookrisk_race_20261218/selftest_run/status/.flatten_closing.json 22:12",
-   "src": "research-work/ops_bookrisk_race_20261218/selftest_run/status/.flatten_closing.json",
-   "src_short": ".flatten_closing.json",
-   "ts": "2026-12-18 22:12",
-   "age_label": "2分钟前",
-   "detail": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ops_bookrisk_race_20261218/selftest_run/status/.flatten_closing.json 22:12"
+   "status": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ops_bookrisk_race_20261218/selftest_run/status/noise_qqq_pilot_state.json 22:22",
+   "src": "research-work/ops_bookrisk_race_20261218/selftest_run/status/noise_qqq_pilot_state.json",
+   "src_short": "noise_qqq_pilot_state.json",
+   "ts": "2026-12-18 22:22",
+   "age_label": "7分钟前",
+   "detail": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ops_bookrisk_race_20261218/selftest_run/status/noise_qqq_pilot_state.json 22:22"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-18 22:03：裁定：ovn_up_pilot 满 20 笔正式裁定（审核员，2026-12-18 22:03 伦敦）",
-   "src": "rulings/ovn_up_pilot-20fills-ruling-20261218.md",
-   "src_short": "ovn_up_pilot-20fills-ruling-20261218.md",
-   "ts": "2026-12-18 22:03",
-   "age_label": "11分钟前",
-   "detail": "最近裁定 12-18 22:03：裁定：ovn_up_pilot 满 20 笔正式裁定（审核员，2026-12-18 22:03 伦敦）"
+   "status": "最近裁定 12-18 22:21：代码审：research-work/ops_bookrisk_race_20261218/（12-18 20:54 全台在险误报 $517.85 修复，审核员，2026-12-1…",
+   "src": "rulings/ops_bookrisk_race_20261218_code-review.md",
+   "src_short": "ops_bookrisk_race_20261218_code-review.md",
+   "ts": "2026-12-18 22:21",
+   "age_label": "8分钟前",
+   "detail": "最近裁定 12-18 22:21：代码审：research-work/ops_bookrisk_race_20261218/（12-18 20:54 全台在险误报 $517.85 修复，审核员，2026-12-1…"
   },
   {
    "name": "执行运维",
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261218.md",
    "src_short": "状态_20261218.md",
-   "ts": "2026-12-18 21:56",
-   "age_label": "18分钟前",
+   "ts": "2026-12-18 22:22",
+   "age_label": "7分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 10,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-18 22:15:01",
+  "last": "2026-12-18 22:30:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 1,
@@ -1275,7 +1275,17 @@
    "txt": "裁定：ovn_up_pilot 满 20 笔正式裁定（审核员，2026-12-18 22:03 伦敦）",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-18 22:21",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "代码审：research-work/ops_bookrisk_race_20261218/（12-18 20:54 全台在险误报 $517.85 修复，审核员，2026-12-18 伦敦 22:1x）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 113
+ "n_today": 114
 }

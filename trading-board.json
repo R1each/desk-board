@@ -12951,6 +12951,305 @@
    "time_stop_threshold": 0.00014333,
    "unit": "tokens",
    "valid_until": "2026-12-17T15:47:48Z"
+  },
+  {
+   "booked_at": "2026-12-17T16:25:24Z",
+   "booked_close_at": "2026-12-17T17:21:25Z",
+   "booked_close_by": "patch481 determined_booking_auto",
+   "booked_fill_at": "2026-12-17T16:33:55Z",
+   "booked_fill_by": "patch481 determined_booking_auto",
+   "booking_snapshot_price": 0.0001961,
+   "booking_snapshot_time": "2026-12-17T16:23:15Z",
+   "breakeven_armed": true,
+   "breakeven_exit": false,
+   "breakeven_snapshot_at": "2026-12-17T17:18:41Z",
+   "breakeven_sync": {
+    "patch": 542,
+    "source": "pending_watch.jsonl"
+   },
+   "cost_model_v3": {
+    "dex": "geckoterminal-stale-guard",
+    "drag_pct": 2.199,
+    "fee_in_pct": 1.1,
+    "fee_out_pct": 1.0,
+    "impact_in_pct": 0.054,
+    "impact_out_pct": 0.045,
+    "model": "v3_tiered"
+   },
+   "dex": "geckoterminal-stale-guard",
+   "dex_note": "dex missing in draft/gate snapshot; not fabricated",
+   "direction": "long",
+   "effective_stop": 0.00021471,
+   "entry": 0.0002105,
+   "entry_h1_change_pct": 52.33,
+   "entry_liquidity_usd": 29962.04,
+   "entry_m5_change_pct": -11.06,
+   "entry_time": "2026-12-17T16:31:41Z",
+   "entry_volume_spike_x": 7.9808,
+   "exit_liquidity_usd": 36501.4342,
+   "exit_price": 0.0003131618479426488,
+   "exit_reason": "target_hit (first position snapshot $0.0003131618479426488 at 2026-12-17T17:18:41Z, price +48.77% vs fill $0.0002105 (pnl +48.77%, long), stop $0.00016472, target $0.00028826, liquidity $36501.4342; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-17T17:18:41Z; patch481 auto-book",
+   "exit_time": "2026-12-17T17:18:41Z",
+   "exit_trigger_stop": 0.00016472,
+   "exp_id": "EXP-581",
+   "fee_model": "B",
+   "fill_note": "TRIGGER_DETERMINED 2026-12-17T16:31:41Z first post-booking snapshot $0.0002105 (+2.23% vs planned entry $0.0002059, liquidity $30327.57); auto-booked fill by patch481 at sync, executor do not repeat",
+   "fill_price": 0.0002105,
+   "liquidity_usd": 29252.86,
+   "live_adj_gbp": 2.7,
+   "low_liq_exit": false,
+   "m3_gbp": 2.89,
+   "max_hold_until": "2026-12-17T20:23:35Z",
+   "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+   "pair": "AF459DzBPfEW2TofaFi7xNJBCTqHBSGsWRcNW1jtBU8P",
+   "planned_entry": 0.0002059,
+   "planned_risk_gbp": 6.2235,
+   "position_gbp": 6.22,
+   "prebook_guard": {
+    "action": "book as planned",
+    "booking": {
+     "action": "pending"
+    },
+    "deviation_pct": -4.76,
+    "flags": [],
+    "ok": true,
+    "sizing": {
+     "liquidity_usd": 29252.86,
+     "loss_fraction": 1.0,
+     "ok": true,
+     "oversized": false,
+     "planned_risk_gbp": 6.2235,
+     "position_gbp": 6.22,
+     "resized_position_gbp": 6.22,
+     "tier": "20k-30k_total_loss",
+     "worst_case_loss_gbp": 6.22
+    },
+    "snapshot_age_s": 75
+   },
+   "qty": 38708.79,
+   "realised_gbp": 3.03,
+   "reviewer": "风控 gate PASS 2026-12-17T16:24:30Z",
+   "risk_gbp_actual": 6.22,
+   "round_id": "2026-12-17-1619",
+   "signal_deadline": "2026-12-17T16:35:24Z",
+   "size": 38708.79,
+   "status": "closed",
+   "stop": 0.00016472,
+   "symbol": "SUPERBOWL",
+   "target": 0.00028826,
+   "time_stop_at": "2026-12-17T17:31:41Z",
+   "time_stop_price": 0.00022649,
+   "time_stop_threshold": 0.00022649,
+   "unit": "tokens",
+   "valid_until": "2026-12-17T20:23:35Z"
+  },
+  {
+   "booked_at": "2026-12-17T17:35:45Z",
+   "booked_close_at": "2026-12-17T17:38:48Z",
+   "booked_close_by": "patch481 determined_booking_auto",
+   "breakeven_exit": false,
+   "cost_model_v3": {
+    "dex": "raydium",
+    "drag_pct": 1.278,
+    "fee_in_pct": 0.25,
+    "fee_out_pct": 0.25,
+    "impact_in_pct": 0.36,
+    "impact_out_pct": 0.418,
+    "model": "v3_tiered"
+   },
+   "dex": "raydium",
+   "direction": "long",
+   "entry": 0.0003049,
+   "entry_fields_backfill563": {
+    "fetched_at": "2026-12-17T17:30:04Z",
+    "fields": [
+     "entry_m5_change_pct",
+     "entry_h1_change_pct"
+    ],
+    "patch": 664,
+    "source": "decisions.jsonl recheck"
+   },
+   "entry_h1_change_pct": 64.98,
+   "entry_liquidity_usd": 37162.95,
+   "entry_m5_change_pct": 5.37,
+   "entry_time": "2026-12-17T17:31:46Z",
+   "entry_volume_spike_x": 7.281,
+   "exit_liquidity_usd": 31996.59,
+   "exit_price": 0.0002292,
+   "exit_reason": "stop_hit (first position snapshot $0.0002292 at 2026-12-17T17:36:41Z, price -24.83% vs fill $0.0003049 (pnl -24.83%, long), stop $0.00024392, target $0.00042686, liquidity $31996.59; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-17T17:36:41Z; patch481 auto-book",
+   "exit_time": "2026-12-17T17:36:41Z",
+   "exit_trigger_stop": 0.00024392,
+   "exp_id": "EXP-582",
+   "fee_model": "B",
+   "fill_note": "booking snapshot $0.0003049 in trigger band (planned entry $0.0003101, deviation 1.68%); auto-converted pending->fill by patch476/505 at sync (art.32/37/65), executor do not repeat",
+   "fill_price": 0.0003049,
+   "live_adj_gbp": -13.51,
+   "low_liq_exit": false,
+   "m3_gbp": -13.32,
+   "max_hold_until": "2026-12-17T21:33:04Z",
+   "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+   "name": "SUPERBOWL",
+   "pair": "AF459DzBPfEW2TofaFi7xNJBCTqHBSGsWRcNW1jtBU8P",
+   "planned_entry": 0.0003101,
+   "position_gbp": 51.04,
+   "prebook_guard": {
+    "action": "refresh entry to gate price, then book fill now at booking snapshot (art.32); do not hang pending_trigger",
+    "booking": {
+     "action": "fill",
+     "deviation_pct": 0.0,
+     "fill_price": 0.0003049
+    },
+    "deviation_pct": -1.68,
+    "flags": [
+     "STALE_SNAPSHOT_REPULL"
+    ],
+    "ok": false,
+    "refreshed": {
+     "entry": 0.0003049,
+     "qty": 219292.88,
+     "stop": 0.00024392,
+     "target": 0.00042686,
+     "time_stop_price": 0.00033539
+    },
+    "sizing": {
+     "liquidity_usd": 36849.14,
+     "loss_fraction": 0.55,
+     "ok": true,
+     "oversized": false,
+     "planned_risk_gbp": 28.0737,
+     "position_gbp": 51.04,
+     "resized_position_gbp": 51.04,
+     "tier": "30k-50k_gap55",
+     "tier_position_gbp": 51.04,
+     "undersized": false,
+     "worst_case_loss_gbp": 28.07
+    },
+    "snapshot_age_s": 188
+   },
+   "qty": 219292.88,
+   "realised_gbp": -12.67,
+   "risk_gbp": 28.07,
+   "size": 219292.88,
+   "status": "closed",
+   "stop": 0.00024392,
+   "symbol": "SUPERBOWL",
+   "target": 0.00042686,
+   "time_stop_at": "2026-12-17T18:31:46Z",
+   "time_stop_price": 0.00033539,
+   "time_stop_threshold": 0.00033539,
+   "unit": "tokens",
+   "valid_until": "2026-12-17T21:33:04Z"
+  },
+  {
+   "booked_at": "2026-12-18T01:20:44Z",
+   "dex": "pumpswap",
+   "direction": "long",
+   "entry": 0.0001044,
+   "entry_buy_share_h24": 0.5837,
+   "entry_fields_backfill563": {
+    "fetched_at": "2026-12-18T01:15:48Z",
+    "fields": [
+     "entry_buy_share_h24",
+     "entry_m5_change_pct",
+     "entry_h1_change_pct"
+    ],
+    "patch": 664,
+    "source": "candidates.jsonl+decisions.jsonl recheck"
+   },
+   "entry_h1_change_pct": -1.84,
+   "entry_liquidity_usd": 24526.66,
+   "entry_m5_change_pct": -1.66,
+   "entry_time": "2026-12-18T01:16:48Z",
+   "entry_volume_spike_x": 0.59,
+   "exp_id": "EXP-584",
+   "fee_model": "B",
+   "fill_note": "booking snapshot $0.0001044 in trigger band (planned entry $0.0001024, deviation 1.95%); auto-converted pending->fill by patch476/505 at sync (art.32/37/65), executor do not repeat",
+   "fill_price": 0.0001044,
+   "max_hold_until": "2026-12-18T05:17:16Z",
+   "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
+   "name": "DOOM",
+   "pair": "FnQZftTbLr7YUCyfozG1jatS39MVn6eELXFD47ByRfQg",
+   "planned_entry": 0.0001024,
+   "position_gbp": 6.18,
+   "prebook_guard": {
+    "action": "refresh entry to gate price, then book fill now at booking snapshot (art.32); do not hang pending_trigger",
+    "booking": {
+     "action": "fill",
+     "deviation_pct": 0.0,
+     "fill_price": 0.0001044
+    },
+    "deviation_pct": 1.95,
+    "flags": [
+     "STALE_SNAPSHOT_REPULL"
+    ],
+    "ok": false,
+    "refreshed": {
+     "entry": 0.0001044,
+     "qty": 77545.98,
+     "stop": 8.352000000000001e-05,
+     "target": 0.00014616,
+     "time_stop_price": 0.00011484000000000002
+    },
+    "sizing": {
+     "adverse_refresh": false,
+     "adverse_severe": false,
+     "booking_default_risk_pct": 0.5,
+     "draft_default_risk_pct": 0.5,
+     "effective_planned_risk_gbp": 6.18,
+     "frozen_pool": false,
+     "liquidity_usd": 24760.42,
+     "loss_fraction": 1.0,
+     "ok": true,
+     "oversized": false,
+     "planned_risk_gbp": 6.18,
+     "position_gbp": 6.18,
+     "rebased_planned_risk_gbp": 6.18,
+     "resized_position_gbp": 6.18,
+     "risk_multiplier": 1.0,
+     "tier": "20k-30k_total_loss",
+     "tier_position_gbp": 6.18,
+     "tier_rebased": false,
+     "undersized": false,
+     "worst_case_loss_gbp": 6.18
+    },
+    "snapshot_age_s": 234
+   },
+   "qty": 77545.98,
+   "risk_gbp": 6.18,
+   "size": 77545.98,
+   "status": "closed",
+   "stop": 8.352000000000001e-05,
+   "symbol": "DOOM",
+   "target": 0.00014616,
+   "time_stop_at": "2026-12-18T02:16:48Z",
+   "time_stop_price": 0.00011484000000000002,
+   "time_stop_threshold": 0.00011484000000000002,
+   "valid_until": "2026-12-18T05:17:16Z",
+   "unit": "tokens",
+   "exit_liquidity_usd": 23939.61,
+   "low_liq_exit": false,
+   "exit_price": 9.894e-05,
+   "exit_trigger_stop": 8.352000000000001e-05,
+   "breakeven_exit": false,
+   "exit_time": "2026-12-18T05:18:07Z",
+   "exit_reason": "max_hold (first position snapshot $9.894e-05 at 2026-12-18T05:18:07Z, price -5.23% vs fill $0.0001044 (pnl -5.23%, long), stop $8.352000000000001e-05, target $0.00014616, liquidity $23939.61; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-18T05:18:07Z; patch481 auto-book",
+   "realised_gbp": -0.32,
+   "m3_gbp": -0.47,
+   "live_adj_gbp": -0.66,
+   "cost_model_v3": {
+    "model": "v3_tiered",
+    "drag_pct": 2.434,
+    "fee_in_pct": 1.15,
+    "fee_out_pct": 1.15,
+    "impact_in_pct": 0.066,
+    "impact_out_pct": 0.068,
+    "dex": "pumpswap"
+   },
+   "booked_close_at": "2026-12-18T05:18:54Z",
+   "booked_close_by": "patch481 determined_booking_auto"
   }
  ],
  "equity_history": [
@@ -13015,8 +13314,12 @@
    "equity_gbp": 1249.41
   }
  ],
- "floating_gbp": -0.3,
+ "floating_gbp": 0.0,
  "log": [
+  {
+   "text": "记账待触发（2026-12-17T17:35:28Z）：EXP-582 SUPERBOWL 做多 pending_trigger（入场 $0.0003101、止损 $0.00024808、目标 $0.00043414、时间止损价 $0.00034111、仓位 £51.04、qty 199644.08、fee_model B、entry_volume_spike_x 7.281、gate快照 $0.0003049/流动性 $36849.14、信号截止 2026-12-17T17:45:28Z、有效期至 2026-12-17T21:33:04Z）。未成交，模拟盘无真实订单。",
+   "time": "2026-12-17T17:35:28Z"
+  },
   {
    "text": "记账待触发（2026-12-17T16:25:24Z）：EXP-581 SUPERBOWL 做多 pending_trigger（入场 $0.0002059、止损 $0.00016472、目标 $0.00028826、时间止损价 $0.00022649、仓位 £6.22、qty 36642.2、fee_model B、entry_volume_spike_x 7.9808、记账快照 $0.0001961/流动性 $29252.86、信号截止 2026-12-17T16:35:24Z、有效期至 2026-12-17T20:23:35Z）。未成交，模拟盘无真实订单。",
    "time": "2026-12-17T16:25:24Z"
@@ -17115,21 +17418,56 @@
    "time": "2026-12-17T13:15:36Z"
   },
   {
-   "time": "2026-12-17T16:33:55Z",
+   "event": "补丁481 判定自动销账：EXP-581 fill（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。",
    "round_id": "determined-booking-auto-patch481",
-   "event": "补丁481 判定自动销账：EXP-581 fill（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。"
+   "time": "2026-12-17T16:33:55Z"
+  },
+  {
+   "event": "补丁481 判定自动销账：EXP-581 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。",
+   "round_id": "determined-booking-auto-patch481",
+   "time": "2026-12-17T17:21:25Z"
+  },
+  {
+   "event": "补丁476 自动转成交：EXP-582 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。",
+   "round_id": "booking-fill-auto-patch476",
+   "time": "2026-12-17T17:35:45Z"
+  },
+  {
+   "event": "补丁481 判定自动销账：EXP-582 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。",
+   "round_id": "determined-booking-auto-patch481",
+   "time": "2026-12-17T17:38:48Z"
+  },
+  {
+   "event": "补丁500/599 自动销账：EXP-583 VOID_DETERMINED 逾期未记账，已移出 pending_orders 并写入 verdicts.voided（第89条）；模拟盘，无真实订单。",
+   "round_id": "void-determined-auto-patch599",
+   "time": "2026-12-17T20:53:02Z"
+  },
+  {
+   "event": "补丁476 自动转成交：EXP-584 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。",
+   "round_id": "booking-fill-auto-patch476",
+   "time": "2026-12-18T01:20:44Z"
+  },
+  {
+   "time": "2026-12-18T05:18:54Z",
+   "round_id": "determined-booking-auto-patch481",
+   "event": "补丁481 判定自动销账：EXP-584 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-18T06:16:07Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-585 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
   }
  ],
  "members": [
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 16:42 轮次完成"
+   "status": "复盘 07:13 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "1655 轮 0 新币 0 候选"
+   "status": "0727 轮 1 新币 0 候选"
   },
   {
    "name": "看图员",
@@ -17153,76 +17491,9 @@
   }
  ],
  "pending_orders": [],
- "positions": [
-  {
-   "exp_id": "EXP-581",
-   "symbol": "SUPERBOWL",
-   "mint": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
-   "pair": "AF459DzBPfEW2TofaFi7xNJBCTqHBSGsWRcNW1jtBU8P",
-   "direction": "long",
-   "status": "open",
-   "entry": 0.0002105,
-   "stop": 0.00016472,
-   "target": 0.00028826,
-   "time_stop_price": 0.00022649,
-   "position_gbp": 6.22,
-   "qty": 38708.79,
-   "size": 38708.79,
-   "unit": "tokens",
-   "fee_model": "B",
-   "entry_volume_spike_x": 7.9808,
-   "entry_m5_change_pct": -11.06,
-   "entry_h1_change_pct": 52.33,
-   "entry_liquidity_usd": 29962.04,
-   "liquidity_usd": 29252.86,
-   "booking_snapshot_price": 0.0001961,
-   "booking_snapshot_time": "2026-12-17T16:23:15Z",
-   "booked_at": "2026-12-17T16:25:24Z",
-   "signal_deadline": "2026-12-17T16:35:24Z",
-   "valid_until": "2026-12-17T20:23:35Z",
-   "planned_risk_gbp": 6.2235,
-   "risk_gbp_actual": 6.22,
-   "prebook_guard": {
-    "ok": true,
-    "flags": [],
-    "deviation_pct": -4.76,
-    "snapshot_age_s": 75,
-    "action": "book as planned",
-    "booking": {
-     "action": "pending"
-    },
-    "sizing": {
-     "ok": true,
-     "tier": "20k-30k_total_loss",
-     "loss_fraction": 1.0,
-     "planned_risk_gbp": 6.2235,
-     "liquidity_usd": 29252.86,
-     "position_gbp": 6.22,
-     "worst_case_loss_gbp": 6.22,
-     "oversized": false,
-     "resized_position_gbp": 6.22
-    }
-   },
-   "reviewer": "风控 gate PASS 2026-12-17T16:24:30Z",
-   "round_id": "2026-12-17-1619",
-   "dex_note": "dex missing in draft/gate snapshot; not fabricated",
-   "dex": "raydium",
-   "planned_entry": 0.0002059,
-   "fill_price": 0.0002105,
-   "entry_time": "2026-12-17T16:31:41Z",
-   "booked_fill_at": "2026-12-17T16:33:55Z",
-   "booked_fill_by": "patch481 determined_booking_auto",
-   "time_stop_threshold": 0.00022649,
-   "time_stop_at": "2026-12-17T17:31:41Z",
-   "max_hold_until": "2026-12-17T20:23:35Z",
-   "fill_note": "TRIGGER_DETERMINED 2026-12-17T16:31:41Z first post-booking snapshot $0.0002105 (+2.23% vs planned entry $0.0002059, liquidity $30327.57); auto-booked fill by patch481 at sync, executor do not repeat",
-   "floating_gbp": -0.3,
-   "floating_snapshot_at": "2026-12-17T16:54:42Z",
-   "floating_price_usd": 0.0002005
-  }
- ],
+ "positions": [],
  "principal_gbp": 1000,
- "realised_gbp": 244.69,
+ "realised_gbp": 234.73,
  "sizing_policy": {
   "risk_pct": 2.25,
   "settled_closes": 28,
@@ -17236,25 +17507,25 @@
     "risk_pct_after": 2.25
    }
   ],
-  "window_progress": 7,
-  "window_gross_pnl_gbp": 39.67,
-  "window_net_pnl_gbp": 29.53,
-  "qualifying_closes": 35,
+  "window_progress": 8,
+  "window_gross_pnl_gbp": 27.0,
+  "window_net_pnl_gbp": 16.21,
+  "qualifying_closes": 36,
   "baseline_qualifying_closes": 18,
-  "total_equity_gbp": 1244.39,
+  "total_equity_gbp": 1234.73,
   "probe_risk_pct": 0.5,
-  "avg_position_gbp_last10_ge30k": 70.71,
-  "avg_position_pct_total_equity_last10_ge30k": 5.68,
+  "avg_position_gbp_last10_ge30k": 69.85,
+  "avg_position_pct_total_equity_last10_ge30k": 5.66,
   "defaults_long": {
    "probe_20k_30k": {
     "ok": true,
     "tier": "20k-30k_total_loss",
     "loss_fraction": 1.0,
-    "planned_risk_gbp": 6.222,
+    "planned_risk_gbp": 6.1737,
     "liquidity_usd": 25000.0,
-    "position_gbp": 6.22,
-    "worst_case_loss_gbp": 6.22,
-    "total_equity_gbp": 1244.39,
+    "position_gbp": 6.17,
+    "worst_case_loss_gbp": 6.17,
+    "total_equity_gbp": 1234.73,
     "default_risk_pct": 0.5,
     "ladder_risk_pct": 2.25,
     "probe": true
@@ -17263,11 +17534,11 @@
     "ok": true,
     "tier": "30k-50k_gap55",
     "loss_fraction": 0.55,
-    "planned_risk_gbp": 27.9988,
+    "planned_risk_gbp": 27.7814,
     "liquidity_usd": 40000.0,
-    "position_gbp": 50.91,
-    "worst_case_loss_gbp": 28.0,
-    "total_equity_gbp": 1244.39,
+    "position_gbp": 50.51,
+    "worst_case_loss_gbp": 27.78,
+    "total_equity_gbp": 1234.73,
     "default_risk_pct": 2.25,
     "ladder_risk_pct": 2.25,
     "probe": false
@@ -17276,11 +17547,11 @@
     "ok": true,
     "tier": "standard_divisor",
     "loss_fraction": 0.3453,
-    "planned_risk_gbp": 27.9988,
+    "planned_risk_gbp": 27.7814,
     "liquidity_usd": 60000.0,
-    "position_gbp": 81.09,
-    "worst_case_loss_gbp": 28.0,
-    "total_equity_gbp": 1244.39,
+    "position_gbp": 80.46,
+    "worst_case_loss_gbp": 27.78,
+    "total_equity_gbp": 1234.73,
     "default_risk_pct": 2.25,
     "ladder_risk_pct": 2.25,
     "probe": false
@@ -17289,24 +17560,24 @@
  },
  "sleeve": {
   "daily_brake_triggered": false,
-  "daily_realised_date": "2026-12-17",
-  "daily_realised_gbp": -13.58,
-  "daily_realised_prev_date": "2026-12-16",
-  "daily_realised_prev_gbp": 63.96,
-  "equity_gbp": 313.22,
-  "last_round": "2026-12-17T16:55:10Z",
+  "daily_realised_date": "2026-12-18",
+  "daily_realised_gbp": -0.32,
+  "daily_realised_prev_date": "2026-12-17",
+  "daily_realised_prev_gbp": -23.22,
+  "equity_gbp": 303.26,
+  "last_round": "2026-12-18T07:27:18Z",
   "last_round_candidates": 0,
-  "last_round_new": 0,
+  "last_round_new": 1,
   "principal_gbp": 100,
-  "realised_gbp": 213.22,
-  "total_candidates": 387,
-  "total_checked": 4883,
-  "total_filtered": 3680,
+  "realised_gbp": 203.26,
+  "total_candidates": 388,
+  "total_checked": 5029,
+  "total_filtered": 3821,
   "trial": "5/5",
-  "updated_at": "2026-12-17T16:55:10Z"
+  "updated_at": "2026-12-18T07:27:18Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-17T16:55:10Z",
+ "updated_at": "2026-12-18T07:27:18Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -17458,7 +17729,10 @@
    "EXP-576 SI long stop_hit 平仓 -0.42（第176笔；成交 2026-12-17T09:11:02Z $0.0002007、出场 2026-12-17T09:29:57Z $0.0001873，价格 -6.68%/盈亏 -6.68%；双口径 M3 -0.57/实盘调整 -0.76）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
    "EXP-577 SKYNET long time_stop 平仓 +1.84（第177笔；成交 2026-12-17T09:46:51Z $0.002513、出场 2026-12-17T10:47:11Z $0.002563，价格 +1.99%/盈亏 +1.99%；双口径 M3 +1.11/实盘调整 +0.92）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
    "EXP-575 MORPH long max_hold 平仓 -0.55（第178笔；成交 2026-12-17T07:56:43Z $0.0001019、出场 2026-12-17T11:50:54Z $9.286e-05，价格 -8.87%/盈亏 -8.87%；双口径 M3 -0.70/实盘调整 -0.89）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
-   "EXP-578 ON1 long stop_hit 平仓 -0.21（第179笔；成交 2026-12-17T11:51:36Z $0.0001318、出场 2026-12-17T12:20:56Z $0.0001274，价格 -3.34%/盈亏 -3.34%；双口径 M3 -0.36/实盘调整 -0.55）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。"
+   "EXP-578 ON1 long stop_hit 平仓 -0.21（第179笔；成交 2026-12-17T11:51:36Z $0.0001318、出场 2026-12-17T12:20:56Z $0.0001274，价格 -3.34%/盈亏 -3.34%；双口径 M3 -0.36/实盘调整 -0.55）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
+   "EXP-581 SUPERBOWL long target_hit 平仓 +3.03（第180笔；成交 2026-12-17T16:31:41Z $0.0002105、出场 2026-12-17T17:18:41Z $0.0003131618479426488，价格 +48.77%/盈亏 +48.77%；双口径 M3 +2.89/实盘调整 +2.70）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
+   "EXP-582 SUPERBOWL long stop_hit 平仓 -12.67（第181笔；成交 2026-12-17T17:31:46Z $0.0003049、出场 2026-12-17T17:36:41Z $0.0002292，价格 -24.83%/盈亏 -24.83%；双口径 M3 -13.32/实盘调整 -13.51）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
+   "EXP-584 DOOM long max_hold 平仓 -0.32（第182笔；成交 2026-12-18T01:16:48Z $0.0001044、出场 2026-12-18T05:18:07Z $9.894e-05，价格 -5.23%/盈亏 -5.23%；双口径 M3 -0.47/实盘调整 -0.66）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。"
   ],
   "pending": [
    "ANT 多单重审（收盘 $106.45 站回 $83，触发风控重审）"
@@ -18234,6 +18508,18 @@
     "reason": "signal window missed VOID £0: booked 2026-12-17T12:47:33Z, signal_deadline 2026-12-17T12:57:33Z, no successful snapshot in window (first 2026-12-17T13:08:56Z $0.00018999 watch, liquidity $27,778.66); 13:09:56Z $0.0002098 TRIGGER_DETERMINED invalid (patch675/CHARTER art.263), signal_window_check WINDOW_MISSED_VOID_DUE; entry $0.000206 stop $0.0001648 target $0.0002884 position £6.22 probe tier; review-booked void, executor must not book fill. Paper only, no real orders.",
     "symbol": "CIA",
     "time": "2026-12-17T13:15:36Z"
+   },
+   {
+    "exp_id": "EXP-583",
+    "reason": "watch VOID_DETERMINED 2026-12-17T20:50:45Z £0: watch VOID_DETERMINED: HOS (EXP-583) post-booking snapshot $9.554196379992325e-05 crossed stop $9.832e-05 (condition below_stop, direction long, entry $0.0001229, stop $9.832e-05, liquidity $20041.5889); executor to book void (decisions void row + board verdicts.voided + remove pending_orders) 执行员记账期限（判定后2分钟保底，补丁619）逾期未落，补丁500/599/619 sync 自动销账（第89/187/207条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "HOS",
+    "time": "2026-12-17T20:53:02Z"
+   },
+   {
+    "exp_id": "EXP-585",
+    "symbol": "JokeBear",
+    "time": "2026-12-18T06:16:07Z",
+    "reason": "gate VOID 2026-12-18T06:09:25Z £0: 流动性破$20,000可退出下限作废：预取快照06:07:51Z流动性$19,982.97，gate重拉06:09:03Z $19,972.33、06:09:13Z $19,849.12，现价$0.0001041未越止损$0.00008512、RugCheck1 dangers[]真实性其余项过只记录，看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
    }
   ]
  },

@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-18 17:45:01",
+ "asof": "2026-12-18 18:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 1",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ops_opt_ibs_amend3_20261215/sandbox_base/research-work/tests/frac_stop_test.py 17:28",
-   "src": "research-work/ops_opt_ibs_amend3_20261215/sandbox_base/research-work/tests/frac_stop_test.py",
-   "src_short": "frac_stop_test.py",
-   "ts": "2026-12-18 17:28",
-   "age_label": "16分钟前",
-   "detail": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/ops_opt_ibs_amend3_20261215/sandbox_base/research-work/tests/frac_stop_test.py 17:28"
+   "status": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/opp_weekend_20261218/ibs_hold.csv 17:47",
+   "src": "research-work/opp_weekend_20261218/ibs_hold.csv",
+   "src_short": "ibs_hold.csv",
+   "ts": "2026-12-18 17:47",
+   "age_label": "12分钟前",
+   "detail": "预登记修订：noise_qqq_pilot v1 — 单笔风险改 0.25%E，并写明判定口径；最近写入 research-work/opp_weekend_20261218/ibs_hold.csv 17:47"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-18 17:28：opt_ibs_pilot v1 amend3（2026-12-16，流动性过滤 LSR）预登记审核（审核员，2026-12-16 22:05 伦敦）",
-   "src": "rulings/opt_ibs_amend3_liq-review.md",
-   "src_short": "opt_ibs_amend3_liq-review.md",
-   "ts": "2026-12-18 17:28",
-   "age_label": "16分钟前",
-   "detail": "最近裁定 12-18 17:28：opt_ibs_pilot v1 amend3（2026-12-16，流动性过滤 LSR）预登记审核（审核员，2026-12-16 22:05 伦敦）"
+   "status": "最近裁定 12-18 17:47：审核员：规则同步 2026-12-17（4186a5b4）逐条挑错 + RULES.md 第 14 条裁定",
+   "src": "rulings/rules-sync-20261217-audit.md",
+   "src_short": "rules-sync-20261217-audit.md",
+   "ts": "2026-12-18 17:47",
+   "age_label": "12分钟前",
+   "detail": "最近裁定 12-18 17:47：审核员：规则同步 2026-12-17（4186a5b4）逐条挑错 + RULES.md 第 14 条裁定"
   },
   {
    "name": "执行运维",
@@ -37,7 +37,7 @@
    "src": "status/状态_20261218.md",
    "src_short": "状态_20261218.md",
    "ts": "2026-12-18 17:28",
-   "age_label": "16分钟前",
+   "age_label": "31分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "17:44"
+   "state_mtime": "17:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": -18.98,
-  "closed_trades": 49,
+  "total": -18.45,
+  "closed_trades": 50,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-18 17:45:01",
+  "last": "2026-12-18 18:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 1,
@@ -623,16 +623,6 @@
    "sym": "",
    "sym_short": "",
    "txt": "规则同步清单裁定：2026-12-09（12 条）+ 2026-12-10（3 条）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-18 17:28",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "prereg/ovn_pilot_v4_amend2_livequote_20261217.md 审核裁定（审核员，2026-12-17 22:01 伦敦）",
    "desk": true,
    "shadow": false
   },
@@ -1255,7 +1245,27 @@
    "txt": "risk_fixes_amend_20261209_b3.md：修正预登记：risk_fixes_amend_20261209 第 2c 条（opt_ibs 避让 ibs）口径变更（B3）",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-18 17:47",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "prereg/ovn_pilot_v4_amend2_livequote_20261217.md 审核裁定（审核员，2026-12-17 22:01 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-18 17:47",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核员：规则同步 2026-12-17（4186a5b4）逐条挑错 + RULES.md 第 14 条裁定",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 111
+ "n_today": 112
 }

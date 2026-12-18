@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-17 23:07:01",
+ "asof": "2026-12-18 00:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 9",
  "paper": true,
@@ -12,13 +12,13 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "on_duty",
-   "status": "预登记修订：ovn 入场限价基准改用实时报价；最近写入 research-work/ovn_livequote_20261217/selftest_sb/tmpj86aq8kl/ovn_down_pilot_state.json 22:04",
-   "src": "research-work/ovn_livequote_20261217/selftest_sb/tmpj86aq8kl/ovn_down_pilot_state.json",
-   "src_short": "ovn_down_pilot_state.json",
-   "ts": "2026-12-17 22:04",
-   "age_label": "1小时前",
-   "detail": "预登记修订：ovn 入场限价基准改用实时报价；最近写入 research-work/ovn_livequote_20261217/selftest_sb/tmpj86aq8kl/ovn_down_pilot_state.json 22:04"
+   "state": "unknown",
+   "status": "无今日记录",
+   "src": "",
+   "src_short": "",
+   "ts": "",
+   "age_label": "无数据",
+   "detail": "无今日记录"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/ovn_pilot_v4_amend2_livequote_20261217-review.md",
    "src_short": "ovn_pilot_v4_amend2_livequote_20261217-review.md",
    "ts": "2026-12-17 22:04",
-   "age_label": "1小时前",
+   "age_label": "2小时前",
    "detail": "最近裁定 12-17 22:04：prereg/ovn_pilot_v4_amend2_livequote_20261217.md 审核裁定（审核员，2026-12-17 22:01 伦敦）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261217.md",
    "src_short": "状态_20261217.md",
    "ts": "2026-12-17 22:04",
-   "age_label": "1小时前",
+   "age_label": "2小时前",
    "detail": "21:40 巡检（执行运维，21:5x 伦敦）：sha 与 code/HANDOFF.md 文末最新条目一致：ovn_pilot 0e96e056、ibs_ext_pilot dc3db558、flatten_1555 a5591ec0、ibs_meanrev c7…"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "23:05"
+   "state_mtime": "00:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "23:06"
+   "state_mtime": "00:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-17 23:07:01",
+  "last": "2026-12-18 00:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -135,207 +135,6 @@
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [
-  {
-   "t": "2026-12-17 00:25",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核员：规则同步 2026-12-16（3cdce4a6）逐条挑错",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:30",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_push_20261217.md：预登记：胜率冲高 winrate_push — 只做影子分组（策略研究员，2026-12-17 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:32",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：prereg/winrate_push_20261217.md（审核员，2026-12-17 伦敦 00:3x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:35",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_push_supp1_deploy_20261217.md：预登记补页：winrate_push supp1 — 补量腿 SPY/IWM/DIA/QQQ 小额真实上线 + 影子分组部署说明（策略研究员，2026-12-17 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:37",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "续审：prereg/winrate_push_supp1_deploy_20261217.md（审核员，2026-12-17 伦敦 00:4x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:46",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_push_supp2_20261217.md：预登记补页 2：winrate_push supp2 — 按标的放行补量腿，补 ibs 21:06 补挂止损冲突（策略研究员，2026-12-17 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:48",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "代码审：research-work/ops_ovnfill_20261217/（ovn_fill 共存修改，审核员，2026-12-17 伦敦 00:5x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:51",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "winrate_push_supp3_20261217.md：预登记补页 3：winrate_push supp3 — 补量腿并进 ovn_pilot，四只今晚一起上（策略研究员，2026-12-17 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 00:55",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "代码审：ovn_pilot_with_fill.py（补量腿并入 ovn_pilot）+ prereg/winrate_push_supp3_20261217.md（审核员，2026-12-17 伦敦 01:0x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 01:10",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "volume_winrate_bundle_20261217.md：预登记：加量 + 提胜率打包 volume_winrate_bundle（策略研究员，2026-12-17 伦敦 01:2x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 01:11",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "volume_winrate_bundle_supp1_20261217.md：补页：volume_winrate_bundle supp1 — F3 改为只记影子（策略研究员，2026-12-17 伦敦 01:1x）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 01:17",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "裁定：volume_winrate_bundle_20261217 ＋ supp1",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 01:21",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "volume_winrate_bundle_20261217_supp2_deploy.md：补页：volume_winrate_bundle supp2 — 按裁定分期部署（策略研究员，2026-12-17 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 01:29",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "代码审：ibs_ext_pilot 第一期（12 只）＋ supp2_deploy",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 01:37",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "代码审：ops_ibs_expand1 — flatten_1555 登记 ibs_ext_pilot 12 只",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 14:58",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_fill_pilot GO_LIVE dry 证据裁定（审核员，2026-12-17 15:00 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 21:40",
-   "who": "执行运维",
-   "v": "状态",
-   "sym": "",
-   "sym_short": "",
-   "txt": "巡检（执行运维，21:5x 伦敦）：sha 与 code/HANDOFF.md 文末最新条目一致：ovn_pilot 0e96e056、ibs_ext_pilot dc3db558、flatten_1555 a5591ec0、ibs_meanrev c75fd25f、noise_qqq c335655b、common…",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 21:56",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_fill_pilot 等待 ovn 挂单导致错过窗口裁定（审核员，2026-12-17 21:55 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 21:58",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_pilot_v4_amend2_livequote_20261217.md：预登记修订：ovn 入场限价基准改用实时报价（12(d) 执行层优化）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-17 22:04",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "prereg/ovn_pilot_v4_amend2_livequote_20261217.md 审核裁定（审核员，2026-12-17 22:01 伦敦）",
-   "desk": true,
-   "shadow": false
-  }
- ],
- "n_today": 20
+ "today_events": [],
+ "n_today": 0
 }

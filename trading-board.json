@@ -19762,7 +19762,7 @@
    "equity_gbp": 1249.41
   }
  ],
- "floating_gbp": 0.0,
+ "floating_gbp": 0.98,
  "log": [
   {
    "text": "记账待触发（2026-12-20T04:16:22Z）：EXP-669 X Money 做多 pending_trigger（批准入场 $0.0001125、记账快照 $0.0001211 deviation 7.64% 流动性 $21610.48，记账入场 $0.0001211、止损 $9.688000000000001e-05、目标 $0.00016954、时间止损价 $0.00013321、仓位 £5.81、qty 62849.71、fee_model B、entry_volume_spike_x 24、信号截止 2026-12-20T04:26:22Z、有效期至 2026-12-20T08:13:47Z）。未成交，模拟盘无真实订单。",
@@ -24718,18 +24718,28 @@
    "event": "补丁495 自动同步：EXP-670 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
    "time": "2026-12-20T06:13:37Z"
+  },
+  {
+   "time": "2026-12-20T11:25:07Z",
+   "round_id": "void-determined-auto-patch599",
+   "event": "补丁500/599 自动销账：EXP-671 VOID_DETERMINED 逾期未记账，已移出 pending_orders 并写入 verdicts.voided（第89条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-20T12:04:02Z",
+   "round_id": "determined-booking-auto-patch481",
+   "event": "补丁481 判定自动销账：EXP-672 fill（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。"
   }
  ],
  "members": [
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 07:13 轮次完成"
+   "status": "复盘 12:12 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "0725 轮 0 新币 0 候选"
+   "status": "1221 轮 0 新币 0 候选"
   },
   {
    "name": "看图员",
@@ -24753,105 +24763,196 @@
   }
  ],
  "pending_orders": [],
- "positions": [],
+ "positions": [
+  {
+   "exp_id": "EXP-672",
+   "symbol": "e/opt",
+   "name": "effective optimism",
+   "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+   "pair": "EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp",
+   "direction": "long",
+   "status": "open",
+   "round_id": "2026-12-20-1155",
+   "entry": 0.0003562,
+   "planned_entry": 0.0003358,
+   "stop": 0.00028496,
+   "target": 0.0004986799999999999,
+   "time_stop_price": 0.00039182,
+   "planned_time_stop_price": 0.00036938,
+   "position_gbp": 15.87,
+   "qty": 58365.24,
+   "unit": "tokens",
+   "dex": "pumpswap",
+   "planned_risk_gbp": 8.7292,
+   "risk_gbp_actual": 8.73,
+   "fee_model": "B",
+   "valid_until": "2026-12-20T15:57:45Z",
+   "max_hold_until": "2026-12-20T15:57:45Z",
+   "signal_deadline": "2026-12-20T12:09:06Z",
+   "booked_at": "2026-12-20T11:59:06Z",
+   "booking_snapshot_price": 0.0003272,
+   "booking_snapshot_at": "2026-12-20T11:58:35Z",
+   "entry_volume_spike_x": 7.9559,
+   "entry_m5_change_pct": 19.11,
+   "recheck_m5_change_pct": 19.11,
+   "booking_m5_change_pct": 12.02,
+   "entry_h1_change_pct": 158,
+   "entry_liquidity_usd": 43555.11,
+   "draft_liquidity_usd": 44105.63,
+   "entry_buy_share_h24": 0.5609,
+   "est_price_impact_pct": 0.0942,
+   "prebook_guard": {
+    "ok": true,
+    "flags": [],
+    "deviation_pct": -2.56,
+    "snapshot_age_s": 0,
+    "max_snapshot_age_s": 120,
+    "m5_change_pct": 12.02,
+    "entry_m5_change_pct": 19.11,
+    "action": "book as planned",
+    "booking": {
+     "action": "pending"
+    },
+    "sizing": {
+     "ok": true,
+     "tier": "30k-50k_gap55",
+     "loss_fraction": 0.55,
+     "planned_risk_gbp": 8.7292,
+     "liquidity_usd": 43555.11,
+     "position_gbp": 15.87,
+     "worst_case_loss_gbp": 8.73,
+     "oversized": false,
+     "undersized": false,
+     "tier_position_gbp": 15.87,
+     "resized_position_gbp": 15.87,
+     "tier_rebased": false,
+     "rebased_planned_risk_gbp": 8.7292,
+     "draft_default_risk_pct": 0.75,
+     "booking_default_risk_pct": 0.75,
+     "adverse_refresh": false,
+     "adverse_severe": false,
+     "frozen_pool": false,
+     "m5_exhaustion": false,
+     "entry_m5_change_pct": 19.11,
+     "effective_planned_risk_gbp": 8.7292,
+     "risk_multiplier": 1.0,
+     "concurrent_same_mint_risk_gbp": 0.0,
+     "concurrent_same_mint_exp_ids": []
+    }
+   },
+   "draft_file": "~/workspace/trading-team/TRIGGER-ORDERS-EXP-672-2026-12-20.md",
+   "fill_price": 0.0003562,
+   "entry_time": "2026-12-20T11:59:22Z",
+   "booked_fill_at": "2026-12-20T12:04:02Z",
+   "booked_fill_by": "patch481 determined_booking_auto",
+   "time_stop_threshold": 0.00039182,
+   "time_stop_at": "2026-12-20T12:59:22Z",
+   "size": 58365.24,
+   "fill_note": "TRIGGER_DETERMINED 2026-12-20T11:59:22Z first post-booking snapshot $0.0003562 (+6.08% vs planned entry $0.0003358, liquidity $45494.57); auto-booked fill by patch481 at sync, executor do not repeat",
+   "risk_gbp": 8.73,
+   "floating_gbp": 0.98,
+   "floating_snapshot_at": "2026-12-20T12:21:23Z",
+   "floating_price_usd": 0.0003782
+  }
+ ],
  "principal_gbp": 1000,
  "realised_gbp": 163.89,
  "sizing_policy": {
-  "avg_position_gbp_last10_ge30k": 27.94,
-  "avg_position_pct_total_equity_last10_ge30k": 2.4,
-  "baseline_qualifying_closes": 18,
-  "defaults_long": {
-   "probe_20k_30k": {
-    "default_risk_pct": 0.5,
-    "ladder_risk_pct": 0.75,
-    "liquidity_usd": 25000.0,
-    "loss_fraction": 1.0,
-    "ok": true,
-    "planned_risk_gbp": 5.8195,
-    "position_gbp": 5.82,
-    "probe": true,
-    "tier": "20k-30k_total_loss",
-    "total_equity_gbp": 1163.89,
-    "worst_case_loss_gbp": 5.82
-   },
-   "segment_30k_50k": {
-    "default_risk_pct": 0.75,
-    "ladder_risk_pct": 0.75,
-    "liquidity_usd": 40000.0,
-    "loss_fraction": 0.55,
-    "ok": true,
-    "planned_risk_gbp": 8.7292,
-    "position_gbp": 15.87,
-    "probe": false,
-    "tier": "30k-50k_gap55",
-    "total_equity_gbp": 1163.89,
-    "worst_case_loss_gbp": 8.73
-   },
-   "segment_50k_plus": {
-    "default_risk_pct": 0.75,
-    "ladder_risk_pct": 0.75,
-    "liquidity_usd": 60000.0,
-    "loss_fraction": 0.3453,
-    "ok": true,
-    "planned_risk_gbp": 8.7292,
-    "position_gbp": 25.28,
-    "probe": false,
-    "tier": "standard_divisor",
-    "total_equity_gbp": 1163.89,
-    "worst_case_loss_gbp": 8.73
-   }
-  },
-  "history": [
-   {
-    "action": "up",
-    "breach": false,
-    "risk_pct_after": 2.25,
-    "risk_pct_before": 1.5,
-    "window_end_exp": "EXP-558",
-    "window_pnl_gbp": 13.53
-   },
-   {
-    "action": "up",
-    "breach": false,
-    "pnl_basis": "m3_net_patch655",
-    "risk_pct_after": 3.0,
-    "risk_pct_before": 2.25,
-    "window_end_exp": "EXP-589",
-    "window_gross_pnl_gbp": 51.86,
-    "window_net_pnl_gbp": 39.5,
-    "window_pnl_gbp": 39.5
-   },
-   {
-    "action": "down",
-    "breach": false,
-    "pnl_basis": "m3_net_patch655",
-    "risk_pct_after": 1.5,
-    "risk_pct_before": 3.0,
-    "window_end_exp": "EXP-623",
-    "window_gross_pnl_gbp": -79.42,
-    "window_net_pnl_gbp": -101.5,
-    "window_pnl_gbp": -101.5
-   },
-   {
-    "action": "down",
-    "breach": false,
-    "pnl_basis": "m3_net_patch655",
-    "risk_pct_after": 0.75,
-    "risk_pct_before": 1.5,
-    "window_end_exp": "EXP-654",
-    "window_gross_pnl_gbp": 3.2,
-    "window_net_pnl_gbp": -2.41,
-    "window_pnl_gbp": -2.41
-   }
-  ],
-  "probe_risk_pct": 0.5,
-  "qualifying_closes": 63,
   "risk_pct": 0.75,
   "settled_closes": 58,
-  "total_equity_gbp": 1163.89,
+  "history": [
+   {
+    "window_end_exp": "EXP-558",
+    "window_pnl_gbp": 13.53,
+    "breach": false,
+    "action": "up",
+    "risk_pct_before": 1.5,
+    "risk_pct_after": 2.25
+   },
+   {
+    "window_end_exp": "EXP-589",
+    "window_pnl_gbp": 39.5,
+    "breach": false,
+    "window_gross_pnl_gbp": 51.86,
+    "window_net_pnl_gbp": 39.5,
+    "pnl_basis": "m3_net_patch655",
+    "action": "up",
+    "risk_pct_before": 2.25,
+    "risk_pct_after": 3.0
+   },
+   {
+    "window_end_exp": "EXP-623",
+    "window_pnl_gbp": -101.5,
+    "breach": false,
+    "window_gross_pnl_gbp": -79.42,
+    "window_net_pnl_gbp": -101.5,
+    "pnl_basis": "m3_net_patch655",
+    "action": "down",
+    "risk_pct_before": 3.0,
+    "risk_pct_after": 1.5
+   },
+   {
+    "window_end_exp": "EXP-654",
+    "window_pnl_gbp": -2.41,
+    "breach": false,
+    "window_gross_pnl_gbp": 3.2,
+    "window_net_pnl_gbp": -2.41,
+    "pnl_basis": "m3_net_patch655",
+    "action": "down",
+    "risk_pct_before": 1.5,
+    "risk_pct_after": 0.75
+   }
+  ],
+  "window_progress": 5,
   "window_gross_pnl_gbp": -18.02,
   "window_net_pnl_gbp": -19.82,
-  "window_progress": 5
+  "qualifying_closes": 63,
+  "baseline_qualifying_closes": 18,
+  "total_equity_gbp": 1164.87,
+  "probe_risk_pct": 0.5,
+  "avg_position_gbp_last10_ge30k": 27.94,
+  "avg_position_pct_total_equity_last10_ge30k": 2.4,
+  "defaults_long": {
+   "probe_20k_30k": {
+    "ok": true,
+    "tier": "20k-30k_total_loss",
+    "loss_fraction": 1.0,
+    "planned_risk_gbp": 5.8243,
+    "liquidity_usd": 25000.0,
+    "position_gbp": 5.82,
+    "worst_case_loss_gbp": 5.82,
+    "total_equity_gbp": 1164.87,
+    "default_risk_pct": 0.5,
+    "ladder_risk_pct": 0.75,
+    "probe": true
+   },
+   "segment_30k_50k": {
+    "ok": true,
+    "tier": "30k-50k_gap55",
+    "loss_fraction": 0.55,
+    "planned_risk_gbp": 8.7365,
+    "liquidity_usd": 40000.0,
+    "position_gbp": 15.88,
+    "worst_case_loss_gbp": 8.74,
+    "total_equity_gbp": 1164.87,
+    "default_risk_pct": 0.75,
+    "ladder_risk_pct": 0.75,
+    "probe": false
+   },
+   "segment_50k_plus": {
+    "ok": true,
+    "tier": "standard_divisor",
+    "loss_fraction": 0.3453,
+    "planned_risk_gbp": 8.7365,
+    "liquidity_usd": 60000.0,
+    "position_gbp": 25.3,
+    "worst_case_loss_gbp": 8.74,
+    "total_equity_gbp": 1164.87,
+    "default_risk_pct": 0.75,
+    "ladder_risk_pct": 0.75,
+    "probe": false
+   }
+  }
  },
  "sleeve": {
   "daily_brake_triggered": false,
@@ -24860,19 +24961,19 @@
   "daily_realised_prev_date": "2026-12-19",
   "daily_realised_prev_gbp": -21.22,
   "equity_gbp": 232.42,
-  "last_round": "2026-12-20T07:25:16Z",
+  "last_round": "2026-12-20T12:25:29Z",
   "last_round_candidates": 0,
-  "last_round_new": 0,
+  "last_round_new": 1,
   "principal_gbp": 100,
   "realised_gbp": 132.42,
-  "total_candidates": 419,
-  "total_checked": 5404,
-  "total_filtered": 4159,
+  "total_candidates": 422,
+  "total_checked": 5447,
+  "total_filtered": 4198,
   "trial": "5/5",
-  "updated_at": "2026-12-20T07:25:16Z"
+  "updated_at": "2026-12-20T12:25:29Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-20T07:25:16Z",
+ "updated_at": "2026-12-20T12:25:29Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -26030,6 +26131,12 @@
     "reason": "gate VOID 2026-12-20T06:07:44Z £0: VOID 价格已越止损线且真实性/流动性检查不过（池塌）：预取快照2026-12-20T06:04:29Z现价$0.000001208、流动性$1,245.98、RugCheck dangers[Low Liquidity]；gate重拉DexScreener 2026-12-20T06:07:22Z主池pumpswap现价$0.000001192（较入场$0.000128偏离-99.07%、远低于止损$0.0001024，m5 -98.98%）、流动性$1,211.74<$20,000可退出下限；RugCheck重拉score2910、danger Low Liquidity、holders284<300。复核时流动性$22,329.39/RugCheck1已失效，属复核后池塌。按现行规则覆盖（价格越止损/真实性不过才作废）作废，不得以偏离>3%重算持有挽回；看图pass只记录；仓位£5.82探针定仓本身复算一致但标的已不可退出；持仓0待触发0阶梯0.75%窗5/10当日已实现-£4.40(2026-12-20)只记录，无上限/刹车/kill-switch否决。模拟盘，绝不下真实订单。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
     "symbol": "PEPEMAS",
     "time": "2026-12-20T06:13:36Z"
+   },
+   {
+    "exp_id": "EXP-671",
+    "symbol": "e/opt",
+    "time": "2026-12-20T11:25:07Z",
+    "reason": "watch VOID_DETERMINED 2026-12-20T11:22:22Z £0: watch VOID_DETERMINED: e/opt (EXP-671) intrabar bar touch (bar high $0.00021645623851077877, bar low $0.00018705099523901007, bar close $0.00019964746716934548) crossed stop $0.00018816; post-booking snapshot $0.0002006 itself did not cross (condition below_stop, direction long, entry $0.0002352, stop $0.00018816, liquidity $33704.27); executor to book void (decisions void row + board verdicts.voided + remove pending_orders) 执行员记账期限（判定后2分钟保底，补丁619）逾期未落，补丁500/599/619 sync 自动销账（第89/187/207条），执行员勿重复。模拟盘，无真实订单。"
    }
   ]
  },

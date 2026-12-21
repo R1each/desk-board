@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-21 17:30:01",
+ "asof": "2026-12-21 17:45:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 1",
  "paper": true,
@@ -23,12 +23,12 @@
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-20 18:03：prereg/noise_qqq_pilot_v1_amend3_limit_20261220.md 审核裁定（审核员，2026-12-20 伦敦）",
-   "src": "rulings/noise_qqq_pilot_v1_amend3_limit_20261220-review.md",
-   "src_short": "noise_qqq_pilot_v1_amend3_limit_20261220-review.md",
-   "ts": "2026-12-20 18:03",
-   "age_label": "23小时前",
-   "detail": "最近裁定 12-20 18:03：prereg/noise_qqq_pilot_v1_amend3_limit_20261220.md 审核裁定（审核员，2026-12-20 伦敦）"
+   "status": "最近裁定 12-21 17:38：审核员：规则同步 2026-12-20（e09bb8c6）事后核对",
+   "src": "rulings/rules-sync-20261220-audit.md",
+   "src_short": "rules-sync-20261220-audit.md",
+   "ts": "2026-12-21 17:38",
+   "age_label": "6分钟前",
+   "detail": "最近裁定 12-21 17:38：审核员：规则同步 2026-12-20（e09bb8c6）事后核对"
   },
   {
    "name": "执行运维",
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:29"
+   "state_mtime": "17:44"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:29"
+   "state_mtime": "17:44"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:29"
+   "state_mtime": "17:44"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:29"
+   "state_mtime": "17:44"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "17:29"
+   "state_mtime": "17:44"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-21 17:30:01",
+  "last": "2026-12-21 17:45:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 1,
@@ -155,7 +155,17 @@
    "txt": "伦敦 执行运维：排查今日两次内存耗尽（OOM）并加内存保护：两次 OOM 都不是模拟盘策略脚本（code/、ops/）造成的，是巡检用的临时 python3 命令（agent 终端里的 python3 - <<'PY' 只读巡检脚本）造成的。",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-21 17:38",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核员：规则同步 2026-12-20（e09bb8c6）事后核对",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 1
+ "n_today": 2
 }

@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-21 21:45:01",
+ "asof": "2026-12-21 22:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 9",
  "paper": true,
@@ -13,12 +13,12 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "无今日记录；最近写入 research-work/fix_v22_topup_20261221/DEPLOY_V22_AND_TOPUP.md 21:44",
-   "src": "research-work/fix_v22_topup_20261221/DEPLOY_V22_AND_TOPUP.md",
-   "src_short": "DEPLOY_V22_AND_TOPUP.md",
-   "ts": "2026-12-21 21:44",
-   "age_label": "刚刚",
-   "detail": "无今日记录；最近写入 research-work/fix_v22_topup_20261221/DEPLOY_V22_AND_TOPUP.md 21:44"
+   "status": "无今日记录；最近写入 research-work/ops_sip403_20261214/livecheck/crypto_eq_short_pilot.py 21:46",
+   "src": "research-work/ops_sip403_20261214/livecheck/crypto_eq_short_pilot.py",
+   "src_short": "crypto_eq_short_pilot.py",
+   "ts": "2026-12-21 21:46",
+   "age_label": "13分钟前",
+   "detail": "无今日记录；最近写入 research-work/ops_sip403_20261214/livecheck/crypto_eq_short_pilot.py 21:46"
   },
   {
    "name": "审核员",
@@ -33,12 +33,12 @@
   {
    "name": "执行运维",
    "state": "on_duty",
-   "status": "15:05 伦敦 执行运维：排查今日两次内存耗尽（OOM）并加内存保护：两次 OOM 都不是模拟盘策略脚本（code/、ops/）造成的，是巡检用的临时 python3 命令（agent 终端里的 python3 - <<'PY' 只读巡检脚本）造成的。",
+   "status": "21:46 伦敦 执行运维：crypto_247_pilot v2.2 与 crypto_eq_short_pilot v1.4 topup 上线：来源：research-work/fix_v22_topup_20261221/（策略研究员）。基线核对 cfb61d9e / f50b77d5 未变；新版 d1ce5e78 / 90f95bd9。",
    "src": "status/状态_20261221.md",
    "src_short": "状态_20261221.md",
-   "ts": "2026-12-21 15:04",
-   "age_label": "6小时前",
-   "detail": "15:05 伦敦 执行运维：排查今日两次内存耗尽（OOM）并加内存保护：两次 OOM 都不是模拟盘策略脚本（code/、ops/）造成的，是巡检用的临时 python3 命令（agent 终端里的 python3 - <<'PY' 只读巡检脚本）造成的。"
+   "ts": "2026-12-21 21:56",
+   "age_label": "3分钟前",
+   "detail": "21:46 伦敦 执行运维：crypto_247_pilot v2.2 与 crypto_eq_short_pilot v1.4 topup 上线：来源：research-work/fix_v22_topup_20261221/（策略研究员）。基线核对 cfb61d9e / f50b77d5 未变；新版 d1ce5e78 / 90f95bd9。"
   }
  ],
  "strategies": [
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 4,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 5,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-21 21:45:01",
+  "last": "2026-12-21 22:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 1,
@@ -165,7 +165,17 @@
    "txt": "审核员：规则同步 2026-12-20（e09bb8c6）事后核对",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-21 21:46",
+   "who": "执行运维",
+   "v": "状态",
+   "sym": "",
+   "sym_short": "",
+   "txt": "伦敦 执行运维：crypto_247_pilot v2.2 与 crypto_eq_short_pilot v1.4 topup 上线：来源：research-work/fix_v22_topup_20261221/（策略研究员）。基线核对 cfb61d9e / f50b77d5 未变；新版 d1ce5e78 / 9…",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 2
+ "n_today": 3
 }

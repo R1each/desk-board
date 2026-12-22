@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-22 18:00:01",
+ "asof": "2026-12-22 18:15:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 1",
  "paper": true,
@@ -13,22 +13,22 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "无今日记录；最近写入 research-work/ops_bearledger_20261222/broker_open_orders.json 17:58",
-   "src": "research-work/ops_bearledger_20261222/broker_open_orders.json",
-   "src_short": "broker_open_orders.json",
-   "ts": "2026-12-22 17:58",
+   "status": "预登记：crypto_247_pilot v2.3 保本止损修订；最近写入 research-work/crypto_247_v23_20261222/selftest_v231_heldread.py 18:14",
+   "src": "research-work/crypto_247_v23_20261222/selftest_v231_heldread.py",
+   "src_short": "selftest_v231_heldread.py",
+   "ts": "2026-12-22 18:14",
    "age_label": "刚刚",
-   "detail": "无今日记录；最近写入 research-work/ops_bearledger_20261222/broker_open_orders.json 17:58"
+   "detail": "预登记：crypto_247_pilot v2.3 保本止损修订；最近写入 research-work/crypto_247_v23_20261222/selftest_v231_heldread.py 18:14"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-22 17:38：ovn_down_pilot 满 20 笔裁定（审核员，2026-12-22 17:4x 伦敦）",
-   "src": "rulings/ovn_down_pilot-20fills-ruling-20261222.md",
-   "src_short": "ovn_down_pilot-20fills-ruling-20261222.md",
-   "ts": "2026-12-22 17:38",
-   "age_label": "21分钟前",
-   "detail": "最近裁定 12-22 17:38：ovn_down_pilot 满 20 笔裁定（审核员，2026-12-22 17:4x 伦敦）"
+   "status": "最近裁定 12-22 18:10：crypto_247_pilot v2.3 保本止损修订 — 审核意见（审核员，2026-12-22 18:1x 伦敦）",
+   "src": "rulings/crypto_247_pilot_v2.3_breakeven_20261222-review.md",
+   "src_short": "crypto_247_pilot_v2.3_breakeven_20261222-review.md",
+   "ts": "2026-12-22 18:10",
+   "age_label": "4分钟前",
+   "detail": "最近裁定 12-22 18:10：crypto_247_pilot v2.3 保本止损修订 — 审核意见（审核员，2026-12-22 18:1x 伦敦）"
   },
   {
    "name": "执行运维",
@@ -37,7 +37,7 @@
    "src": "status/状态_20261222.md",
    "src_short": "状态_20261222.md",
    "ts": "2026-12-22 17:58",
-   "age_label": "刚刚",
+   "age_label": "16分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "crypto_tsmom",
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:05"
+   "state_mtime": "18:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:06"
+   "state_mtime": "18:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-22 18:00:01",
+  "last": "2026-12-22 18:15:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -165,7 +165,27 @@
    "txt": "ovn_down_pilot 满 20 笔裁定（审核员，2026-12-22 17:4x 伦敦）",
    "desk": true,
    "shadow": false
+  },
+  {
+   "t": "2026-12-22 18:03",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_247_pilot_v2.3_breakeven_20261222.md：预登记：crypto_247_pilot v2.3 保本止损修订（策略研究员，2026-12-22 伦敦）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-22 18:10",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_247_pilot v2.3 保本止损修订 — 审核意见（审核员，2026-12-22 18:1x 伦敦）",
+   "desk": true,
+   "shadow": false
   }
  ],
- "n_today": 3
+ "n_today": 5
 }

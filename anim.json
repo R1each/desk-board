@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-24 12:07:01",
+ "asof": "2026-12-24 13:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 7",
  "paper": true,
@@ -17,7 +17,7 @@
    "src": "research-work/overnight_247_20261224/REPORT.md",
    "src_short": "REPORT.md",
    "ts": "2026-12-24 01:45",
-   "age_label": "10小时前",
+   "age_label": "11小时前",
    "detail": "预登记：crypto_247_pilot v2.5 夜间防零成交优化；最近写入 research-work/overnight_247_20261224/REPORT.md 01:45"
   },
   {
@@ -27,7 +27,7 @@
    "src": "rulings/short_rule13_20261223-review.md",
    "src_short": "short_rule13_20261223-review.md",
    "ts": "2026-12-23 21:53",
-   "age_label": "14小时前",
+   "age_label": "15小时前",
    "detail": "最近裁定 12-23 21:53：审核：bear_short v1.3 + crypto_eq_short v1.8（Rule 13，2026-12-23）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261224.md",
    "src_short": "状态_20261224.md",
    "ts": "2026-12-24 02:07",
-   "age_label": "9小时前",
+   "age_label": "10小时前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "12:06"
+   "state_mtime": "12:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "12:06"
+   "state_mtime": "12:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 6,
    "risk": "0.5%E=$5",
-   "state_mtime": "12:06"
+   "state_mtime": "12:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-24 12:07:01",
+  "last": "2026-12-24 13:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,

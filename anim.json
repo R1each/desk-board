@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-24 18:00:01",
+ "asof": "2026-12-24 18:15:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 10",
  "paper": true,
@@ -13,12 +13,12 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记修订：bear_short_pilot v1.4 与 crypto_eq_short_pilot v1.9；最近写入 research-work/short_rule13_v2_20261224/REPORT.md 17:55",
+   "status": "预登记修订：bear_short_pilot v1.4 与 crypto_eq_short_pilot v1.9；最近写入 research-work/short_rule13_v2_20261224/REPORT.md 18:00",
    "src": "research-work/short_rule13_v2_20261224/REPORT.md",
    "src_short": "REPORT.md",
-   "ts": "2026-12-24 17:55",
-   "age_label": "4分钟前",
-   "detail": "预登记修订：bear_short_pilot v1.4 与 crypto_eq_short_pilot v1.9；最近写入 research-work/short_rule13_v2_20261224/REPORT.md 17:55"
+   "ts": "2026-12-24 18:00",
+   "age_label": "14分钟前",
+   "detail": "预登记修订：bear_short_pilot v1.4 与 crypto_eq_short_pilot v1.9；最近写入 research-work/short_rule13_v2_20261224/REPORT.md 18:00"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/c247_v26_holiday_20261224-review.md",
    "src_short": "c247_v26_holiday_20261224-review.md",
    "ts": "2026-12-24 17:39",
-   "age_label": "20分钟前",
+   "age_label": "35分钟前",
    "detail": "最近裁定 12-24 17:39：crypto_247_pilot v2.6 假期包审查 + bear_short / crypto_eq_short 止损对账核查（审核员，2026-12-24 17:4x 伦敦）"
   },
   {
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261224.md",
    "src_short": "状态_20261224.md",
-   "ts": "2026-12-24 17:43",
-   "age_label": "16分钟前",
+   "ts": "2026-12-24 18:11",
+   "age_label": "3分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "crypto_tsmom",
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "1%E=$10",
-   "state_mtime": "17:05"
+   "state_mtime": "18:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 8,
    "risk": "0.5%E=$5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "17:59"
+   "state_mtime": "18:14"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "17:06"
+   "state_mtime": "18:06"
   }
  ],
  "totals": {
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": -6225.43,
-  "closed_trades": 179,
+  "total": -6197.72,
+  "closed_trades": 180,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-24 18:00:01",
+  "last": "2026-12-24 18:15:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -177,7 +177,7 @@
    "shadow": false
   },
   {
-   "t": "2026-12-24 17:55",
+   "t": "2026-12-24 18:00",
    "who": "策略研究员",
    "v": "研究",
    "sym": "",

@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-25 22:15:01",
+ "asof": "2026-12-25 22:30:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -37,7 +37,7 @@
    "src": "status/状态_20261225.md",
    "src_short": "状态_20261225.md",
    "ts": "2026-12-25 21:52",
-   "age_label": "22分钟前",
+   "age_label": "37分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 8,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "noise_qqq_pilot",
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": -6065.62,
-  "closed_trades": 199,
+  "total": -6065.57,
+  "closed_trades": 200,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-25 22:15:01",
+  "last": "2026-12-25 22:30:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,

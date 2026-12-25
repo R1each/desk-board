@@ -1,8 +1,8 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-24 23:07:01",
+ "asof": "2026-12-25 00:07:01",
  "tz": "Europe/London",
- "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 10",
+ "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
  "notes": [
   "新交易团队（2026-12-08 起）：策略研究员做研究、回测、预登记 → 审核员审核裁定 → 执行运维在 Alpaca 模拟盘跑 cron、保活、巡检。",
@@ -12,13 +12,13 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "on_duty",
-   "status": "预登记：crypto_247_pilot v2.6 满仓分批止盈与美股休市 24h 防零成交修订；最近写入 research-work/ovn_dedup_20261224/NOTE.md 21:42",
-   "src": "research-work/ovn_dedup_20261224/NOTE.md",
-   "src_short": "NOTE.md",
-   "ts": "2026-12-24 21:42",
-   "age_label": "1小时前",
-   "detail": "预登记：crypto_247_pilot v2.6 满仓分批止盈与美股休市 24h 防零成交修订；最近写入 research-work/ovn_dedup_20261224/NOTE.md 21:42"
+   "state": "unknown",
+   "status": "无今日记录",
+   "src": "",
+   "src_short": "",
+   "ts": "",
+   "age_label": "无数据",
+   "detail": "无今日记录"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/c247_v26_holiday_20261224-review.md",
    "src_short": "c247_v26_holiday_20261224-review.md",
    "ts": "2026-12-24 17:39",
-   "age_label": "5小时前",
+   "age_label": "6小时前",
    "detail": "最近裁定 12-24 17:39：crypto_247_pilot v2.6 假期包审查 + bear_short / crypto_eq_short 止损对账核查（审核员，2026-12-24 17:4x 伦敦）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20261224.md",
    "src_short": "状态_20261224.md",
    "ts": "2026-12-24 21:52",
-   "age_label": "1小时前",
+   "age_label": "2小时前",
    "detail": "无状态文件"
   }
  ],
@@ -58,9 +58,9 @@
    "tier": "正式",
    "mode": "LIVE",
    "go_live_file": true,
-   "open": 0,
+   "open": 1,
    "risk": "1%E=$10",
-   "state_mtime": "23:05"
+   "state_mtime": "00:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "23:06"
+   "state_mtime": "00:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-24 23:07:01",
+  "last": "2026-12-25 00:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -135,67 +135,6 @@
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [
-  {
-   "t": "2026-12-24 01:45",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "overnight_247_20261224.md：预登记：crypto_247_pilot v2.5 夜间（21:00–14:30 UTC）防零成交优化",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-24 17:37",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "审核员：规则同步 2026-12-23（ad3d0076）事后核对",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-24 17:39",
-   "who": "审核员",
-   "v": "裁定",
-   "sym": "",
-   "sym_short": "",
-   "txt": "crypto_247_pilot v2.6 假期包审查 + bear_short / crypto_eq_short 止损对账核查（审核员，2026-12-24 17:4x 伦敦）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-24 18:00",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "short_rule13_v2_20261224.md：预登记修订：bear_short_pilot v1.4 与 crypto_eq_short_pilot v1.9（Rule 13 胜率与期望优化）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-24 21:42",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "ovn_dedup_20261224.md：预登记：ovn_pilot 出场崩溃安全 + (order_id, symbol) 去重 + 单轮时间预算（ovn_dedup_v1）",
-   "desk": true,
-   "shadow": false
-  },
-  {
-   "t": "2026-12-24 21:42",
-   "who": "策略研究员",
-   "v": "研究",
-   "sym": "",
-   "sym_short": "",
-   "txt": "c247_v26_holiday_20261224.md：预登记：crypto_247_pilot v2.6 满仓分批止盈与美股休市 24h 防零成交修订",
-   "desk": true,
-   "shadow": false
-  }
- ],
- "n_today": 6
+ "today_events": [],
+ "n_today": 0
 }

@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-27 22:07:01",
+ "asof": "2026-12-27 23:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 13",
  "paper": true,
@@ -12,23 +12,23 @@
  "bots": [
   {
    "name": "策略研究员",
-   "state": "unknown",
-   "status": "无今日记录",
-   "src": "",
-   "src_short": "",
-   "ts": "",
-   "age_label": "无数据",
-   "detail": "无今日记录"
+   "state": "on_duty",
+   "status": "预登记：crypto_tsmom / alt_tsmom_pilot V2 共存修订；最近写入 research-work/crypto_tsmom_rev_20261227/REPORT.md 22:37",
+   "src": "research-work/crypto_tsmom_rev_20261227/REPORT.md",
+   "src_short": "REPORT.md",
+   "ts": "2026-12-27 22:37",
+   "age_label": "29分钟前",
+   "detail": "预登记：crypto_tsmom / alt_tsmom_pilot V2 共存修订；最近写入 research-work/crypto_tsmom_rev_20261227/REPORT.md 22:37"
   },
   {
    "name": "审核员",
    "state": "on_duty",
-   "status": "最近裁定 12-26 17:35：审核员：规则同步 2026-12-25（5050454e）事后核对",
-   "src": "rulings/rules-sync-20261225-audit.md",
-   "src_short": "rules-sync-20261225-audit.md",
-   "ts": "2026-12-26 17:35",
-   "age_label": "1天前",
-   "detail": "最近裁定 12-26 17:35：审核员：规则同步 2026-12-25（5050454e）事后核对"
+   "status": "最近裁定 12-27 22:39：裁定：crypto_tsmom / alt_tsmom_pilot V2 共存修订（2026-12-27）",
+   "src": "rulings/crypto_tsmom_rev_20261227-review.md",
+   "src_short": "crypto_tsmom_rev_20261227-review.md",
+   "ts": "2026-12-27 22:39",
+   "age_label": "27分钟前",
+   "detail": "最近裁定 12-27 22:39：裁定：crypto_tsmom / alt_tsmom_pilot V2 共存修订（2026-12-27）"
   },
   {
    "name": "执行运维",
@@ -37,7 +37,7 @@
    "src": "status/状态_20261227.md",
    "src_short": "状态_20261227.md",
    "ts": "2026-12-27 00:51",
-   "age_label": "21小时前",
+   "age_label": "22小时前",
    "detail": "无状态文件"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 2,
    "risk": "1%E=$10",
-   "state_mtime": "22:05"
+   "state_mtime": "23:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "22:06"
+   "state_mtime": "23:06"
   }
  ],
  "totals": {
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": -6052.31,
-  "closed_trades": 223,
+  "total": -6058.17,
+  "closed_trades": 224,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-27 22:07:01",
+  "last": "2026-12-27 23:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
@@ -135,6 +135,47 @@
  "books": [],
  "shadow_books": [],
  "tickets": [],
- "today_events": [],
- "n_today": 0
+ "today_events": [
+  {
+   "t": "2026-12-27 22:17",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核员每日统计（本地脚本）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-27 22:17",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "审核员：规则同步 2026-12-26（081bde5f）事后核对",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-27 22:37",
+   "who": "策略研究员",
+   "v": "研究",
+   "sym": "",
+   "sym_short": "",
+   "txt": "crypto_tsmom_rev_20261227.md：预登记：crypto_tsmom / alt_tsmom_pilot V2 共存修订（2026-12-27，策略研究员）",
+   "desk": true,
+   "shadow": false
+  },
+  {
+   "t": "2026-12-27 22:39",
+   "who": "审核员",
+   "v": "裁定",
+   "sym": "",
+   "sym_short": "",
+   "txt": "裁定：crypto_tsmom / alt_tsmom_pilot V2 共存修订（2026-12-27）",
+   "desk": true,
+   "shadow": false
+  }
+ ],
+ "n_today": 4
 }

@@ -1,8 +1,8 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-29 14:45:01",
+ "asof": "2026-12-29 15:00:02",
  "tz": "Europe/London",
- "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 9",
+ "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 8",
  "paper": true,
  "notes": [
   "新交易团队（2026-12-08 起）：策略研究员做研究、回测、预登记 → 审核员审核裁定 → 执行运维在 Alpaca 模拟盘跑 cron、保活、巡检。",
@@ -27,7 +27,7 @@
    "src": "rulings/ovn_up_rule13_20261228-review.md",
    "src_short": "ovn_up_rule13_20261228-review.md",
    "ts": "2026-12-28 22:45",
-   "age_label": "15小时前",
+   "age_label": "16小时前",
    "detail": "最近裁定 12-28 22:45：ovn_up_pilot 第 13 条触发裁定（2026-12-28）"
   },
   {
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261229.md",
    "src_short": "状态_20261229.md",
-   "ts": "2026-12-29 13:54",
-   "age_label": "50分钟前",
+   "ts": "2026-12-29 14:49",
+   "age_label": "10分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "1%E=$10",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 4,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -78,9 +78,9 @@
    "tier": "试跑",
    "mode": "LIVE",
    "go_live_file": true,
-   "open": 1,
+   "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "最大亏损≤$25",
-   "state_mtime": "14:44"
+   "state_mtime": "14:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": -6656.0,
-  "closed_trades": 287,
+  "total": -6766.94,
+  "closed_trades": 288,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-29 14:45:01",
+  "last": "2026-12-29 15:00:02",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 1,

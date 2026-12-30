@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2026-12-30 21:45:02",
+ "asof": "2026-12-30 22:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -13,12 +13,12 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "无今日记录；最近写入 research-work/ops_sofi_xli_20261230/ibs_ext_pilot.py 21:44",
-   "src": "research-work/ops_sofi_xli_20261230/ibs_ext_pilot.py",
-   "src_short": "ibs_ext_pilot.py",
-   "ts": "2026-12-30 21:44",
-   "age_label": "刚刚",
-   "detail": "无今日记录；最近写入 research-work/ops_sofi_xli_20261230/ibs_ext_pilot.py 21:44"
+   "status": "无今日记录；最近写入 research-work/ops_sofi_xli_20261230/append_corrections.py 21:54",
+   "src": "research-work/ops_sofi_xli_20261230/append_corrections.py",
+   "src_short": "append_corrections.py",
+   "ts": "2026-12-30 21:54",
+   "age_label": "5分钟前",
+   "detail": "无今日记录；最近写入 research-work/ops_sofi_xli_20261230/append_corrections.py 21:54"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/crypto_eq_short_rule13_20261229-review.md",
    "src_short": "crypto_eq_short_rule13_20261229-review.md",
    "ts": "2026-12-29 22:46",
-   "age_label": "22小时前",
+   "age_label": "23小时前",
    "detail": "最近裁定 12-29 22:46：crypto_eq_short_pilot 第 13 条触发裁定（2026-12-29）"
   },
   {
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20261230.md",
    "src_short": "状态_20261230.md",
-   "ts": "2026-12-30 00:49",
-   "age_label": "20小时前",
+   "ts": "2026-12-30 21:52",
+   "age_label": "7分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 2,
    "risk": "1%E=$10",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 6,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 2,
    "risk": "最大亏损≤$25",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -118,12 +118,12 @@
   "principal": 1000.0,
   "equity": null,
   "today": null,
-  "total": -6726.92,
-  "closed_trades": 336,
+  "total": -6771.96,
+  "closed_trades": 337,
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2026-12-30 21:45:02",
+  "last": "2026-12-30 22:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 1,

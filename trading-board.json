@@ -52691,37 +52691,77 @@
    "valid_until": "2026-12-29T19:49:28Z"
   },
   {
-   "exp_id": "EXP-1130",
-   "symbol": "PNN",
-   "name": "PNN",
+   "booked_at": "2026-12-30T20:00:16Z",
+   "booked_close_at": "2026-12-30T20:26:51Z",
+   "booked_close_by": "patch481 determined_booking_auto",
+   "breakeven_armed": true,
+   "breakeven_exit": true,
+   "breakeven_snapshot_at": "2026-12-30T20:19:22Z",
+   "breakeven_sync": {
+    "patch": 542,
+    "source": "pending_watch.jsonl"
+   },
+   "cost_model_v3": {
+    "dex": "pumpswap",
+    "dex_assumed_pumpswap": false,
+    "drag_pct": 2.288,
+    "exit_notional_ratio": 1.0545,
+    "fee_basis": "pumpswap_tier",
+    "fee_in_pct": 1.1,
+    "fee_out_pct": 1.1,
+    "impact_in_pct": 0.014,
+    "impact_out_pct": 0.014,
+    "model": "v3_tiered"
+   },
+   "daily_attribution_date": "2026-12-30",
+   "dex": "pumpswap",
    "direction": "short",
+   "effective_stop": 0.000163562,
+   "entry": 0.0001669,
+   "entry_fields_backfill563": {
+    "fetched_at": "2026-12-30T19:55:34Z",
+    "fields": [
+     "entry_m5_change_pct",
+     "entry_h1_change_pct"
+    ],
+    "patch": 664,
+    "source": "decisions.jsonl recheck"
+   },
+   "entry_h1_change_pct": 469.0,
+   "entry_liquidity_usd": 25948.36,
+   "entry_m5_change_pct": 3.41,
+   "entry_time": "2026-12-30T20:00:04Z",
+   "entry_volume_spike_x": 23.0158,
+   "exit_liquidity_usd": 27337.15,
+   "exit_price": 0.000176,
+   "exit_reason": "stop_hit (first position snapshot $0.000176 at 2026-12-30T20:24:26Z, price +5.45% vs fill $0.0001669 (pnl -5.45%, short), stop $0.00020027999999999997, effective_stop $0.000163562 (breakeven armed, trigger line), target $0.00010013999999999999, liquidity $27337.15; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-30T20:24:26Z; patch481 auto-book",
+   "exit_time": "2026-12-30T20:24:26Z",
+   "exit_trigger_stop": 0.000163562,
+   "exp_id": "EXP-1130",
+   "fee_model": "B",
+   "fill_note": "booking snapshot $0.0001669 in trigger band (planned entry $0.0001304, deviation +27.99% vs planned; refreshed entry $0.0001669); auto-converted pending->fill by patch476/505/930 at sync (art.32/37/65), executor do not repeat",
+   "fill_price": 0.0001669,
+   "live_adj_gbp": -0.29,
+   "low_liq_exit": false,
+   "m3_gbp": -0.1,
+   "max_hold_until": "2026-12-30T23:56:58Z",
    "mint": "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump",
+   "name": "PNN",
    "pair": "E4cPVeSHf5c1pbrXuYSHRKrBKybbhyuCSGbEApySz7it",
    "planned_entry": 0.0001304,
-   "refreshed_entry": 0.0001669,
-   "entry": 0.0001669,
-   "fill_price": 0.0001669,
-   "entry_time": "2026-12-30T20:00:04Z",
-   "booked_at": "2026-12-30T20:00:16Z",
-   "stop": 0.00020027999999999997,
-   "target": 0.00010013999999999999,
-   "time_stop_price": 0.00015021,
-   "time_stop_threshold": 0.00015021,
    "planned_time_stop_price": 0.00011736,
-   "time_stop_at": "2026-12-30T21:00:04Z",
-   "max_hold_until": "2026-12-30T23:56:58Z",
-   "valid_until": "2026-12-30T23:56:58Z",
    "position_gbp": 1.37,
-   "qty": 10753.15,
-   "size": 10753.15,
-   "risk_gbp": 1.37,
-   "risk_gbp_source": "pending_risk_gbp_patch1101",
-   "fee_model": "B",
-   "entry_volume_spike_x": 23.0158,
-   "dex": "pumpswap",
-   "entry_liquidity_usd": 25948.36,
    "prebook_guard": {
-    "ok": false,
+    "action": "resize position to GBP1.37 (art.108 tier 20k-30k_total_loss, adverse-refresh quarter-risk default art.183) before booking; booking above this default needs a one-line over-tier reason in the booking row (art.109/150, not a cap)",
+    "book_position_gbp": 1.37,
+    "booking": {
+     "action": "fill",
+     "deviation_pct": 0.0,
+     "fill_price": 0.0001669
+    },
+    "deviation_pct": 27.99,
+    "entry_m5_change_pct": 3.41,
     "flags": [
      "STALE_ENTRY_REBOOK",
      "ADVERSE_REFRESH_QUARTER_RISK_DEFAULT",
@@ -52729,168 +52769,300 @@
      "UPPER_THIN_LIQUIDITY_BAND_HALF_RISK_DEFAULT",
      "POSITION_OVERSIZED_FOR_LIQUIDITY_TIER"
     ],
-    "deviation_pct": 27.99,
-    "snapshot_age_s": 0,
-    "max_snapshot_age_s": 120,
     "m5_change_pct": null,
-    "entry_m5_change_pct": 3.41,
-    "action": "resize position to GBP1.37 (art.108 tier 20k-30k_total_loss, adverse-refresh quarter-risk default art.183) before booking; booking above this default needs a one-line over-tier reason in the booking row (art.109/150, not a cap)",
+    "max_snapshot_age_s": 120,
+    "ok": false,
     "refreshed": {
      "entry": 0.0001669,
+     "position_gbp": 1.37,
+     "qty": 10753.15,
      "stop": 0.00020027999999999997,
      "target": 0.00010013999999999999,
-     "time_stop_price": 0.00015021,
-     "qty": 10753.15,
-     "position_gbp": 1.37
-    },
-    "booking": {
-     "action": "fill",
-     "fill_price": 0.0001669,
-     "deviation_pct": 0.0
+     "time_stop_price": 0.00015021
     },
     "sizing": {
-     "ok": true,
-     "tier": "20k-30k_total_loss",
-     "loss_fraction": 1.0,
-     "planned_risk_gbp": 5.46185,
-     "liquidity_usd": 25948.36,
-     "position_gbp": 1.37,
-     "worst_case_loss_gbp": 1.37,
-     "oversized": true,
-     "undersized": false,
-     "tier_position_gbp": 1.37,
-     "resized_position_gbp": 1.37,
-     "tier_rebased": false,
-     "rebased_planned_risk_gbp": 5.4619,
-     "draft_default_risk_pct": 0.5,
-     "booking_default_risk_pct": 0.5,
      "adverse_refresh": true,
      "adverse_severe": true,
-     "frozen_pool": false,
-     "stale_snapshot": false,
-     "m5_exhaustion": false,
-     "m5_parabolic": false,
-     "m5_stall": false,
-     "m5_drift": true,
-     "chase_thin": false,
-     "chase_ladder": false,
-     "chase_extreme": false,
-     "chase_extreme_rebase_capped": false,
-     "chase_cumulative_pct": -16.72,
-     "recheck_vs_screen_pct": -15.65,
-     "spike_mid": false,
-     "spike_thin": false,
-     "h1_weak": false,
-     "h1_mid_thin": false,
-     "h1_weak_thin": false,
+     "booking_default_risk_pct": 0.5,
      "buy_share_balanced": false,
      "buy_share_crowded": false,
-     "m5_mid_thin": false,
-     "reentry_60m": false,
-     "near_floor_liquidity": false,
-     "h1_hot_ladder": false,
-     "h1_parabolic_thin": false,
-     "chase_mid_thin": false,
+     "chase_cumulative_pct": -16.72,
+     "chase_extreme": false,
+     "chase_extreme_rebase_capped": false,
+     "chase_ladder": false,
      "chase_low_thin": false,
-     "mid_liquidity_band": false,
-     "mild_adverse_ladder": false,
-     "upper_mid_liquidity_band": false,
-     "upper_thin_liquidity_band": true,
+     "chase_mid_thin": false,
+     "chase_thin": false,
+     "concurrent_same_mint_exp_ids": [],
+     "concurrent_same_mint_risk_gbp": 0.0,
      "deep_liquidity_band": false,
-     "h1_extreme_ladder": false,
      "double_shrink_suspect": false,
-     "planned_risk_ratio_to_default": 1.0,
-     "reentry_gap_min": null,
-     "reentry_prev_exp_id": null,
+     "draft_default_risk_pct": 0.5,
+     "effective_planned_risk_gbp": 1.3655,
      "entry_buy_share_h24": null,
      "entry_h1_change_pct": 469,
-     "volume_spike_x": 23.0158,
      "entry_m5_change_pct": 3.41,
-     "effective_planned_risk_gbp": 1.3655,
+     "frozen_pool": false,
+     "h1_extreme_ladder": false,
+     "h1_hot_ladder": false,
+     "h1_mid_thin": false,
+     "h1_parabolic_thin": false,
+     "h1_weak": false,
+     "h1_weak_thin": false,
+     "liquidity_usd": 25948.36,
+     "loss_fraction": 1.0,
+     "m5_drift": true,
+     "m5_exhaustion": false,
+     "m5_mid_thin": false,
+     "m5_parabolic": false,
+     "m5_stall": false,
+     "mid_liquidity_band": false,
+     "mild_adverse_ladder": false,
+     "near_floor_liquidity": false,
+     "ok": true,
+     "oversized": true,
+     "planned_risk_gbp": 5.46185,
+     "planned_risk_ratio_to_default": 1.0,
+     "position_gbp": 1.37,
+     "rebased_planned_risk_gbp": 5.4619,
+     "recheck_vs_screen_pct": -15.65,
+     "reentry_60m": false,
+     "reentry_gap_min": null,
+     "reentry_prev_exp_id": null,
+     "resized_position_gbp": 1.37,
      "risk_multiplier": 0.25,
-     "concurrent_same_mint_risk_gbp": 0.0,
-     "concurrent_same_mint_exp_ids": []
+     "spike_mid": false,
+     "spike_thin": false,
+     "stale_snapshot": false,
+     "tier": "20k-30k_total_loss",
+     "tier_position_gbp": 1.37,
+     "tier_rebased": false,
+     "undersized": false,
+     "upper_mid_liquidity_band": false,
+     "upper_thin_liquidity_band": true,
+     "volume_spike_x": 23.0158,
+     "worst_case_loss_gbp": 1.37
     },
-    "book_position_gbp": 1.37
+    "snapshot_age_s": 0
    },
+   "qty": 10753.15,
+   "realised_gbp": -0.07,
+   "refreshed_entry": 0.0001669,
+   "risk_gbp": 1.37,
+   "risk_gbp_source": "pending_risk_gbp_patch1101",
+   "size": 10753.15,
    "status": "closed",
-   "fill_note": "booking snapshot $0.0001669 in trigger band (planned entry $0.0001304, deviation +27.99% vs planned; refreshed entry $0.0001669); auto-converted pending->fill by patch476/505/930 at sync (art.32/37/65), executor do not repeat",
-   "entry_m5_change_pct": 3.41,
-   "entry_h1_change_pct": 469.0,
+   "stop": 0.00020027999999999997,
+   "symbol": "PNN",
+   "target": 0.00010013999999999999,
+   "time_stop_at": "2026-12-30T21:00:04Z",
+   "time_stop_price": 0.00015021,
+   "time_stop_threshold": 0.00015021,
+   "unit": "tokens",
+   "valid_until": "2026-12-30T23:56:58Z"
+  },
+  {
+   "booked_at": "2026-12-30T22:12:39Z",
+   "booked_close_at": "2026-12-30T22:17:30Z",
+   "booked_close_by": "patch481 determined_booking_auto",
+   "breakeven_exit": false,
+   "cost_model_v3": {
+    "dex": "pumpswap",
+    "dex_assumed_pumpswap": false,
+    "drag_pct": 2.523,
+    "exit_notional_ratio": 1.2346,
+    "fee_basis": "pumpswap_tier",
+    "fee_in_pct": 1.1,
+    "fee_out_pct": 1.1,
+    "impact_in_pct": 0.028,
+    "impact_out_pct": 0.031,
+    "model": "v3_tiered"
+   },
+   "daily_attribution_date": "2026-12-30",
+   "dex": "pumpswap",
+   "direction": "short",
+   "entry": 0.0001641,
    "entry_fields_backfill563": {
-    "patch": 664,
-    "source": "decisions.jsonl recheck",
-    "fetched_at": "2026-12-30T19:55:34Z",
+    "fetched_at": "2026-12-30T22:08:38Z",
     "fields": [
      "entry_m5_change_pct",
      "entry_h1_change_pct"
-    ]
+    ],
+    "patch": 664,
+    "source": "decisions.jsonl recheck"
    },
-   "breakeven_armed": true,
-   "effective_stop": 0.000163562,
-   "breakeven_snapshot_at": "2026-12-30T20:19:22Z",
-   "breakeven_sync": {
-    "patch": 542,
-    "source": "pending_watch.jsonl"
+   "entry_h1_change_pct": 175.0,
+   "entry_liquidity_usd": 25854.52,
+   "entry_m5_change_pct": 10.48,
+   "entry_m5_reconciled": {
+    "patch": 755
    },
-   "unit": "tokens",
-   "exit_liquidity_usd": 27337.15,
-   "low_liq_exit": false,
-   "exit_price": 0.000176,
-   "exit_trigger_stop": 0.000163562,
-   "breakeven_exit": true,
-   "exit_time": "2026-12-30T20:24:26Z",
-   "exit_reason": "stop_hit (first position snapshot $0.000176 at 2026-12-30T20:24:26Z, price +5.45% vs fill $0.0001669 (pnl -5.45%, short), stop $0.00020027999999999997, effective_stop $0.000163562 (breakeven armed, trigger line), target $0.00010013999999999999, liquidity $27337.15; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
-   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-30T20:24:26Z; patch481 auto-book",
-   "realised_gbp": -0.07,
-   "m3_gbp": -0.1,
-   "live_adj_gbp": -0.29,
-   "cost_model_v3": {
-    "model": "v3_tiered",
-    "drag_pct": 2.288,
-    "fee_in_pct": 1.1,
-    "fee_out_pct": 1.1,
-    "impact_in_pct": 0.014,
-    "impact_out_pct": 0.014,
-    "exit_notional_ratio": 1.0545,
-    "dex_assumed_pumpswap": false,
-    "fee_basis": "pumpswap_tier",
-    "dex": "pumpswap"
-   },
-   "booked_close_at": "2026-12-30T20:26:51Z",
-   "booked_close_by": "patch481 determined_booking_auto",
-   "daily_attribution_date": "2026-12-30"
-  },
-  {
+   "entry_m5_source": "prebook_guard",
+   "entry_time": "2026-12-30T22:12:22Z",
+   "entry_volume_spike_x": 24,
+   "exit_liquidity_usd": 28933.27,
+   "exit_price": 0.0002026,
+   "exit_reason": "stop_hit (first position snapshot $0.0002026 at 2026-12-30T22:16:55Z, price +23.46% vs fill $0.0001641 (pnl -23.46%, short), stop $0.00019692, target $9.846e-05, liquidity $28933.27; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-30T22:16:55Z; patch481 auto-book",
+   "exit_time": "2026-12-30T22:16:55Z",
+   "exit_trigger_stop": 0.00019692,
    "exp_id": "EXP-1136",
-   "symbol": "BMAX",
-   "name": "BMAX",
-   "direction": "short",
+   "fee_model": "B",
+   "fill_note": "booking snapshot $0.0001641 in trigger band (planned entry $0.0001378, deviation +19.09% vs planned; refreshed entry $0.0001641); auto-converted pending->fill by patch476/505/930 at sync (art.32/37/65), executor do not repeat",
+   "fill_price": 0.0001641,
+   "live_adj_gbp": -0.9,
+   "low_liq_exit": false,
+   "m3_gbp": -0.71,
+   "max_hold_until": "2026-12-30T23:59:00Z",
    "mint": "9wmeF2dgsJWAUUGbpc66Z6JHmFyCArWanvCtfDYpump",
+   "name": "BMAX",
    "pair": "QWC5CwGE3Tj7gGp8Lq5rPu2DBqrCDYULP6wJaKeLLSr",
    "planned_entry": 0.0001378,
+   "planned_time_stop_price": 0.00012402,
+   "position_gbp": 2.73,
+   "prebook_guard": {
+    "action": "resize position to GBP2.73 (art.108 tier 20k-30k_total_loss, adverse-refresh half-risk default art.150) before booking; booking above this default needs a one-line over-tier reason in the booking row (art.109/150, not a cap)",
+    "book_position_gbp": 2.73,
+    "booking": {
+     "action": "fill",
+     "deviation_pct": 0.0,
+     "fill_price": 0.0001641
+    },
+    "deviation_pct": 19.09,
+    "entry_m5_change_pct": -4.91,
+    "flags": [
+     "STALE_ENTRY_REBOOK",
+     "ADVERSE_REFRESH_HALF_RISK_DEFAULT",
+     "UPPER_THIN_LIQUIDITY_BAND_HALF_RISK_DEFAULT",
+     "POSITION_OVERSIZED_FOR_LIQUIDITY_TIER"
+    ],
+    "m5_change_pct": 10.48,
+    "max_snapshot_age_s": 120,
+    "ok": false,
+    "refreshed": {
+     "entry": 0.0001641,
+     "position_gbp": 2.73,
+     "qty": 21793.42,
+     "stop": 0.00019692,
+     "target": 9.846e-05,
+     "time_stop_price": 0.00014769000000000002
+    },
+    "sizing": {
+     "adverse_refresh": true,
+     "adverse_severe": false,
+     "booking_default_risk_pct": 0.5,
+     "buy_share_balanced": false,
+     "buy_share_crowded": false,
+     "chase_cumulative_pct": -3.26,
+     "chase_extreme": false,
+     "chase_extreme_rebase_capped": false,
+     "chase_ladder": false,
+     "chase_low_thin": false,
+     "chase_mid_thin": false,
+     "chase_thin": false,
+     "concurrent_same_mint_exp_ids": [],
+     "concurrent_same_mint_risk_gbp": 0.0,
+     "deep_liquidity_band": false,
+     "double_shrink_suspect": false,
+     "draft_default_risk_pct": 0.5,
+     "effective_planned_risk_gbp": 2.7308,
+     "entry_buy_share_h24": null,
+     "entry_h1_change_pct": 175.0,
+     "entry_m5_change_pct": -4.91,
+     "frozen_pool": false,
+     "h1_extreme_ladder": false,
+     "h1_hot_ladder": false,
+     "h1_mid_thin": false,
+     "h1_parabolic_thin": false,
+     "h1_weak": false,
+     "h1_weak_thin": false,
+     "liquidity_usd": 25854.52,
+     "loss_fraction": 1.0,
+     "m5_drift": false,
+     "m5_exhaustion": false,
+     "m5_mid_thin": false,
+     "m5_parabolic": false,
+     "m5_stall": false,
+     "mid_liquidity_band": false,
+     "mild_adverse_ladder": false,
+     "near_floor_liquidity": false,
+     "ok": true,
+     "oversized": true,
+     "planned_risk_gbp": 5.4615,
+     "planned_risk_ratio_to_default": 1.0,
+     "position_gbp": 2.73,
+     "rebased_planned_risk_gbp": 5.4615,
+     "recheck_vs_screen_pct": -19.56,
+     "reentry_60m": false,
+     "reentry_gap_min": null,
+     "reentry_prev_exp_id": null,
+     "resized_position_gbp": 2.73,
+     "risk_multiplier": 0.5,
+     "spike_mid": false,
+     "spike_thin": false,
+     "stale_snapshot": false,
+     "tier": "20k-30k_total_loss",
+     "tier_position_gbp": 2.73,
+     "tier_rebased": false,
+     "undersized": false,
+     "upper_mid_liquidity_band": false,
+     "upper_thin_liquidity_band": true,
+     "volume_spike_x": 24.0,
+     "worst_case_loss_gbp": 2.73
+    },
+    "snapshot_age_s": 0
+   },
+   "qty": 21793.42,
+   "realised_gbp": -0.64,
+   "recheck_m5_change_pct": -4.91,
    "refreshed_entry": 0.0001641,
-   "entry": 0.0001641,
-   "fill_price": 0.0001641,
-   "entry_time": "2026-12-30T22:12:22Z",
-   "booked_at": "2026-12-30T22:12:39Z",
+   "risk_gbp": 2.73,
+   "risk_gbp_source": "pending_risk_gbp_patch1101",
+   "size": 21793.42,
+   "status": "closed",
    "stop": 0.00019692,
+   "symbol": "BMAX",
    "target": 9.846e-05,
+   "time_stop_at": "2026-12-30T23:12:22Z",
    "time_stop_price": 0.00014769000000000002,
    "time_stop_threshold": 0.00014769000000000002,
-   "planned_time_stop_price": 0.00012402,
-   "time_stop_at": "2026-12-30T23:12:22Z",
-   "max_hold_until": "2026-12-30T23:59:00Z",
+   "unit": "tokens",
    "valid_until": "2026-12-30T23:59:00Z",
+   "valid_until_capped_from_patch787": {
+    "max_hold_until": "2026-12-30T23:59:59Z",
+    "valid_until": "2026-12-30T23:59:59Z"
+   }
+  },
+  {
+   "exp_id": "EXP-1181",
+   "symbol": "Afterglow",
+   "name": "Afterglow",
+   "direction": "short",
+   "mint": "6YcKP3NMjUpGKZRDhCsf78YYYiMqM9qjXrcwrcQcSBQj",
+   "pair": "45u1SwF22mxyYjB7ZWStQtM6hiWKUj91z1q66u6cqzk8",
+   "planned_entry": 0.000103,
+   "refreshed_entry": 0.00012,
+   "entry": 0.00012,
+   "fill_price": 0.00012,
+   "entry_time": "2026-12-31T14:35:21Z",
+   "booked_at": "2026-12-31T14:35:31Z",
+   "stop": 0.000144,
+   "target": 7.2e-05,
+   "time_stop_price": 0.00010800000000000001,
+   "time_stop_threshold": 0.00010800000000000001,
+   "planned_time_stop_price": 9.27e-05,
+   "time_stop_at": "2026-12-31T15:35:21Z",
+   "max_hold_until": "2026-12-31T18:33:24Z",
+   "valid_until": "2026-12-31T18:33:24Z",
    "position_gbp": 2.73,
-   "qty": 21793.42,
-   "size": 21793.42,
+   "qty": 29802.5,
+   "size": 29802.5,
    "risk_gbp": 2.73,
    "risk_gbp_source": "pending_risk_gbp_patch1101",
    "fee_model": "B",
-   "entry_volume_spike_x": 24,
+   "entry_volume_spike_x": 24.0,
    "dex": "pumpswap",
-   "entry_liquidity_usd": 25854.52,
+   "entry_liquidity_usd": 23450.55,
    "prebook_guard": {
     "ok": false,
     "flags": [
@@ -52899,31 +53071,31 @@
      "UPPER_THIN_LIQUIDITY_BAND_HALF_RISK_DEFAULT",
      "POSITION_OVERSIZED_FOR_LIQUIDITY_TIER"
     ],
-    "deviation_pct": 19.09,
+    "deviation_pct": 16.5,
     "snapshot_age_s": 0,
-    "max_snapshot_age_s": 120,
-    "m5_change_pct": 10.48,
-    "entry_m5_change_pct": -4.91,
+    "max_snapshot_age_s": 45,
+    "m5_change_pct": 97.98,
+    "entry_m5_change_pct": 15.65,
     "action": "resize position to GBP2.73 (art.108 tier 20k-30k_total_loss, adverse-refresh half-risk default art.150) before booking; booking above this default needs a one-line over-tier reason in the booking row (art.109/150, not a cap)",
     "refreshed": {
-     "entry": 0.0001641,
-     "stop": 0.00019692,
-     "target": 9.846e-05,
-     "time_stop_price": 0.00014769000000000002,
-     "qty": 21793.42,
+     "entry": 0.00012,
+     "stop": 0.000144,
+     "target": 7.2e-05,
+     "time_stop_price": 0.00010800000000000001,
+     "qty": 29802.5,
      "position_gbp": 2.73
     },
     "booking": {
      "action": "fill",
-     "fill_price": 0.0001641,
+     "fill_price": 0.00012,
      "deviation_pct": 0.0
     },
     "sizing": {
      "ok": true,
      "tier": "20k-30k_total_loss",
      "loss_fraction": 1.0,
-     "planned_risk_gbp": 5.4615,
-     "liquidity_usd": 25854.52,
+     "planned_risk_gbp": 5.4583,
+     "liquidity_usd": 23450.55,
      "position_gbp": 2.73,
      "worst_case_loss_gbp": 2.73,
      "oversized": true,
@@ -52931,7 +53103,7 @@
      "tier_position_gbp": 2.73,
      "resized_position_gbp": 2.73,
      "tier_rebased": false,
-     "rebased_planned_risk_gbp": 5.4615,
+     "rebased_planned_risk_gbp": 5.4583,
      "draft_default_risk_pct": 0.5,
      "booking_default_risk_pct": 0.5,
      "adverse_refresh": true,
@@ -52946,8 +53118,8 @@
      "chase_ladder": false,
      "chase_extreme": false,
      "chase_extreme_rebase_capped": false,
-     "chase_cumulative_pct": -3.26,
-     "recheck_vs_screen_pct": -19.56,
+     "chase_cumulative_pct": -8.12,
+     "recheck_vs_screen_pct": -10.04,
      "spike_mid": false,
      "spike_thin": false,
      "h1_weak": false,
@@ -52973,10 +53145,10 @@
      "reentry_gap_min": null,
      "reentry_prev_exp_id": null,
      "entry_buy_share_h24": null,
-     "entry_h1_change_pct": 175.0,
+     "entry_h1_change_pct": 304.0,
      "volume_spike_x": 24.0,
-     "entry_m5_change_pct": -4.91,
-     "effective_planned_risk_gbp": 2.7308,
+     "entry_m5_change_pct": 15.65,
+     "effective_planned_risk_gbp": 2.7292,
      "risk_multiplier": 0.5,
      "concurrent_same_mint_risk_gbp": 0.0,
      "concurrent_same_mint_exp_ids": []
@@ -52984,54 +53156,50 @@
     "book_position_gbp": 2.73
    },
    "status": "closed",
-   "fill_note": "booking snapshot $0.0001641 in trigger band (planned entry $0.0001378, deviation +19.09% vs planned; refreshed entry $0.0001641); auto-converted pending->fill by patch476/505/930 at sync (art.32/37/65), executor do not repeat",
-   "valid_until_capped_from_patch787": {
-    "valid_until": "2026-12-30T23:59:59Z",
-    "max_hold_until": "2026-12-30T23:59:59Z"
-   },
-   "entry_m5_change_pct": 10.48,
-   "entry_h1_change_pct": 175.0,
+   "fill_note": "booking snapshot $0.00012 in trigger band (planned entry $0.000103, deviation +16.50% vs planned; refreshed entry $0.00012); auto-converted pending->fill by patch476/505/930 at sync (art.32/37/65), executor do not repeat",
+   "entry_m5_change_pct": 97.98,
+   "entry_h1_change_pct": 304.0,
    "entry_fields_backfill563": {
     "patch": 664,
     "source": "decisions.jsonl recheck",
-    "fetched_at": "2026-12-30T22:08:38Z",
+    "fetched_at": "2026-12-31T14:32:44Z",
     "fields": [
      "entry_m5_change_pct",
      "entry_h1_change_pct"
     ]
    },
-   "recheck_m5_change_pct": -4.91,
-   "entry_m5_source": "prebook_guard",
-   "entry_m5_reconciled": {
-    "patch": 755
-   },
    "unit": "tokens",
-   "exit_liquidity_usd": 28933.27,
+   "exit_liquidity_usd": 26043.65,
    "low_liq_exit": false,
-   "exit_price": 0.0002026,
-   "exit_trigger_stop": 0.00019692,
+   "exit_price": 0.0001474,
+   "exit_trigger_stop": 0.000144,
    "breakeven_exit": false,
-   "exit_time": "2026-12-30T22:16:55Z",
-   "exit_reason": "stop_hit (first position snapshot $0.0002026 at 2026-12-30T22:16:55Z, price +23.46% vs fill $0.0001641 (pnl -23.46%, short), stop $0.00019692, target $9.846e-05, liquidity $28933.27; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
-   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-30T22:16:55Z; patch481 auto-book",
-   "realised_gbp": -0.64,
-   "m3_gbp": -0.71,
-   "live_adj_gbp": -0.9,
+   "exit_time": "2026-12-31T14:36:04Z",
+   "exit_reason": "stop_hit (first position snapshot $0.0001474 at 2026-12-31T14:36:04Z, price +22.83% vs fill $0.00012 (pnl -22.83%, short), stop $0.000144, target $7.2e-05, liquidity $26043.65; CLOSE_DETERMINED auto-booked by patch481 at sync, executor do not repeat)",
+   "exit_source": "pending_watch CLOSE_DETERMINED 2026-12-31T14:36:04Z; patch481 auto-book",
+   "realised_gbp": -0.62,
+   "m3_gbp": -0.69,
+   "live_adj_gbp": -0.88,
    "cost_model_v3": {
     "model": "v3_tiered",
-    "drag_pct": 2.523,
-    "fee_in_pct": 1.1,
+    "drag_pct": 2.573,
+    "fee_in_pct": 1.15,
     "fee_out_pct": 1.1,
-    "impact_in_pct": 0.028,
-    "impact_out_pct": 0.031,
-    "exit_notional_ratio": 1.2346,
+    "impact_in_pct": 0.031,
+    "impact_out_pct": 0.034,
+    "exit_notional_ratio": 1.2283,
     "dex_assumed_pumpswap": false,
     "fee_basis": "pumpswap_tier",
     "dex": "pumpswap"
    },
-   "booked_close_at": "2026-12-30T22:17:30Z",
+   "booked_close_at": "2026-12-31T14:38:26Z",
    "booked_close_by": "patch481 determined_booking_auto",
-   "daily_attribution_date": "2026-12-30"
+   "daily_attribution_date": "2026-12-31",
+   "recheck_m5_change_pct": 15.65,
+   "entry_m5_source": "prebook_guard",
+   "entry_m5_reconciled": {
+    "patch": 755
+   }
   }
  ],
  "equity_history": [
@@ -61672,316 +61840,541 @@
    "time": "2026-12-29T18:05:03Z"
   },
   {
-   "time": "2026-12-29T19:18:47Z",
+   "event": "补丁495 自动同步：EXP-1089 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1089 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T19:18:47Z"
   },
   {
-   "time": "2026-12-29T19:40:55Z",
+   "event": "补丁495 自动同步：EXP-1090 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1090 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T19:40:55Z"
   },
   {
-   "time": "2026-12-29T20:11:47Z",
+   "event": "补丁495 自动同步：EXP-1091 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1091 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T20:11:47Z"
   },
   {
-   "time": "2026-12-29T21:51:37Z",
+   "event": "补丁495 自动同步：EXP-1092 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1092 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T21:51:37Z"
   },
   {
-   "time": "2026-12-29T21:56:29Z",
+   "event": "补丁495 自动同步：EXP-1093 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1093 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T21:56:29Z"
   },
   {
-   "time": "2026-12-29T21:56:29Z",
+   "event": "补丁495 自动同步：EXP-1094 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1094 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T21:56:29Z"
   },
   {
-   "time": "2026-12-29T22:14:08Z",
+   "event": "补丁495 自动同步：EXP-1095 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1095 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T22:14:08Z"
   },
   {
-   "time": "2026-12-29T22:57:03Z",
+   "event": "补丁495 自动同步：EXP-1096 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1096 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T22:57:03Z"
   },
   {
-   "time": "2026-12-29T23:18:37Z",
+   "event": "补丁495 自动同步：EXP-1097 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1097 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T23:18:37Z"
   },
   {
-   "time": "2026-12-29T23:18:37Z",
+   "event": "补丁495 自动同步：EXP-1098 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1098 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T23:18:37Z"
   },
   {
-   "time": "2026-12-29T23:23:49Z",
+   "event": "补丁495 自动同步：EXP-1099 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1099 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T23:23:49Z"
   },
   {
-   "time": "2026-12-29T23:45:44Z",
+   "event": "补丁495 自动同步：EXP-1100 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1100 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-29T23:45:44Z"
   },
   {
-   "time": "2026-12-30T00:28:47Z",
+   "event": "补丁495 自动同步：EXP-1101 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1101 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T00:28:47Z"
   },
   {
-   "time": "2026-12-30T00:33:39Z",
+   "event": "补丁495 自动同步：EXP-1102 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1102 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T00:33:39Z"
   },
   {
-   "time": "2026-12-30T01:15:15Z",
+   "event": "补丁495 自动同步：EXP-1103 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1103 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T01:15:15Z"
   },
   {
-   "time": "2026-12-30T01:15:15Z",
+   "event": "补丁495 自动同步：EXP-1104 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1104 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T01:15:15Z"
   },
   {
-   "time": "2026-12-30T01:24:40Z",
+   "event": "补丁495 自动同步：EXP-1105 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1105 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T01:24:40Z"
   },
   {
-   "time": "2026-12-30T01:29:33Z",
+   "event": "补丁495 自动同步：EXP-1106 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1106 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T01:29:33Z"
   },
   {
-   "time": "2026-12-30T02:11:27Z",
+   "event": "补丁495 自动同步：EXP-1107 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1107 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T02:11:27Z"
   },
   {
-   "time": "2026-12-30T02:53:36Z",
+   "event": "补丁495 自动同步：EXP-1108 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1108 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T02:53:36Z"
   },
   {
-   "time": "2026-12-30T03:41:12Z",
+   "event": "补丁495 自动同步：EXP-1109 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1109 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T03:41:12Z"
   },
   {
-   "time": "2026-12-30T04:07:53Z",
+   "event": "记账 EXP-1112 Dittmann short 待触发 pending_trigger（刷新入场 $0.00008284、止损 $0.000099408、目标 $0.000049704、仓位 £2.73 guard半风险缩仓，未成交）；模拟盘，无真实订单。",
    "round_id": "2026-12-30-0359",
-   "event": "记账 EXP-1112 Dittmann short 待触发 pending_trigger（刷新入场 $0.00008284、止损 $0.000099408、目标 $0.000049704、仓位 £2.73 guard半风险缩仓，未成交）；模拟盘，无真实订单。"
+   "time": "2026-12-30T04:07:53Z"
   },
   {
-   "time": "2026-12-30T04:12:45Z",
+   "event": "补丁495 自动同步：EXP-1110 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1110 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T04:12:45Z"
   },
   {
-   "time": "2026-12-30T04:12:45Z",
+   "event": "补丁495 自动同步：EXP-1111 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1111 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T04:12:45Z"
   },
   {
-   "time": "2026-12-30T04:12:45Z",
+   "event": "补丁500/599 自动销账：EXP-1112 VOID_DETERMINED 逾期未记账，已移出 pending_orders 并写入 verdicts.voided（第89条）；模拟盘，无真实订单。",
    "round_id": "void-determined-auto-patch599",
-   "event": "补丁500/599 自动销账：EXP-1112 VOID_DETERMINED 逾期未记账，已移出 pending_orders 并写入 verdicts.voided（第89条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T04:12:45Z"
   },
   {
-   "time": "2026-12-30T05:20:30Z",
+   "event": "补丁495 自动同步：EXP-1113 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1113 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T05:20:30Z"
   },
   {
-   "time": "2026-12-30T07:00:42Z",
+   "event": "补丁495 自动同步：EXP-1114 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1114 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T07:00:42Z"
   },
   {
-   "time": "2026-12-30T08:48:18Z",
+   "event": "补丁495 自动同步：EXP-1115 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1115 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T08:48:18Z"
   },
   {
-   "time": "2026-12-30T09:50:28Z",
+   "event": "补丁495 自动同步：EXP-1116 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1116 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T09:50:28Z"
   },
   {
-   "time": "2026-12-30T09:50:28Z",
+   "event": "补丁495 自动同步：EXP-1117 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1117 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T09:50:28Z"
   },
   {
-   "time": "2026-12-30T09:50:28Z",
+   "event": "补丁495 自动同步：EXP-1118 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1118 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T09:50:28Z"
   },
   {
-   "time": "2026-12-30T14:30:33Z",
+   "event": "补丁495 自动同步：EXP-1119 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1119 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T14:30:33Z"
   },
   {
-   "time": "2026-12-30T14:30:33Z",
+   "event": "补丁495 自动同步：EXP-1120 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1120 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T14:30:33Z"
   },
   {
-   "time": "2026-12-30T14:51:32Z",
+   "event": "补丁495 自动同步：EXP-1121 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1121 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T14:51:32Z"
   },
   {
-   "time": "2026-12-30T16:47:25Z",
+   "event": "补丁495 自动同步：EXP-1122 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1122 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T16:47:25Z"
   },
   {
-   "time": "2026-12-30T17:19:40Z",
+   "event": "补丁495 自动同步：EXP-1123 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1123 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T17:19:40Z"
   },
   {
-   "time": "2026-12-30T17:25:16Z",
+   "event": "补丁495 自动同步：EXP-1124 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1124 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T17:25:16Z"
   },
   {
-   "time": "2026-12-30T18:06:27Z",
+   "event": "补丁495 自动同步：EXP-1125 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1125 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T18:06:27Z"
   },
   {
-   "time": "2026-12-30T18:52:04Z",
+   "event": "补丁495 自动同步：EXP-1126 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1126 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T18:52:04Z"
   },
   {
-   "time": "2026-12-30T18:57:39Z",
+   "event": "补丁495 自动同步：EXP-1127 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1127 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T18:57:39Z"
   },
   {
-   "time": "2026-12-30T19:18:26Z",
+   "event": "补丁495 自动同步：EXP-1128 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1128 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T19:18:26Z"
   },
   {
-   "time": "2026-12-30T19:30:08Z",
+   "event": "补丁495 自动同步：EXP-1129 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1129 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T19:30:08Z"
   },
   {
-   "time": "2026-12-30T20:00:04Z",
+   "event": "记账 EXP-1130 PNN short 待触发 入场 $0.0001669 止损 $0.00020027999999999997 目标 $0.00010013999999999999 仓位 £1.37 entry_volume_spike_x 23.0158 fee_model B；模拟盘，无真实订单。",
    "round_id": "2026-12-30-1949",
-   "event": "记账 EXP-1130 PNN short 待触发 入场 $0.0001669 止损 $0.00020027999999999997 目标 $0.00010013999999999999 仓位 £1.37 entry_volume_spike_x 23.0158 fee_model B；模拟盘，无真实订单。"
+   "time": "2026-12-30T20:00:04Z"
   },
   {
-   "time": "2026-12-30T20:00:16Z",
+   "event": "补丁476 自动转成交：EXP-1130 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。",
    "round_id": "booking-fill-auto-patch476",
-   "event": "补丁476 自动转成交：EXP-1130 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T20:00:16Z"
   },
   {
-   "time": "2026-12-30T20:11:12Z",
+   "event": "补丁495 自动同步：EXP-1131 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1131 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T20:11:12Z"
   },
   {
-   "time": "2026-12-30T20:16:40Z",
+   "event": "补丁495 自动同步：EXP-1132 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1132 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T20:16:40Z"
   },
   {
-   "time": "2026-12-30T20:26:51Z",
+   "event": "补丁481 判定自动销账：EXP-1130 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。",
    "round_id": "determined-booking-auto-patch481",
-   "event": "补丁481 判定自动销账：EXP-1130 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。"
+   "time": "2026-12-30T20:26:51Z"
   },
   {
-   "time": "2026-12-30T21:24:43Z",
+   "event": "补丁495 自动同步：EXP-1133 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1133 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T21:24:43Z"
   },
   {
-   "time": "2026-12-30T21:30:14Z",
+   "event": "补丁495 自动同步：EXP-1134 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1134 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T21:30:14Z"
   },
   {
-   "time": "2026-12-30T22:05:56Z",
+   "event": "补丁495 自动同步：EXP-1135 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1135 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T22:05:56Z"
   },
   {
-   "time": "2026-12-30T22:12:39Z",
+   "event": "补丁476 自动转成交：EXP-1136 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。",
    "round_id": "booking-fill-auto-patch476",
-   "event": "补丁476 自动转成交：EXP-1136 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T22:12:39Z"
   },
   {
-   "time": "2026-12-30T22:12:40Z",
+   "event": "补丁787 有效期封顶伦敦23:59（第29/34条不隔夜）：EXP-1136:valid_until:2026-12-30T23:59:59Z->2026-12-30T23:59:00Z; EXP-1136:max_hold_until:2026-12-30T23:59:59Z->2026-12-30T23:59:00Z；模拟盘，无真实订单。",
    "round_id": "valid-until-cap-auto-patch787",
-   "event": "补丁787 有效期封顶伦敦23:59（第29/34条不隔夜）：EXP-1136:valid_until:2026-12-30T23:59:59Z->2026-12-30T23:59:00Z; EXP-1136:max_hold_until:2026-12-30T23:59:59Z->2026-12-30T23:59:00Z；模拟盘，无真实订单。"
+   "time": "2026-12-30T22:12:40Z"
   },
   {
-   "time": "2026-12-30T22:16:14Z",
+   "event": "补丁495 自动同步：EXP-1137 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1137 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T22:16:14Z"
   },
   {
-   "time": "2026-12-30T22:17:30Z",
+   "event": "补丁481 判定自动销账：EXP-1136 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。",
    "round_id": "determined-booking-auto-patch481",
-   "event": "补丁481 判定自动销账：EXP-1136 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。"
+   "time": "2026-12-30T22:17:30Z"
   },
   {
-   "time": "2026-12-30T22:46:57Z",
+   "event": "补丁495 自动同步：EXP-1138 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1138 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T22:46:57Z"
   },
   {
-   "time": "2026-12-30T23:31:33Z",
+   "event": "补丁495 自动同步：EXP-1139 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1139 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T23:31:33Z"
   },
   {
-   "time": "2026-12-30T23:31:33Z",
+   "event": "补丁495 自动同步：EXP-1140 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1140 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T23:31:33Z"
   },
   {
-   "time": "2026-12-30T23:31:33Z",
+   "event": "补丁495 自动同步：EXP-1141 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
    "round_id": "gate-void-auto-patch495",
-   "event": "补丁495 自动同步：EXP-1141 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+   "time": "2026-12-30T23:31:33Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1142 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T00:21:35Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1143 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T00:51:57Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1144 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T01:40:37Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1145 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:49:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1146 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:49:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1147 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:49:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1148 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:49:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1149 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:49:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1150 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:49:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1151 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:55:03Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1152 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T02:55:03Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1153 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T03:28:37Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1154 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T04:03:55Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1155 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T05:12:27Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1156 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T06:27:22Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1157 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T07:07:43Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1158 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T07:13:52Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1159 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T07:48:10Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1161 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T08:12:40Z"
+  },
+  {
+   "event": "补丁496 自动销账：EXP-1160 孤儿草案信号窗过期，已写入 verdicts.voided（第85条）；模拟盘，无真实订单。",
+   "round_id": "orphan-draft-auto-patch496",
+   "time": "2026-12-31T08:12:41Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1162 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T08:21:28Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1163 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T08:39:23Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1164 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T08:50:55Z"
+  },
+  {
+   "event": "补丁495 自动同步：EXP-1165 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。",
+   "round_id": "gate-void-auto-patch495",
+   "time": "2026-12-31T08:56:37Z"
+  },
+  {
+   "time": "2026-12-31T09:37:00Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1166 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T09:43:03Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1167 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:09:52Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1168 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:09:52Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1169 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:16:31Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1170 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:16:31Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1171 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:16:31Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1172 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:16:31Z",
+   "round_id": "void-determined-auto-patch599",
+   "event": "补丁500/599 自动销账：EXP-1173 VOID_DETERMINED 逾期未记账，已移出 pending_orders 并写入 verdicts.voided（第89条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:26:23Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1174 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T10:26:23Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1175 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T11:00:32Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1176 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T11:41:10Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1177 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T13:37:16Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1178 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T13:37:16Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1179 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T13:42:09Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1180 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T14:35:31Z",
+   "round_id": "booking-fill-auto-patch476",
+   "event": "补丁476 自动转成交：EXP-1181 记账快照在触发带内，pending→positions（第32/37/65条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T14:38:26Z",
+   "round_id": "determined-booking-auto-patch481",
+   "event": "补丁481 判定自动销账：EXP-1181 close（TRIGGER/CLOSE_DETERMINED 快照与判定时刻一致）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T15:10:27Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1182 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T15:40:20Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1183 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T17:00:31Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1184 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
+  },
+  {
+   "time": "2026-12-31T17:13:55Z",
+   "round_id": "gate-void-auto-patch495",
+   "event": "补丁495 自动同步：EXP-1185 gate VOID 逾期未同步，已写入 verdicts.voided（第55/84条）；模拟盘，无真实订单。"
   }
  ],
  "members": [
   {
    "name": "Muse",
    "role": "组长·调度",
-   "status": "复盘 22:28 轮次完成"
+   "status": "复盘 10:28 轮次完成"
   },
   {
    "name": "侦察兵",
    "role": "扫描",
-   "status": "2356 轮 0 新币 0 候选，MM 待复核"
+   "status": "1816 轮 0 新币 0 候选"
   },
   {
    "name": "看图员",
    "role": "看图",
-   "status": "MM 待复核，无新否决"
+   "status": "无待复核"
   },
   {
    "name": "军师",
    "role": "起草",
-   "status": "MM 候选待起草，无新草案"
+   "status": "无新草案"
   },
   {
    "name": "风控",
@@ -61997,7 +62390,7 @@
  "pending_orders": [],
  "positions": [],
  "principal_gbp": 1000,
- "realised_gbp": 91.66,
+ "realised_gbp": 91.04,
  "sizing_policy": {
   "risk_pct": 0.75,
   "settled_closes": 148,
@@ -62164,7 +62557,7 @@
   "window_net_pnl_gbp": -2.05,
   "qualifying_closes": 150,
   "baseline_qualifying_closes": 18,
-  "total_equity_gbp": 1091.66,
+  "total_equity_gbp": 1091.04,
   "probe_risk_pct": 0.5,
   "avg_position_gbp_last10_ge30k": 10.38,
   "avg_position_pct_total_equity_last10_ge30k": 0.95,
@@ -62194,24 +62587,24 @@
  },
  "sleeve": {
   "daily_brake_triggered": false,
-  "daily_realised_date": "2026-12-30",
-  "daily_realised_gbp": -0.71,
-  "daily_realised_prev_date": "2026-12-29",
-  "daily_realised_prev_gbp": -0.01,
-  "equity_gbp": 160.19,
-  "last_round": "2026-12-30T23:56:04Z",
+  "daily_realised_date": "2026-12-31",
+  "daily_realised_gbp": -0.62,
+  "daily_realised_prev_date": "2026-12-30",
+  "daily_realised_prev_gbp": -0.71,
+  "equity_gbp": 159.57,
+  "last_round": "2026-12-31T18:16:03Z",
   "last_round_candidates": 0,
   "last_round_new": 0,
   "principal_gbp": 100,
-  "realised_gbp": 60.19,
-  "total_candidates": 602,
-  "total_checked": 7101,
-  "total_filtered": 5657,
+  "realised_gbp": 59.57,
+  "total_candidates": 605,
+  "total_checked": 7125,
+  "total_filtered": 5681,
   "trial": "5/5",
-  "updated_at": "2026-12-30T23:56:04Z"
+  "updated_at": "2026-12-31T18:16:03Z"
  },
  "source": "trading-team ledger",
- "updated_at": "2026-12-30T23:56:04Z",
+ "updated_at": "2026-12-31T18:16:03Z",
  "verdicts": {
   "passed": [
    "EXP-004 Memeball 做多，已平仓：60 分钟时间止损离场 $0.0006233，实亏 −£1.82（成交 $0.0007356，7,370 个，£4.47）",
@@ -62653,7 +63046,8 @@
    "EXP-1068 QUANT short stop_hit 平仓 -1.10（第466笔；成交 2026-12-29T06:45:55Z $0.000205、出场 2026-12-29T07:15:23Z $0.0002961，价格 +44.44%/盈亏 -44.44%；双口径 M3 -1.16/实盘调整 -1.35）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
    "EXP-1080 WHOSRIGHT short target_hit 平仓 +1.09（第467笔；成交 2026-12-29T15:53:49Z $0.0001215、出场 2026-12-29T16:38:24Z $7.286e-05，价格 -40.03%/盈亏 +40.03%；双口径 M3 +1.04/实盘调整 +0.85）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
    "EXP-1130 PNN short stop_hit 平仓 -0.07（第468笔；成交 2026-12-30T20:00:04Z $0.0001669、出场 2026-12-30T20:24:26Z $0.000176，价格 +5.45%/盈亏 -5.45%；双口径 M3 -0.10/实盘调整 -0.29）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
-   "EXP-1136 BMAX short stop_hit 平仓 -0.64（第469笔；成交 2026-12-30T22:12:22Z $0.0001641、出场 2026-12-30T22:16:55Z $0.0002026，价格 +23.46%/盈亏 -23.46%；双口径 M3 -0.71/实盘调整 -0.90）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。"
+   "EXP-1136 BMAX short stop_hit 平仓 -0.64（第469笔；成交 2026-12-30T22:12:22Z $0.0001641、出场 2026-12-30T22:16:55Z $0.0002026，价格 +23.46%/盈亏 -23.46%；双口径 M3 -0.71/实盘调整 -0.90）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。",
+   "EXP-1181 Afterglow short stop_hit 平仓 -0.62（第470笔；成交 2026-12-31T14:35:21Z $0.00012、出场 2026-12-31T14:36:04Z $0.0001474，价格 +22.83%/盈亏 -22.83%；双口径 M3 -0.69/实盘调整 -0.88）。补丁481 判定自动销账，执行员勿重复记账；每笔复盘后台代笔。模拟盘，无真实订单。"
   ],
   "pending": [
    "ANT 多单重审（收盘 $106.45 站回 $83，触发风控重审）"
@@ -64956,360 +65350,660 @@
    },
    {
     "exp_id": "EXP-1089",
-    "symbol": "PUMPATHON",
     "mint": "29MW9FNDVg2NLF8vRpt7q6ob49xGU82vr7xM1efrpump",
-    "time": "2026-12-29T19:18:47Z",
-    "reason": "gate VOID 2026-12-29T19:13:24Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing tier=long_stopped_art736、position_gbp=0，不生成可成交触发单；预取快照19:11Z现价$0.00008994较入场$0.0001099偏离-18.2%且接近止损$0.00008792，流动性$21,778.70，RugCheck score80 dangers=[Creator history of rugged tokens]与复核score1/dangers[]冲突，未确认不批准。非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T19:13:24Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing tier=long_stopped_art736、position_gbp=0，不生成可成交触发单；预取快照19:11Z现价$0.00008994较入场$0.0001099偏离-18.2%且接近止损$0.00008792，流动性$21,778.70，RugCheck score80 dangers=[Creator history of rugged tokens]与复核score1/dangers[]冲突，未确认不批准。非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "PUMPATHON",
+    "time": "2026-12-29T19:18:47Z"
    },
    {
     "exp_id": "EXP-1090",
-    "symbol": "Supertrump",
     "mint": "Ck1sZxcmLT6o76SpmmFoJCxp2gxTEaW23VYMWoWfpump",
-    "time": "2026-12-29T19:40:55Z",
-    "reason": "gate VOID 2026-12-29T19:34:19Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing tier=long_stopped_art736、position_gbp=0，不生成可成交触发单；预取快照2026-12-29T19:30:26Z现价$0.0001274较入场$0.00007719偏离+65.0%（已越目标$0.000108066）、流动性$30,657.43、RugCheck score1 dangers[]，真实性通过但做多全停。非金额上限/槽位/刹车否决。看图员pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T19:34:19Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing tier=long_stopped_art736、position_gbp=0，不生成可成交触发单；预取快照2026-12-29T19:30:26Z现价$0.0001274较入场$0.00007719偏离+65.0%（已越目标$0.000108066）、流动性$30,657.43、RugCheck score1 dangers[]，真实性通过但做多全停。非金额上限/槽位/刹车否决。看图员pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Supertrump",
+    "time": "2026-12-29T19:40:55Z"
    },
    {
     "exp_id": "EXP-1091",
-    "symbol": "GEN",
     "mint": "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump",
-    "time": "2026-12-29T20:11:47Z",
-    "reason": "gate VOID 2026-12-29T20:06:09Z £0: chart veto: 复核时点 m5 +151%、h1 +590%，短时抛物线式失控波动；m5买卖盘629/628均衡、流动性$27,663未流失，但结构不稳定；CHARTER第736条做多三档全停新开仓，liquidity_sizing tier=long_stopped_art736、position_gbp=0，不生成可成交触发单 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T20:06:09Z £0: chart veto: 复核时点 m5 +151%、h1 +590%，短时抛物线式失控波动；m5买卖盘629/628均衡、流动性$27,663未流失，但结构不稳定；CHARTER第736条做多三档全停新开仓，liquidity_sizing tier=long_stopped_art736、position_gbp=0，不生成可成交触发单 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "GEN",
+    "time": "2026-12-29T20:11:47Z"
    },
    {
     "exp_id": "EXP-1092",
-    "symbol": "Max",
     "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-    "time": "2026-12-29T21:51:37Z",
-    "reason": "gate VOID 2026-12-29T21:42:37Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-29T21:40:39Z现价$0.0008976未越止损$0.00063248、流动性$61,894.57≥$20,000、RugCheck score 2001 dangers[]，真实性通过；图注pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T21:42:37Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-29T21:40:39Z现价$0.0008976未越止损$0.00063248、流动性$61,894.57≥$20,000、RugCheck score 2001 dangers[]，真实性通过；图注pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Max",
+    "time": "2026-12-29T21:51:37Z"
    },
    {
     "exp_id": "EXP-1093",
-    "symbol": "Max",
     "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-    "time": "2026-12-29T21:56:29Z",
-    "reason": "gate VOID 2026-12-29T21:51:24Z £0: EXP-1093 long VOID: CHARTER art736 longs stopped all bands, position £0 long_stopped_art736; snapshot $0.0008976 liq $61894.57 RugCheck 2001 dangers[] authenticity pass, chart pass recorded only 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T21:51:24Z £0: EXP-1093 long VOID: CHARTER art736 longs stopped all bands, position £0 long_stopped_art736; snapshot $0.0008976 liq $61894.57 RugCheck 2001 dangers[] authenticity pass, chart pass recorded only 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Max",
+    "time": "2026-12-29T21:56:29Z"
    },
    {
     "exp_id": "EXP-1094",
-    "symbol": "2027",
     "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-    "time": "2026-12-29T21:56:29Z",
-    "reason": "gate VOID 2026-12-29T21:51:24Z £0: EXP-1094 long VOID: CHARTER art736 longs stopped all bands, position £0 long_stopped_art736; snapshot $0.000382 liq $40045.49 RugCheck 1 dangers[] authenticity pass, chart pass recorded only 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T21:51:24Z £0: EXP-1094 long VOID: CHARTER art736 longs stopped all bands, position £0 long_stopped_art736; snapshot $0.000382 liq $40045.49 RugCheck 1 dangers[] authenticity pass, chart pass recorded only 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "2027",
+    "time": "2026-12-29T21:56:29Z"
    },
    {
     "exp_id": "EXP-1095",
-    "symbol": "QZEC",
     "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
-    "time": "2026-12-29T22:14:08Z",
-    "reason": "gate VOID 2026-12-29T22:08:48Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-29T22:06:00Z现价$0.001007未越止损$0.00079728、流动性$66,176.07≥$20,000、RugCheck score 1 dangers[]，真实性通过；图注pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T22:08:48Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-29T22:06:00Z现价$0.001007未越止损$0.00079728、流动性$66,176.07≥$20,000、RugCheck score 1 dangers[]，真实性通过；图注pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "QZEC",
+    "time": "2026-12-29T22:14:08Z"
    },
    {
     "exp_id": "EXP-1096",
-    "symbol": "AXEL",
     "mint": "3PDPFAFVXkuiqo4KvQUAX9FMxkgwtUpaRbaF4vKYpump",
-    "time": "2026-12-29T22:57:03Z",
-    "reason": "gate VOID 2026-12-29T22:51:32Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T22:51:32Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "AXEL",
+    "time": "2026-12-29T22:57:03Z"
    },
    {
     "exp_id": "EXP-1097",
-    "symbol": "RETARDS",
     "mint": "H5D8naJGuwfDq5HTkJBhfHz21KiYaTZtRtp1eKaWRybh",
-    "time": "2026-12-29T23:18:37Z",
-    "reason": "gate VOID 2026-12-29T23:05:10Z £0: EXP-1097 long VOID art.736 long entries stopped all bands, position £0; rechecked DexScreener 2026-12-29T23:04:37Z price $0.00007690 above stop $0.000070376, liquidity $22927.16, RugCheck score 1 dangers [] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T23:05:10Z £0: EXP-1097 long VOID art.736 long entries stopped all bands, position £0; rechecked DexScreener 2026-12-29T23:04:37Z price $0.00007690 above stop $0.000070376, liquidity $22927.16, RugCheck score 1 dangers [] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "RETARDS",
+    "time": "2026-12-29T23:18:37Z"
    },
    {
     "exp_id": "EXP-1098",
-    "symbol": "mimbo",
     "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-    "time": "2026-12-29T23:18:37Z",
-    "reason": "gate VOID 2026-12-29T23:05:10Z £0: EXP-1098 long VOID art.736 long entries stopped all bands, position £0; rechecked DexScreener 2026-12-29T23:04:38Z price $0.00009287 above stop $0.000079024, liquidity $20479.34, RugCheck score 1 dangers [] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T23:05:10Z £0: EXP-1098 long VOID art.736 long entries stopped all bands, position £0; rechecked DexScreener 2026-12-29T23:04:38Z price $0.00009287 above stop $0.000079024, liquidity $20479.34, RugCheck score 1 dangers [] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "mimbo",
+    "time": "2026-12-29T23:18:37Z"
    },
    {
     "exp_id": "EXP-1099",
-    "symbol": "PERC",
     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-    "time": "2026-12-29T23:23:49Z",
-    "reason": "gate VOID 2026-12-29T23:18:21Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T23:18:21Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "PERC",
+    "time": "2026-12-29T23:23:49Z"
    },
    {
     "exp_id": "EXP-1100",
-    "symbol": "RETARDS",
     "mint": "H5D8naJGuwfDq5HTkJBhfHz21KiYaTZtRtp1eKaWRybh",
-    "time": "2026-12-29T23:45:44Z",
-    "reason": "gate VOID 2026-12-29T23:39:52Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。核对：预取快照2026-12-29T23:37:31Z价$0.00006181较入场$0.00007483偏离-17.4%超5%，已重拉DexScreener（2026-12-29T23:39:32Z，主池pumpswap）现价$0.00006333（较入场-15.4%，未越止损$0.000059864）、流动性$20,709.78≥$20,000；RugCheck score 1、dangers[]（快照），真实性通过（holders1880、top10 34.50%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-29T23:39:52Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。核对：预取快照2026-12-29T23:37:31Z价$0.00006181较入场$0.00007483偏离-17.4%超5%，已重拉DexScreener（2026-12-29T23:39:32Z，主池pumpswap）现价$0.00006333（较入场-15.4%，未越止损$0.000059864）、流动性$20,709.78≥$20,000；RugCheck score 1、dangers[]（快照），真实性通过（holders1880、top10 34.50%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "RETARDS",
+    "time": "2026-12-29T23:45:44Z"
    },
    {
     "exp_id": "EXP-1101",
-    "symbol": "AI",
     "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
-    "time": "2026-12-30T00:28:47Z",
-    "reason": "gate VOID 2026-12-30T00:20:41Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。核对：预取快照2026-12-30T00:19:37Z现价$0.00009997较入场$0.0001018偏离-1.8%（≤5分钟、未越止损$0.00008144）、流动性$26,252.75≥$20,000、RugCheck score 1 dangers[]，真实性通过（holders2062、top10 34.06%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T00:20:41Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。核对：预取快照2026-12-30T00:19:37Z现价$0.00009997较入场$0.0001018偏离-1.8%（≤5分钟、未越止损$0.00008144）、流动性$26,252.75≥$20,000、RugCheck score 1 dangers[]，真实性通过（holders2062、top10 34.06%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "AI",
+    "time": "2026-12-30T00:28:47Z"
    },
    {
     "exp_id": "EXP-1102",
-    "symbol": "AI",
     "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
-    "time": "2026-12-30T00:33:39Z",
-    "reason": "gate VOID 2026-12-30T00:28:30Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。预取快照2026-12-30T00:27:09Z现价$0.00009175较入场$0.0001086偏离-15.5%（未越止损$0.00008688）、流动性$25,235.22≥$20,000、RugCheck score 1 dangers[]，真实性通过（holders2371、top10 33.83%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T00:28:30Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。预取快照2026-12-30T00:27:09Z现价$0.00009175较入场$0.0001086偏离-15.5%（未越止损$0.00008688）、流动性$25,235.22≥$20,000、RugCheck score 1 dangers[]，真实性通过（holders2371、top10 33.83%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "AI",
+    "time": "2026-12-30T00:33:39Z"
    },
    {
     "exp_id": "EXP-1103",
-    "symbol": "2027",
     "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-    "time": "2026-12-30T01:15:15Z",
-    "reason": "gate VOID 2026-12-30T01:06:28Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-30T01:04:39Z现价$0.002198较入场$0.002219偏离-0.95%（未越止损$0.0017752）、流动性$128,783.89≥$20,000、RugCheck score 1 dangers[]，真实性通过（top10 11.85%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T01:06:28Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-30T01:04:39Z现价$0.002198较入场$0.002219偏离-0.95%（未越止损$0.0017752）、流动性$128,783.89≥$20,000、RugCheck score 1 dangers[]，真实性通过（top10 11.85%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "2027",
+    "time": "2026-12-30T01:15:15Z"
    },
    {
     "exp_id": "EXP-1104",
-    "symbol": "AI",
     "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
-    "time": "2026-12-30T01:15:15Z",
-    "reason": "gate VOID 2026-12-30T01:06:28Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-30T01:04:43Z现价$0.00007949较入场$0.00009347偏离-15.0%（未越止损$0.000074776）、流动性$23,428.27≥$20,000、RugCheck score 1 dangers[]，真实性通过（holders2877、top10 37.12%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T01:06:28Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-30T01:04:43Z现价$0.00007949较入场$0.00009347偏离-15.0%（未越止损$0.000074776）、流动性$23,428.27≥$20,000、RugCheck score 1 dangers[]，真实性通过（holders2877、top10 37.12%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "AI",
+    "time": "2026-12-30T01:15:15Z"
    },
    {
     "exp_id": "EXP-1105",
-    "symbol": "P27",
     "mint": "jh6ndF7UihwVrDGYWYe6JeVb6EgQJCkvZWeqWhopump",
-    "time": "2026-12-30T01:24:40Z",
-    "reason": "gate VOID 2026-12-30T01:14:58Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-30T01:12:49Z现价$0.01039较入场$0.01038偏离+0.10%（未越止损$0.008304）、流动性$208,133.29≥$20,000、RugCheck score 33 dangers[]，真实性通过（holders776、top10 9.91%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T01:14:58Z £0: 第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车否决。快照2026-12-30T01:12:49Z现价$0.01039较入场$0.01038偏离+0.10%（未越止损$0.008304）、流动性$208,133.29≥$20,000、RugCheck score 33 dangers[]，真实性通过（holders776、top10 9.91%、卖税0%、LP锁定、mint/freeze放弃）；看图pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T01:24:40Z"
    },
    {
     "exp_id": "EXP-1106",
-    "symbol": "P27",
     "mint": "jh6ndF7UihwVrDGYWYe6JeVb6EgQJCkvZWeqWhopump",
-    "time": "2026-12-30T01:29:33Z",
-    "reason": "gate VOID 2026-12-30T01:24:25Z £0: VOID: CHARTER第736条做多三档全停新开仓(long_stopped_art736), position_gbp=0/qty=0, 不生成可成交单; 快照01:22:13Z现价$0.01045未越止损$0.008352、流动性$207,921.47≥$20,000、RugCheck dangers[]真实性过、看图pass只记录; 非金额上限/槽位/刹车否决, 恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T01:24:25Z £0: VOID: CHARTER第736条做多三档全停新开仓(long_stopped_art736), position_gbp=0/qty=0, 不生成可成交单; 快照01:22:13Z现价$0.01045未越止损$0.008352、流动性$207,921.47≥$20,000、RugCheck dangers[]真实性过、看图pass只记录; 非金额上限/槽位/刹车否决, 恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T01:29:33Z"
    },
    {
     "exp_id": "EXP-1107",
-    "symbol": "VETO",
     "mint": "ERdft1r44UPB8wJTuiYi7zF4CDi7khu41yALWmVpump",
-    "time": "2026-12-30T02:11:27Z",
-    "reason": "gate VOID 2026-12-30T02:06:06Z £0: 第736条做多三档全停新开仓(long_stopped_art736), position_gbp=0/qty=0, 不生成可成交单; 快照2026-12-30T02:04:37Z现价$0.0001062较入场$0.0001076偏离-1.30%未越止损$0.00008608、流动性$20,295.04≥$20,000、RugCheck score 1 dangers[]真实性过(holders1587/top10 23.22%/卖税0%/LP锁定/mint-freeze放弃)、看图pass只记录; 非金额上限/槽位/刹车否决, 恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T02:06:06Z £0: 第736条做多三档全停新开仓(long_stopped_art736), position_gbp=0/qty=0, 不生成可成交单; 快照2026-12-30T02:04:37Z现价$0.0001062较入场$0.0001076偏离-1.30%未越止损$0.00008608、流动性$20,295.04≥$20,000、RugCheck score 1 dangers[]真实性过(holders1587/top10 23.22%/卖税0%/LP锁定/mint-freeze放弃)、看图pass只记录; 非金额上限/槽位/刹车否决, 恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "VETO",
+    "time": "2026-12-30T02:11:27Z"
    },
    {
     "exp_id": "EXP-1108",
-    "symbol": "LOOKSMAX",
     "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-    "time": "2026-12-30T02:53:36Z",
-    "reason": "gate VOID 2026-12-30T02:48:25Z £0: 第736条做多三档全停新开仓，草案position_gbp=0/qty=0/risk=0，不生成可成交触发单；快照核对通过只记录（2026-12-30T02:46:00Z现价$0.0001744较入场$0.0001714偏离+1.75%未越止损$0.00013712、流动性$50,242.69≥$20,000、RugCheck score1 dangers[]），图注pass只记录。非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T02:48:25Z £0: 第736条做多三档全停新开仓，草案position_gbp=0/qty=0/risk=0，不生成可成交触发单；快照核对通过只记录（2026-12-30T02:46:00Z现价$0.0001744较入场$0.0001714偏离+1.75%未越止损$0.00013712、流动性$50,242.69≥$20,000、RugCheck score1 dangers[]），图注pass只记录。非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "LOOKSMAX",
+    "time": "2026-12-30T02:53:36Z"
    },
    {
     "exp_id": "EXP-1109",
-    "symbol": "ALON",
     "mint": "7Ht3iEvZk3CJ8YNMkj72M9nRe3NT7ddpxjbPQC42pump",
-    "time": "2026-12-30T03:41:11Z",
-    "reason": "gate VOID 2026-12-30T03:35:20Z £0: 第736条做多三档全停新开仓，草案position_gbp=0/qty=0/risk=0，不生成可成交触发单；快照核对只记录（2026-12-30T03:33:42Z现价$0.0004456=入场未越止损$0.00035648、流动性$42,131.06≥$20,000、RugCheck dangers[]，复核score1/holders1137/top10 27.68%/LP锁定/权限放弃/卖税0%），图注pass只记录。非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T03:35:20Z £0: 第736条做多三档全停新开仓，草案position_gbp=0/qty=0/risk=0，不生成可成交触发单；快照核对只记录（2026-12-30T03:33:42Z现价$0.0004456=入场未越止损$0.00035648、流动性$42,131.06≥$20,000、RugCheck dangers[]，复核score1/holders1137/top10 27.68%/LP锁定/权限放弃/卖税0%），图注pass只记录。非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "ALON",
+    "time": "2026-12-30T03:41:11Z"
    },
    {
     "exp_id": "EXP-1110",
-    "symbol": "ALON",
     "mint": "7Ht3iEvZk3CJ8YNMkj72M9nRe3NT7ddpxjbPQC42pump",
-    "time": "2026-12-30T04:12:45Z",
-    "reason": "gate VOID 2026-12-30T04:05:54Z £0: art736 long stopped all bands, position 0; snapshot $0.00046 liq $42716.44 rugcheck30 dangers[] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T04:05:54Z £0: art736 long stopped all bands, position 0; snapshot $0.00046 liq $42716.44 rugcheck30 dangers[] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "ALON",
+    "time": "2026-12-30T04:12:45Z"
    },
    {
     "exp_id": "EXP-1111",
-    "symbol": "GLORP",
     "mint": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
-    "time": "2026-12-30T04:12:45Z",
-    "reason": "gate VOID 2026-12-30T04:05:54Z £0: art736 long stopped all bands, position 0; snapshot $0.00008847 liq $24677.69 rugcheck1 dangers[] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T04:05:54Z £0: art736 long stopped all bands, position 0; snapshot $0.00008847 liq $24677.69 rugcheck1 dangers[] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "GLORP",
+    "time": "2026-12-30T04:12:45Z"
    },
    {
     "exp_id": "EXP-1112",
-    "symbol": "Dittmann",
     "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
-    "time": "2026-12-30T04:12:45Z",
-    "reason": "watch VOID_DETERMINED 2026-12-30T04:08:42Z £0: watch VOID_DETERMINED: Dittmann (EXP-1112) post-booking snapshot $0.0001132 crossed stop $9.9408e-05 (condition above_stop, direction short, entry $8.284e-05, stop $9.9408e-05, liquidity $22165.97); executor to book void (decisions void row + board verdicts.voided + remove pending_orders) 执行员记账期限（判定后2分钟保底，补丁619）逾期未落，补丁500/599/619 sync 自动销账（第89/187/207条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "watch VOID_DETERMINED 2026-12-30T04:08:42Z £0: watch VOID_DETERMINED: Dittmann (EXP-1112) post-booking snapshot $0.0001132 crossed stop $9.9408e-05 (condition above_stop, direction short, entry $8.284e-05, stop $9.9408e-05, liquidity $22165.97); executor to book void (decisions void row + board verdicts.voided + remove pending_orders) 执行员记账期限（判定后2分钟保底，补丁619）逾期未落，补丁500/599/619 sync 自动销账（第89/187/207条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Dittmann",
+    "time": "2026-12-30T04:12:45Z"
    },
    {
     "exp_id": "EXP-1113",
-    "symbol": "AINN",
     "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-    "time": "2026-12-30T05:20:30Z",
-    "reason": "gate VOID 2026-12-30T05:15:04Z £0: 第736条做多三档全停新开仓(long_stopped_art736，2026-12-27 Ryan批准Claude决定)，position_gbp=0/qty=0，不生成可成交单；重拉2026-12-30T05:14:18Z DexScreener主池现价$0.0003412较入场$0.0002293偏离+48.8%（未越止损$0.00018344、已越目标$0.00032102）、流动性$38,733.66≥$20,000、预取快照2026-12-30T05:12:47Z RugCheck score 1 dangers[]，真实性通过(holders2429/top10 24.7273%/卖税0%/LP锁定/mint-freeze放弃)；chart veto记录只记录不作终局否决: 复核2026-12-30T05:09:51Z m5=+69.65% h1=+696% 抛物线失控波动，m5买1126/卖1464卖压占优，流动性$32824；非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T05:15:04Z £0: 第736条做多三档全停新开仓(long_stopped_art736，2026-12-27 Ryan批准Claude决定)，position_gbp=0/qty=0，不生成可成交单；重拉2026-12-30T05:14:18Z DexScreener主池现价$0.0003412较入场$0.0002293偏离+48.8%（未越止损$0.00018344、已越目标$0.00032102）、流动性$38,733.66≥$20,000、预取快照2026-12-30T05:12:47Z RugCheck score 1 dangers[]，真实性通过(holders2429/top10 24.7273%/卖税0%/LP锁定/mint-freeze放弃)；chart veto记录只记录不作终局否决: 复核2026-12-30T05:09:51Z m5=+69.65% h1=+696% 抛物线失控波动，m5买1126/卖1464卖压占优，流动性$32824；非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "AINN",
+    "time": "2026-12-30T05:20:30Z"
    },
    {
     "exp_id": "EXP-1114",
-    "symbol": "MOLLOP",
     "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
-    "time": "2026-12-30T07:00:42Z",
-    "reason": "gate VOID 2026-12-30T06:53:49Z £0: VOID：第736条做多三档全停新开仓（board sizing_policy defaults_long long_stopped_art736，仓位£0）；真实性通过只记录：快照2026-12-30T06:51:09Z现价$0.0002445=入场未越止损$0.0001956、流动性$36,849.93≥$20,000、RugCheck score 1 dangers[]、holders4124/top10 28.78%/卖税0%/LP锁定/mint-freeze放弃；看图pass只记录。非金额上限/槽位/刹车否决，不生成可成交触发单，模拟盘。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T06:53:49Z £0: VOID：第736条做多三档全停新开仓（board sizing_policy defaults_long long_stopped_art736，仓位£0）；真实性通过只记录：快照2026-12-30T06:51:09Z现价$0.0002445=入场未越止损$0.0001956、流动性$36,849.93≥$20,000、RugCheck score 1 dangers[]、holders4124/top10 28.78%/卖税0%/LP锁定/mint-freeze放弃；看图pass只记录。非金额上限/槽位/刹车否决，不生成可成交触发单，模拟盘。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "MOLLOP",
+    "time": "2026-12-30T07:00:42Z"
    },
    {
     "exp_id": "EXP-1115",
-    "symbol": "P27",
     "mint": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
-    "time": "2026-12-30T08:48:18Z",
-    "reason": "gate VOID 2026-12-30T08:39:32Z £0: 第736条做多三档全停新开仓，草案仓位£0/数量0，不生成可成交触发单；快照08:37:09Z现价$0.2952未越止损$0.23616、流动性$1,119,039.54≥$20,000、RugCheck score12901 dangers[]，真实性无danger，看图pass只记录。非金额上限/槽位/刹车否决。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T08:39:32Z £0: 第736条做多三档全停新开仓，草案仓位£0/数量0，不生成可成交触发单；快照08:37:09Z现价$0.2952未越止损$0.23616、流动性$1,119,039.54≥$20,000、RugCheck score12901 dangers[]，真实性无danger，看图pass只记录。非金额上限/槽位/刹车否决。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T08:48:18Z"
    },
    {
     "exp_id": "EXP-1116",
-    "symbol": "P27",
     "mint": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
-    "time": "2026-12-30T09:50:28Z",
-    "reason": "gate VOID 2026-12-30T09:44:21Z £0: VOID：第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓实测 long_stopped_art736 position_gbp=0，不生成可成交单；真实性/流动性/看图pass只记录，非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T09:44:21Z £0: VOID：第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓实测 long_stopped_art736 position_gbp=0，不生成可成交单；真实性/流动性/看图pass只记录，非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T09:50:28Z"
    },
    {
     "exp_id": "EXP-1117",
-    "symbol": "SB",
     "mint": "2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH",
-    "time": "2026-12-30T09:50:28Z",
-    "reason": "gate VOID 2026-12-30T09:44:21Z £0: VOID：第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓实测 long_stopped_art736 position_gbp=0，不生成可成交单；真实性/流动性/看图pass只记录，非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T09:44:21Z £0: VOID：第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓实测 long_stopped_art736 position_gbp=0，不生成可成交单；真实性/流动性/看图pass只记录，非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SB",
+    "time": "2026-12-30T09:50:28Z"
    },
    {
     "exp_id": "EXP-1118",
-    "symbol": "Neat",
     "mint": "62j4hTUNWYJLi3JTVanJuE9KYHJcpd7wrk3oYf5L9mMX",
-    "time": "2026-12-30T09:50:28Z",
-    "reason": "gate VOID 2026-12-30T09:44:21Z £0: VOID：第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓实测 long_stopped_art736 position_gbp=0，不生成可成交单；真实性/流动性/看图pass只记录，非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T09:44:21Z £0: VOID：第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓实测 long_stopped_art736 position_gbp=0，不生成可成交单；真实性/流动性/看图pass只记录，非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Neat",
+    "time": "2026-12-30T09:50:28Z"
    },
    {
     "exp_id": "EXP-1119",
-    "symbol": "Grolar",
     "mint": "HWrPSgKayVSYPD6oJMSQjTnXwwG1YDFrPiu16qfnpump",
-    "time": "2026-12-30T14:30:33Z",
-    "reason": "gate VOID 2026-12-30T14:24:52Z £0: 重拉现价$0.0001768（快照$0.0002472偏离入场>5%故重拉）未越止损$0.00016232、流动性$28,521.36≥$20,000、RugCheck score 1 dangers[]、真实性通过、看图pass只记录；但CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓position_gbp=0/qty=0/risk=0，VOID不生成可成交单，非金额上限/槽位/总风险/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T14:24:52Z £0: 重拉现价$0.0001768（快照$0.0002472偏离入场>5%故重拉）未越止损$0.00016232、流动性$28,521.36≥$20,000、RugCheck score 1 dangers[]、真实性通过、看图pass只记录；但CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓position_gbp=0/qty=0/risk=0，VOID不生成可成交单，非金额上限/槽位/总风险/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Grolar",
+    "time": "2026-12-30T14:30:33Z"
    },
    {
     "exp_id": "EXP-1120",
-    "symbol": "ALTANNAR",
     "mint": "J4CtARARVFrGiFLp6tVDLJNwAE3DEaeZSbxEgbZ8pump",
-    "time": "2026-12-30T14:30:33Z",
-    "reason": "gate VOID 2026-12-30T14:24:52Z £0: 重拉现价$0.0001037（快照$0.00009935接近/低于止损故重拉）未越止损$0.00009992、流动性$21,468.34≥$20,000、RugCheck score 1 dangers[]、真实性通过、看图pass只记录；但CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓position_gbp=0/qty=0/risk=0，VOID不生成可成交单，非金额上限/槽位/总风险/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T14:24:52Z £0: 重拉现价$0.0001037（快照$0.00009935接近/低于止损故重拉）未越止损$0.00009992、流动性$21,468.34≥$20,000、RugCheck score 1 dangers[]、真实性通过、看图pass只记录；但CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓position_gbp=0/qty=0/risk=0，VOID不生成可成交单，非金额上限/槽位/总风险/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "ALTANNAR",
+    "time": "2026-12-30T14:30:33Z"
    },
    {
     "exp_id": "EXP-1121",
-    "symbol": "MM",
     "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-    "time": "2026-12-30T14:51:32Z",
-    "reason": "gate VOID 2026-12-30T14:45:51Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓position_gbp=0/qty=0/risk=0，VOID不生成可成交单；快照2026-12-30T14:44:35Z现价$0.0001277未越止损$0.00010304、流动性$22,930.19≥$20,000、RugCheck score 1 dangers[]，真实性通过、看图pass只记录；非金额上限/槽位/总风险/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T14:45:51Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），定仓position_gbp=0/qty=0/risk=0，VOID不生成可成交单；快照2026-12-30T14:44:35Z现价$0.0001277未越止损$0.00010304、流动性$22,930.19≥$20,000、RugCheck score 1 dangers[]，真实性通过、看图pass只记录；非金额上限/槽位/总风险/刹车否决，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "MM",
+    "time": "2026-12-30T14:51:32Z"
    },
    {
     "exp_id": "EXP-1122",
-    "symbol": "HANDS",
     "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
-    "time": "2026-12-30T16:47:25Z",
-    "reason": "gate VOID 2026-12-30T16:41:56Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T16:40:25Z现价$0.0001197未越止损$0.00009576、流动性$22,185.29≥$20,000、RugCheck1 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T16:41:56Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T16:40:25Z现价$0.0001197未越止损$0.00009576、流动性$22,185.29≥$20,000、RugCheck1 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "HANDS",
+    "time": "2026-12-30T16:47:25Z"
    },
    {
     "exp_id": "EXP-1123",
-    "symbol": "P27",
     "mint": "Bmvg8C5p5fbML5ubmFJMzLNmZ4WBTSvgue8C5h7Zpump",
-    "time": "2026-12-30T17:19:40Z",
-    "reason": "gate VOID 2026-12-30T17:10:33Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T17:08:00Z现价$0.03205未越止损$0.025648、流动性$366,775.50≥$20,000、RugCheck2901 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T17:10:33Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T17:08:00Z现价$0.03205未越止损$0.025648、流动性$366,775.50≥$20,000、RugCheck2901 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T17:19:40Z"
    },
    {
     "exp_id": "EXP-1124",
-    "symbol": "P27",
     "mint": "Bmvg8C5p5fbML5ubmFJMzLNmZ4WBTSvgue8C5h7Zpump",
-    "time": "2026-12-30T17:25:16Z",
-    "reason": "gate VOID 2026-12-30T17:19:27Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T17:17:20Z现价$0.03216未越止损$0.02564、流动性$365,806.87≥$20,000、RugCheck2901 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T17:19:27Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T17:17:20Z现价$0.03216未越止损$0.02564、流动性$365,806.87≥$20,000、RugCheck2901 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T17:25:16Z"
    },
    {
     "exp_id": "EXP-1125",
-    "symbol": "SOCK",
     "mint": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump",
-    "time": "2026-12-30T18:06:27Z",
-    "reason": "gate VOID 2026-12-30T18:00:11Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T17:59:05Z现价$0.0001336未越止损$0.00010392、流动性$23,404.63≥$20,000、RugCheck1 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T18:00:11Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T17:59:05Z现价$0.0001336未越止损$0.00010392、流动性$23,404.63≥$20,000、RugCheck1 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SOCK",
+    "time": "2026-12-30T18:06:27Z"
    },
    {
     "exp_id": "EXP-1126",
-    "symbol": "P27",
     "mint": "ndNoxF3kbgh8yCxsZUCTfdrWKwk9QWNoxL5uqcEpump",
-    "time": "2026-12-30T18:52:04Z",
-    "reason": "gate VOID 2026-12-30T18:43:49Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T18:41:52Z现价$0.05391未越止损$0.042888、流动性$471,804.36≥$20,000、RugCheck2901 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T18:43:49Z £0: 第736条做多三档全停新开仓（long_stopped_art736，仓位£0），gate VOID；快照2026-12-30T18:41:52Z现价$0.05391未越止损$0.042888、流动性$471,804.36≥$20,000、RugCheck2901 dangers[]，真实性无否决项，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T18:52:04Z"
    },
    {
     "exp_id": "EXP-1127",
-    "symbol": "P27",
     "mint": "ndNoxF3kbgh8yCxsZUCTfdrWKwk9QWNoxL5uqcEpump",
-    "time": "2026-12-30T18:57:39Z",
-    "reason": "gate VOID 2026-12-30T18:51:52Z £0: art736 long stopped all bands, position 0; snapshot price 0.05408 above stop, liq 472846.53, RugCheck 2901 dangers [] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T18:51:52Z £0: art736 long stopped all bands, position 0; snapshot price 0.05408 above stop, liq 472846.53, RugCheck 2901 dangers [] 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T18:57:39Z"
    },
    {
     "exp_id": "EXP-1128",
-    "symbol": "Max",
     "mint": "HXr6iwnikUyytSBQHEJftyrnuAGjm79D5Qg3Hyc8pump",
-    "time": "2026-12-30T19:18:25Z",
-    "reason": "gate VOID 2026-12-30T19:10:33Z £0: 流动性跌破$20,000可退出下限：快照2026-12-30T19:09:17Z流动性$18,700.71、RugCheck dangers=[Low Liquidity]，风控重拉DexScreener主对6daZYrBeB7sVS9ndfvLDe31rCwbULakX4g9BuXRpicry现价$0.000001130、流动性$1,224.62，价格已崩离入场$0.0001352，真实性/可退出检查不过，gate VOID；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T19:10:33Z £0: 流动性跌破$20,000可退出下限：快照2026-12-30T19:09:17Z流动性$18,700.71、RugCheck dangers=[Low Liquidity]，风控重拉DexScreener主对6daZYrBeB7sVS9ndfvLDe31rCwbULakX4g9BuXRpicry现价$0.000001130、流动性$1,224.62，价格已崩离入场$0.0001352，真实性/可退出检查不过，gate VOID；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Max",
+    "time": "2026-12-30T19:18:25Z"
    },
    {
     "exp_id": "EXP-1129",
-    "symbol": "Terminus",
     "mint": "Hs2UqbwU8JH2dhrbsBX51m8jTT5xJLtGKN2HdZXGpxpo",
-    "time": "2026-12-30T19:30:08Z",
-    "reason": "gate VOID 2026-12-30T19:24:15Z £0: VOID: CHARTER第736条做多三档全停新开仓（long_stopped_art736，仓位£0，不生成可成交触发单；恢复做多须Ryan/Claude再决定）；快照2026-12-30T19:21:11Z现价$0.000206较入场$0.0002052 +0.39%未越止损$0.00016416、流动性$29,062.53≥$20,000、RugCheck score 1 dangers[]，真实性无否决项；chart veto: 复核时点m5 +53.69%/h1 +183%短时失控波动，m5买49/卖105卖盘占优，流动性$28,693未流失过半但结构不稳，结构否决（按现行规则图注只记录、reject非终局否决，本单VOID主因第736条） 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T19:24:15Z £0: VOID: CHARTER第736条做多三档全停新开仓（long_stopped_art736，仓位£0，不生成可成交触发单；恢复做多须Ryan/Claude再决定）；快照2026-12-30T19:21:11Z现价$0.000206较入场$0.0002052 +0.39%未越止损$0.00016416、流动性$29,062.53≥$20,000、RugCheck score 1 dangers[]，真实性无否决项；chart veto: 复核时点m5 +53.69%/h1 +183%短时失控波动，m5买49/卖105卖盘占优，流动性$28,693未流失过半但结构不稳，结构否决（按现行规则图注只记录、reject非终局否决，本单VOID主因第736条） 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Terminus",
+    "time": "2026-12-30T19:30:08Z"
    },
    {
     "exp_id": "EXP-1131",
-    "symbol": "P27",
     "mint": "B8e6gereA3j7dbwzdbGBavWtiXmT4Go5qxrEFjfXpump",
-    "time": "2026-12-30T20:11:11Z",
-    "reason": "gate VOID 2026-12-30T20:05:18Z £0: VOID art736 long stopped all bands, position GBP0 (liquidity_sizing long_stopped_art736); snapshot 2026-12-30T20:04:00Z price $0.01495=entry, not through stop $0.01196, liquidity $247,711.38>=$20,000, RugCheck 33 dangers[]; authenticity holders3594 top10 1.28% LP locked mint/freeze revoked sell_tax0%; chart pass record only; board positions1(EXP-1130) pending0 daily GBP0.00 2026-12-30 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T20:05:18Z £0: VOID art736 long stopped all bands, position GBP0 (liquidity_sizing long_stopped_art736); snapshot 2026-12-30T20:04:00Z price $0.01495=entry, not through stop $0.01196, liquidity $247,711.38>=$20,000, RugCheck 33 dangers[]; authenticity holders3594 top10 1.28% LP locked mint/freeze revoked sell_tax0%; chart pass record only; board positions1(EXP-1130) pending0 daily GBP0.00 2026-12-30 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T20:11:11Z"
    },
    {
     "exp_id": "EXP-1132",
-    "symbol": "P27",
     "mint": "B8e6gereA3j7dbwzdbGBavWtiXmT4Go5qxrEFjfXpump",
-    "time": "2026-12-30T20:16:40Z",
-    "reason": "gate VOID 2026-12-30T20:10:57Z £0: VOID art736 long stopped all bands, position GBP0 (liquidity_sizing long_stopped_art736); snapshot 2026-12-30T20:09:51Z price $0.01495 vs entry $0.01501 (-0.40%), not through stop $0.012008, liquidity $247,711.38>=$20,000, RugCheck 33 dangers[]; authenticity holders3749 top10 0.5% LP locked mint/freeze revoked sell_tax0%; chart pass record only; board positions1(EXP-1130) pending0 daily GBP0.00 2026-12-30 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T20:10:57Z £0: VOID art736 long stopped all bands, position GBP0 (liquidity_sizing long_stopped_art736); snapshot 2026-12-30T20:09:51Z price $0.01495 vs entry $0.01501 (-0.40%), not through stop $0.012008, liquidity $247,711.38>=$20,000, RugCheck 33 dangers[]; authenticity holders3749 top10 0.5% LP locked mint/freeze revoked sell_tax0%; chart pass record only; board positions1(EXP-1130) pending0 daily GBP0.00 2026-12-30 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-30T20:16:40Z"
    },
    {
     "exp_id": "EXP-1133",
-    "symbol": "RAT",
     "mint": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
-    "time": "2026-12-30T21:24:43Z",
-    "reason": "gate VOID 2026-12-30T21:16:27Z £0: VOID：第736条做多全停新开仓，草案position_gbp=0/qty=0，不生成可成交触发单（非金额上限/槽位/刹车否决）；真实性通过（RugCheck score 1、dangers []、holders 1847、top10 31.84%、卖税0%、LP锁定、mint/freeze已放弃），看图pass只记录；预取快照2026-12-30T21:13:45Z $0.0001032已越止损$0.00013256且偏离入场-37.7%，重拉DexScreener 2026-12-30T21:16:03Z主池$0.0001389/流动性$23,794.79（高于止损、较入场-16.2%），流动性过$20,000下限 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T21:16:27Z £0: VOID：第736条做多全停新开仓，草案position_gbp=0/qty=0，不生成可成交触发单（非金额上限/槽位/刹车否决）；真实性通过（RugCheck score 1、dangers []、holders 1847、top10 31.84%、卖税0%、LP锁定、mint/freeze已放弃），看图pass只记录；预取快照2026-12-30T21:13:45Z $0.0001032已越止损$0.00013256且偏离入场-37.7%，重拉DexScreener 2026-12-30T21:16:03Z主池$0.0001389/流动性$23,794.79（高于止损、较入场-16.2%），流动性过$20,000下限 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "RAT",
+    "time": "2026-12-30T21:24:43Z"
    },
    {
     "exp_id": "EXP-1134",
-    "symbol": "🔥",
     "mint": "J8u4uHUqg5hnWWCTkXCvtbDzdPptMdZtrz2hugZapump",
-    "time": "2026-12-30T21:30:14Z",
-    "reason": "gate VOID 2026-12-30T21:24:28Z £0: VOID：第736条做多全停新开仓，草案position_gbp=0/qty=0，不生成可成交触发单（非金额上限/槽位/刹车否决）；重拉DexScreener主池价$0.00007169已越止损$0.000072344、较入场$0.00009043偏离-20.7%，流动性$22,258.09过$20,000下限，RugCheck score 1 dangers[]、真实性通过、看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T21:24:28Z £0: VOID：第736条做多全停新开仓，草案position_gbp=0/qty=0，不生成可成交触发单（非金额上限/槽位/刹车否决）；重拉DexScreener主池价$0.00007169已越止损$0.000072344、较入场$0.00009043偏离-20.7%，流动性$22,258.09过$20,000下限，RugCheck score 1 dangers[]、真实性通过、看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "🔥",
+    "time": "2026-12-30T21:30:14Z"
    },
    {
     "exp_id": "EXP-1135",
-    "symbol": "SLOWLY",
     "mint": "8iz8ik9JxjqfCPeq9CQkVPsbZFAC8YEWoPYfkzCGpump",
-    "time": "2026-12-30T22:05:56Z",
-    "reason": "gate VOID 2026-12-30T22:00:03Z £0: VOID：第736条做多全停新开仓，草案position_gbp=0/qty=0，不生成可成交触发单（非金额上限/槽位/刹车否决）；预取快照2026-12-30T21:58:59Z价$0.0001474较入场$0.0001482偏离-0.54%、未越止损$0.00011856，流动性$23,945.88过$20,000下限，RugCheck score 1 dangers[]、真实性通过、看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T22:00:03Z £0: VOID：第736条做多全停新开仓，草案position_gbp=0/qty=0，不生成可成交触发单（非金额上限/槽位/刹车否决）；预取快照2026-12-30T21:58:59Z价$0.0001474较入场$0.0001482偏离-0.54%、未越止损$0.00011856，流动性$23,945.88过$20,000下限，RugCheck score 1 dangers[]、真实性通过、看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SLOWLY",
+    "time": "2026-12-30T22:05:56Z"
    },
    {
     "exp_id": "EXP-1137",
-    "symbol": "Max",
     "mint": "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump",
-    "time": "2026-12-30T22:16:14Z",
-    "reason": "gate VOID 2026-12-30T22:11:07Z £0: EXP-1137 long VOID: art736 longs stopped, position 0, no executable order; re-pull 2026-12-30T22:10:49Z price $0.0004701, liquidity $44839.49, RugCheck recheck 29 dangers[] (prefetch score 2001 noted), chart pass recorded only 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T22:11:07Z £0: EXP-1137 long VOID: art736 longs stopped, position 0, no executable order; re-pull 2026-12-30T22:10:49Z price $0.0004701, liquidity $44839.49, RugCheck recheck 29 dangers[] (prefetch score 2001 noted), chart pass recorded only 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "Max",
+    "time": "2026-12-30T22:16:14Z"
    },
    {
     "exp_id": "EXP-1138",
-    "symbol": "BMAX",
     "mint": "9wmeF2dgsJWAUUGbpc66Z6JHmFyCArWanvCtfDYpump",
-    "time": "2026-12-30T22:46:57Z",
-    "reason": "gate VOID 2026-12-30T22:41:43Z £0: 第736条做多全停新开仓，仓位£0，不生成可成交单；真实性通过（快照2026-12-30T22:40:32Z现价$0.0001255/流动性$22,644.03/RugCheck1 dangers[]，图注pass只记录），非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T22:41:43Z £0: 第736条做多全停新开仓，仓位£0，不生成可成交单；真实性通过（快照2026-12-30T22:40:32Z现价$0.0001255/流动性$22,644.03/RugCheck1 dangers[]，图注pass只记录），非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "BMAX",
+    "time": "2026-12-30T22:46:57Z"
    },
    {
     "exp_id": "EXP-1139",
-    "symbol": "POPEMAX",
     "mint": "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump",
-    "time": "2026-12-30T23:31:33Z",
-    "reason": "gate VOID 2026-12-30T23:23:55Z £0: 第736条做多全停新开仓，仓位£0；重拉$0.0004742/流动性$45,112.75/RugCheck1 dangers[]（快照23:21:07Z $0.000508/$46,705.84）；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T23:23:55Z £0: 第736条做多全停新开仓，仓位£0；重拉$0.0004742/流动性$45,112.75/RugCheck1 dangers[]（快照23:21:07Z $0.000508/$46,705.84）；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "POPEMAX",
+    "time": "2026-12-30T23:31:33Z"
    },
    {
     "exp_id": "EXP-1140",
-    "symbol": "DOOM",
     "mint": "DgwrBNS9NKTdgYXYUrE3Gftrr2mFQbqpMAzS5387pump",
-    "time": "2026-12-30T23:31:33Z",
-    "reason": "gate VOID 2026-12-30T23:23:55Z £0: 第736条做多全停新开仓，仓位£0；重拉$0.0001924/流动性$27,789.43/RugCheck1 dangers[]（快照23:21:00Z $0.0002042/$28,611.44）；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T23:23:55Z £0: 第736条做多全停新开仓，仓位£0；重拉$0.0001924/流动性$27,789.43/RugCheck1 dangers[]（快照23:21:00Z $0.0002042/$28,611.44）；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "DOOM",
+    "time": "2026-12-30T23:31:33Z"
    },
    {
     "exp_id": "EXP-1141",
-    "symbol": "CRYPTOK",
     "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump",
-    "time": "2026-12-30T23:31:33Z",
-    "reason": "gate VOID 2026-12-30T23:23:55Z £0: 第736条做多全停新开仓，仓位£0；重拉$0.0001395已越时间判定线$0.0001265/流动性$24,073.70/RugCheck1 dangers[]（快照23:21:02Z $0.0001523/$25,919.54）；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+    "reason": "gate VOID 2026-12-30T23:23:55Z £0: 第736条做多全停新开仓，仓位£0；重拉$0.0001395已越时间判定线$0.0001265/流动性$24,073.70/RugCheck1 dangers[]（快照23:21:02Z $0.0001523/$25,919.54）；图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "CRYPTOK",
+    "time": "2026-12-30T23:31:33Z"
+   },
+   {
+    "exp_id": "EXP-1142",
+    "mint": "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump",
+    "reason": "gate VOID 2026-12-31T00:15:46Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing --default返回long_stopped_art736、仓位£0/qty0，不生成可成交单；真实性通过、现价未越止损仅记录，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "MM",
+    "time": "2026-12-31T00:21:35Z"
+   },
+   {
+    "exp_id": "EXP-1143",
+    "mint": "DjR2wcJTjQAvyvBvMN6rniQBa2J1po3UtafQgahJpump",
+    "reason": "gate VOID 2026-12-31T00:45:59Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing --default返回long_stopped_art736、仓位£0/qty0，不生成可成交单；真实性通过、现价未越止损仅记录，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SAC",
+    "time": "2026-12-31T00:51:57Z"
+   },
+   {
+    "exp_id": "EXP-1144",
+    "mint": "ELNUb3cz37Vz3ttsqZQ72egtgDaJbTLiJUpCZWhpump",
+    "reason": "gate VOID 2026-12-31T01:31:39Z £0: CHARTER第736条做多三档全停新开仓，liquidity_sizing --default返回long_stopped_art736、仓位£0/qty0，不生成可成交单；真实性通过、现价未越止损仅记录，恢复做多须Ryan/Claude再决定 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T01:40:37Z"
+   },
+   {
+    "exp_id": "EXP-1145",
+    "mint": "DudsB449NNsvEPQ67eEVzBh8KKcMiK8AM3j9mscQpump",
+    "reason": "gate VOID 2026-12-31T02:39:23Z £0: 第736条做多三档全停新开仓，仓位£0不生成可成交单；快照02:36:19Z $0.1846/流动性$891,867.89/RugCheck54 dangers[]，未越止损$0.14752，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T02:49:27Z"
+   },
+   {
+    "exp_id": "EXP-1146",
+    "mint": "ELNUb3cz37Vz3ttsqZQ72egtgDaJbTLiJUpCZWhpump",
+    "reason": "gate VOID 2026-12-31T02:39:23Z £0: 第736条做多三档全停新开仓，仓位£0不生成可成交单；快照02:36:16Z $0.04537/流动性$441,587.37/RugCheck2901 dangers[]，未越止损$0.036472，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T02:49:27Z"
+   },
+   {
+    "exp_id": "EXP-1147",
+    "mint": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
+    "reason": "gate VOID 2026-12-31T02:39:23Z £0: chart veto: 复核2026-12-31T02:34Z m5=-0.28% h1=-95.2%：1小时内跌逾九成远超腰斩，h1成交量$615k后m5量仅$171枯竭，结构崩塌否决（只记录不阻塞），已追加decisions.jsonl 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "USFF",
+    "time": "2026-12-31T02:49:27Z"
+   },
+   {
+    "exp_id": "EXP-1148",
+    "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
+    "reason": "gate VOID 2026-12-31T02:39:23Z £0: 第736条做多三档全停新开仓，仓位£0不生成可成交单；快照$0.000308较入场偏离>5%已重拉DexScreener 02:39Z $0.0003008/流动性$39,191.40，未越止损$0.00020368，RugCheck1 dangers[]，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "LUDLOW",
+    "time": "2026-12-31T02:49:27Z"
+   },
+   {
+    "exp_id": "EXP-1149",
+    "mint": "9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump",
+    "reason": "gate VOID 2026-12-31T02:39:23Z £0: 第736条做多三档全停新开仓，仓位£0不生成可成交单；快照02:36:00Z $0.0001144/流动性$23,060.96/RugCheck1 dangers[]，未越止损$0.00009152，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "ELON",
+    "time": "2026-12-31T02:49:27Z"
+   },
+   {
+    "exp_id": "EXP-1150",
+    "mint": "WNftggSSoaeYkpA3E3yiGL8qJLYGSD7RzKWhd8kpump",
+    "reason": "gate VOID 2026-12-31T02:39:23Z £0: 第736条做多三档全停新开仓，仓位£0不生成可成交单；快照02:37:00Z $0.0001094/流动性$20,871.27/RugCheck1 dangers[]，未越止损$0.00008728，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "BFCAM",
+    "time": "2026-12-31T02:49:27Z"
+   },
+   {
+    "exp_id": "EXP-1151",
+    "mint": "DudsB449NNsvEPQ67eEVzBh8KKcMiK8AM3j9mscQpump",
+    "reason": "gate VOID 2026-12-31T02:49:11Z £0: 第736条做多三档全停新开仓，仓位£0不生成可成交单；快照$0.1852/流动性$893112.74/RugCheck dangers[]，未越止损，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T02:55:03Z"
+   },
+   {
+    "exp_id": "EXP-1152",
+    "mint": "7Ht3iEvZk3CJ8YNMkj72M9nRe3NT7ddpxjbPQC42pump",
+    "reason": "gate VOID 2026-12-31T02:49:11Z £0: chart veto: h1 -60.9%腰斩（m5 +18.19%/h1 -60.9%，复核2026-12-31T02:44:55Z），虽m5买101/卖27反弹仍属短时失控波动，结构否决；另第736条做多全停、仓位£0 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "ALON",
+    "time": "2026-12-31T02:55:03Z"
+   },
+   {
+    "exp_id": "EXP-1153",
+    "mint": "JBUtHrawxDZmXPfpxpuimmboCYX5B8XwstNSrhwEpump",
+    "reason": "gate VOID 2026-12-31T03:17:14Z £0: CHARTER第736条做多三档全停新开仓（2026-12-27 Ryan批准Claude决定），草案position_gbp=0/qty=0/risk=0，为VOID草案不生成可成交单；快照2026-12-31T03:15:38Z价$0.0001096较入场$0.00009522偏离+15.1%且已越入场×1.10作废线$0.000104742，流动性$21,667.76≥$20,000，RugCheck score 1 dangers[]，未越止损$0.000076176；看图pass只记录。恢复做多须Ryan/Claude再决定。模拟盘。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "LUDLOW",
+    "time": "2026-12-31T03:28:37Z"
+   },
+   {
+    "exp_id": "EXP-1154",
+    "mint": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
+    "reason": "gate VOID 2026-12-31T03:58:07Z £0: 第736条做多三档全停新开仓，position_gbp=0，不生成可成交单；真实性通过、未越止损只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "YUTO",
+    "time": "2026-12-31T04:03:55Z"
+   },
+   {
+    "exp_id": "EXP-1155",
+    "mint": "7N1PUQibaywhj6TPNr2n1TzVuqHBJL19eTaT3MrPpump",
+    "reason": "gate VOID 2026-12-31T05:06:13Z £0: 第736条做多三档全停新开仓，position_gbp=0，不生成可成交单；真实性通过、未越止损只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "GRASS",
+    "time": "2026-12-31T05:12:27Z"
+   },
+   {
+    "exp_id": "EXP-1156",
+    "mint": "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump",
+    "reason": "gate VOID 2026-12-31T06:20:47Z £0: 第736条做多三档全停新开仓，position_gbp=0，不生成可成交单；真实性通过、未越止损只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "CLAUDE",
+    "time": "2026-12-31T06:27:22Z"
+   },
+   {
+    "exp_id": "EXP-1157",
+    "mint": "12G1TULFiDwmG76Z9iJ2RHr4njYAUAS7oWgqzo83pump",
+    "reason": "gate VOID 2026-12-31T07:00:32Z £0: VOID: CHARTER art.736 long new entries stopped all bands, position_gbp=0, no executable order; snapshot 2026-12-31T06:59:16Z price $0.3713 vs entry $0.3711 (+0.05%, not past stop $0.29688), liquidity $1,263,029.25>=$20,000, RugCheck 12701 dangers[]; authenticity pass (holders 1952, top10 5.54%, sell_tax 0%, mint/freeze revoked, LP locked); chart pass record only; board total equity £1,091.66, sleeve £160.19, daily realised £0.00 (2026-12-31), positions 0, pending 0 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T07:07:43Z"
+   },
+   {
+    "exp_id": "EXP-1158",
+    "mint": "12G1TULFiDwmG76Z9iJ2RHr4njYAUAS7oWgqzo83pump",
+    "reason": "gate VOID 2026-12-31T07:07:26Z £0: 第736条做多全停新开仓，position_gbp=0、qty=0，不生成可成交单；真实性通过、未越止损只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T07:13:52Z"
+   },
+   {
+    "exp_id": "EXP-1159",
+    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "reason": "gate VOID 2026-12-31T07:37:02Z £0: 现价已跌破草案作废线不追: 重拉2026-12-31T07:37:02Z DexScreener主池$0.0001472, 较入场$0.0001764 -16.5%, 低于入场x0.90=$0.00015876; 流动性$25100.20>=20000, RugCheck1 dangers[], 真实性通过; 仓位£5.46探针档定仓无误 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SIR",
+    "time": "2026-12-31T07:48:10Z"
+   },
+   {
+    "exp_id": "EXP-1161",
+    "mint": "m7ovyDYe5zMMYqmDn3ouLAg9GpQ2MoBfQWc5Zatpump",
+    "reason": "gate VOID 2026-12-31T07:59:25Z £0: EXP-1161 第736条做多全停新开仓，position_gbp=0、qty=0，不生成可成交单；真实性通过、未越止损只记录。快照 2026-12-31T07:57:51Z 现价 $0.3774（较入场 $0.3773 +0.03%，未越止损 $0.30184、未越入场×1.10=$0.41503）、流动性 $1,274,223.78≥$20,000、RugCheck dangers []（快照score 12701、复核score 53，均无danger），真实性通过（holders 1954、top10 9.08%、sell_tax 0%、mint/freeze revoked、LP locked）；看图 pass 只记录。board：总权益£1,091.66、实验仓£160.19、当日已实现£0.00（2026-12-31）、持仓0、待触发0、阶梯0.75%、试跑5/5、跑路0；无刹车/上限/槽位否决。模拟盘，绝不下真实订单。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T08:12:40Z"
+   },
+   {
+    "exp_id": "EXP-1160",
+    "reason": "孤儿草案作废 £0: 起草 2026-12-31T07:46:29Z，无 gate/book 行，信号窗过期且 board 无任何终态记录，补丁496 sync 自动代记（第85条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SIR",
+    "time": "2026-12-31T08:12:41Z"
+   },
+   {
+    "exp_id": "EXP-1162",
+    "mint": "m7ovyDYe5zMMYqmDn3ouLAg9GpQ2MoBfQWc5Zatpump",
+    "reason": "gate VOID 2026-12-31T08:12:13Z £0: 第736条做多全停新开仓，position_gbp=0、qty=0，不生成可成交单；快照2026-12-31T08:08:35Z现价$0.3781较入场$0.3778 +0.08%未越止损$0.30224、流动性$1,273,102.59≥$20,000、RugCheck dangers[]真实性通过，看图pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "P27",
+    "time": "2026-12-31T08:21:28Z"
+   },
+   {
+    "exp_id": "EXP-1163",
+    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "reason": "gate VOID 2026-12-31T08:21:03Z £0: 第736条做多全停新开仓，position_gbp=0、qty=0，不生成可成交单；快照2026-12-31T08:19:31Z现价$0.0002629较入场$0.0002672 -1.61%未越止损$0.00021376、流动性$33,529.65≥$20,000、RugCheck score 1 dangers[]真实性通过（holders 42190、top10 <37.2%、sell_tax 0%、mint/freeze revoked、LP locked），看图pass只记录。board：总权益£1,091.66、实验仓£160.19、当日已实现£0.00（2026-12-31）、持仓0、待触发0、阶梯0.75%、试跑5/5、跑路0；无刹车/上限/槽位否决。模拟盘，绝不下真实订单。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SIR",
+    "time": "2026-12-31T08:39:23Z"
+   },
+   {
+    "exp_id": "EXP-1164",
+    "mint": "3C8UW8bKui6pvow7k62e1BDVeSmTPpq39nue5okvpump",
+    "reason": "gate VOID 2026-12-31T08:39:07Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；快照2026-12-31T08:37:21Z现价$0.00005768=入场未越止损$0.000046144、流动性$20,050.11≥$20,000、RugCheck score 1 dangers[]真实性通过（holders 538、top10 37.51%、sell_tax 0%、mint/freeze revoked、LP locked），看图pass只记录。board：总权益£1,091.66、实验仓£160.19、当日已实现£0.00（2026-12-31）、持仓0、待触发0、阶梯0.75%、试跑5/5、跑路0；无刹车/上限/槽位否决。模拟盘，绝不下真实订单。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "BERTCOIN",
+    "time": "2026-12-31T08:50:55Z"
+   },
+   {
+    "exp_id": "EXP-1165",
+    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "reason": "gate VOID 2026-12-31T08:50:40Z £0: 第736条做多全停（2026-12-27 Ryan批准、12-30维持），liquidity_sizing --default返回long_stopped_art736、仓位£0，不生成可成交单；真实性通过只记录（快照2026-12-31T08:48:36Z价$0.0003687较入场+4.45%未越止损、流动性$40,220.30、RugCheck score 1 dangers[]，图注pass只记录），非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。",
+    "symbol": "SIR",
+    "time": "2026-12-31T08:56:36Z"
+   },
+   {
+    "exp_id": "EXP-1166",
+    "symbol": "P27",
+    "mint": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
+    "time": "2026-12-31T09:37:00Z",
+    "reason": "gate VOID 2026-12-31T09:31:50Z £0: chart veto: 复核2026-12-31 09:28 UTC主池：m5 -98.8%、h1 -98.79%、h24 -97.5%，价格短时失控崩塌（m5买436/卖44、h1买6139/卖475，流动性约$178,993），结构否决，已记decisions.jsonl；EXP-1166 P27 long VOID：第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；快照2026-12-31T09:30:06Z现价$0.007372较入场$0.007379 -0.09%未越止损$0.0059032、流动性$178,777.06≥$20,000、RugCheck score 1 dangers[]（复核score 50、holders 6147、top10 1.41%、sell_tax 0%、LP locked、mint/freeze revoked，真实性通过只记录）；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1167",
+    "symbol": "SIR",
+    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "time": "2026-12-31T09:43:03Z",
+    "reason": "gate VOID 2026-12-31T09:36:50Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；快照2026-12-31T09:36:03Z现价$0.0004538较入场$0.000458 -0.92%未越止损$0.0003664、流动性$44,721.76≥$20,000、RugCheck score 1 dangers[]（复核holders 62363、top10 32.92%、sell_tax 0%、LP locked、mint/freeze revoked，真实性通过只记录，图注pass只记录）；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1168",
+    "symbol": "DOR",
+    "mint": "CYGhxKV82rjECPK4xqhGbmXypZQJCQ1jgGWV9x4pump",
+    "time": "2026-12-31T10:09:52Z",
+    "reason": "gate VOID 2026-12-31T09:59:58Z £0: EXP-1168 long VOID art736 long stopped, position 0; snapshot 09:58:16Z $0.0009383 liq $62197.68 RugCheck dangers[] not crossed stop 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1169",
+    "symbol": "P27",
+    "mint": "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump",
+    "time": "2026-12-31T10:09:52Z",
+    "reason": "gate VOID 2026-12-31T09:59:58Z £0: EXP-1169 long VOID art736 long stopped, position 0; snapshot 09:58:16Z $0.8601 liq $1913658.84 RugCheck dangers[] not crossed stop 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1170",
+    "symbol": "P27",
+    "mint": "vXjdqTSv5SbBsuohHrUvwqMsLqTof7X3gBBzab2pump",
+    "time": "2026-12-31T10:16:31Z",
+    "reason": "gate VOID 2026-12-31T10:07:46Z £0: EXP-1170 long VOID art736 long stopped, position 0; snapshot $0.02759 liq $342252.22 RugCheck2801 dangers[] not beyond stop 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1171",
+    "symbol": "P27",
+    "mint": "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump",
+    "time": "2026-12-31T10:16:31Z",
+    "reason": "gate VOID 2026-12-31T10:07:46Z £0: EXP-1171 long VOID art736 long stopped, position 0; snapshot $0.8601 liq $1913658.84 RugCheck12801 dangers[] not beyond stop 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1172",
+    "symbol": "DOR",
+    "mint": "CYGhxKV82rjECPK4xqhGbmXypZQJCQ1jgGWV9x4pump",
+    "time": "2026-12-31T10:16:31Z",
+    "reason": "gate VOID 2026-12-31T10:07:46Z £0: EXP-1172 long VOID art736 long stopped, position 0; snapshot $0.0009373 liq $62161.86 RugCheck2901 dangers[] not beyond stop 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1173",
+    "symbol": "SIR",
+    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "time": "2026-12-31T10:16:31Z",
+    "reason": "watch VOID_DETERMINED 2026-12-31T10:12:08Z £0: watch VOID_DETERMINED: SIR (EXP-1173) intrabar bar touch (bar high $0.0006793402402760504, bar low $0.0005506651268355873, bar close $0.000663216660340762) crossed stop $0.00066228; post-booking snapshot $0.0006451 itself did not cross (condition above_stop, direction short, entry $0.0005519, stop $0.00066228, liquidity $53860.25); executor to book void (decisions void row + board verdicts.voided + remove pending_orders) 执行员记账期限（判定后2分钟保底，补丁619）逾期未落，补丁500/599/619 sync 自动销账（第89/187/207条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1174",
+    "symbol": "Katniss",
+    "mint": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
+    "time": "2026-12-31T10:26:23Z",
+    "reason": "gate VOID 2026-12-31T10:16:16Z £0: EXP-1174 long VOID: 第736条做多全停新开仓，position_gbp=0、qty=0，不生成可成交单；预取快照2026-12-31T10:14:22Z现价$0.0001186较入场$0.00009866偏离+20.2%>5%故重拉：2026-12-31T10:16:00Z DexScreener现价$0.0001058（较入场+7.24%、未越止损$0.000078928）、流动性$20,649.20≥$20,000、RugCheck score 1 dangers[]（holders 1706、top10 33.65%、sell_tax 0%、LP locked、mint/freeze revoked，真实性通过只记录，图注pass只记录）；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1175",
+    "symbol": "P27",
+    "mint": "vXjdqTSv5SbBsuohHrUvwqMsLqTof7X3gBBzab2pump",
+    "time": "2026-12-31T10:26:23Z",
+    "reason": "gate VOID 2026-12-31T10:16:16Z £0: EXP-1175 long VOID: 第736条做多全停新开仓，position_gbp=0、qty=0，不生成可成交单；预取快照2026-12-31T10:14:22Z现价$0.02787、重拉2026-12-31T10:16:02Z现价$0.02792较入场$0.02783 +0.32%未越止损$0.022264、流动性$344,432.81≥$20,000、RugCheck score 2801 dangers[]（holders 1951、top10 4.99%、sell_tax 0%、LP locked、mint/freeze revoked，真实性通过只记录，图注pass只记录）；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1176",
+    "symbol": "SIR",
+    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "time": "2026-12-31T11:00:32Z",
+    "reason": "gate VOID 2026-12-31T10:53:01Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；预取快照2026-12-31T10:50:49Z现价$0.0003926较入场$0.0003968偏离-1.06%未越止损$0.00031744、流动性$42,023.33≥$20,000、RugCheck score 1 dangers[]真实性通过只记录，图注pass只记录；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1177",
+    "symbol": "VIRUS",
+    "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+    "time": "2026-12-31T11:41:10Z",
+    "reason": "gate VOID 2026-12-31T11:34:59Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；预取快照2026-12-31T11:33:37Z现价$0.0001277较入场$0.0001334偏离-4.27%未越止损$0.00010672、流动性$23,135.73≥$20,000、RugCheck score 1 dangers[]真实性通过只记录，图注pass只记录；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1178",
+    "symbol": "SAM",
+    "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+    "time": "2026-12-31T13:37:16Z",
+    "reason": "gate VOID 2026-12-31T13:21:26Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1179",
+    "symbol": "GABL",
+    "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+    "time": "2026-12-31T13:37:16Z",
+    "reason": "gate VOID 2026-12-31T13:21:26Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；非金额上限/槽位/刹车否决 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1180",
+    "symbol": "LUL",
+    "mint": "FmqoHuKuER7Yqa1LoSHzqQvjQMeyenGJymhyZjvUpump",
+    "time": "2026-12-31T13:42:09Z",
+    "reason": "gate VOID 2026-12-31T13:37:01Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），position_gbp=0、qty=0，不生成可成交单；非金额上限/槽位/刹车否决；快照2026-12-31T13:34:37Z现价$0.0001113较入场$0.00009897偏离+12.46%故重拉DexScreener 13:36:46Z现价$0.00008546未越止损$0.000079176、流动性$18,900.58已跌破$20,000可退出下限、RugCheck score 1 dangers[]真实性通过只记录，图注pass只记录 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1182",
+    "symbol": "Snape",
+    "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+    "time": "2026-12-31T15:10:27Z",
+    "reason": "gate VOID 2026-12-31T15:04:27Z £0: VOID：第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），liquidity_sizing返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车/kill-switch否决。快照2026-12-31T15:03:21Z现价$0.0006943（较入场$0.0007133 -2.66%、未越止损$0.00057064）、流动性$63,504.71≥$20,000、RugCheck score1 dangers=[]，复核真实性过（holders7134/top10 24.18%/卖税0%/LP锁定/mint-freeze已放弃）；chart pass只记录。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1183",
+    "symbol": "$LEANBOY",
+    "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+    "time": "2026-12-31T15:40:20Z",
+    "reason": "gate VOID 2026-12-31T15:34:40Z £0: VOID：第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持），liquidity_sizing返回long_stopped_art736、仓位£0，不生成可成交触发单；非金额上限/槽位/刹车/kill-switch否决。快照2026-12-31T15:31:33Z现价$0.0001588（较入场$0.0001602 -0.87%、未越止损$0.00012816）、流动性$26,662.23≥$20,000、RugCheck score 1 dangers[]；真实性记录通过（holders 2401、top10 30.72%、卖税0%、LP锁定、mint/freeze放弃）。看图pass只记录。board：总权益£1,091.04（本金£1,000+已实现£91.04）、实验仓£159.57、持仓0待触发0、当日已实现-£0.62（2026-12-31，刹车作废只记录）、试跑5/5。模拟盘绝不下真实订单。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1184",
+    "symbol": "Snape",
+    "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+    "time": "2026-12-31T17:00:31Z",
+    "reason": "gate VOID 2026-12-31T16:49:57Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持）：liquidity_sizing --default返回long_stopped_art736、position_gbp=0/qty=0，不生成可成交触发单；真实性与现价核对通过（快照2026-12-31T16:48:18Z价$0.001026较入场$0.00101 +1.58%、未越止损$0.000808，流动性$76,412.74≥$20,000，RugCheck score 1、dangers[]；holders 7569、前十24.11%、卖税0%、LP锁定、权限已放弃），看图pass只记录。非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定。模拟盘。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
+   },
+   {
+    "exp_id": "EXP-1185",
+    "symbol": "2027",
+    "mint": "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump",
+    "time": "2026-12-31T17:13:55Z",
+    "reason": "gate VOID 2026-12-31T17:00:17Z £0: 第736条做多全停新开仓（2026-12-27 Ryan批准、12-30维持）：liquidity_sizing --default返回long_stopped_art736、position_gbp=0/qty=0，不生成可成交触发单；快照2026-12-31T16:57:34Z价$0.0001072较入场$0.000125偏离-14.2%、仍高于止损$0.0001，流动性$21,196.41≥$20,000，RugCheck score 1、dangers[]，真实性记录通过（holders 778、前十30.44%、卖税0%、LP锁定、权限已放弃），看图pass只记录。非金额上限/槽位/刹车否决，恢复做多须Ryan/Claude再决定。模拟盘。 执行员同步期限逾期未落，补丁495 sync 自动代记（第55/84条），执行员勿重复。模拟盘，无真实订单。"
    }
   ]
  },

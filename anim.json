@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2027-01-01 22:15:01",
+ "asof": "2027-01-01 22:30:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -13,12 +13,12 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/intraday3_20270101/REPORT.md 22:13",
-   "src": "research-work/intraday3_20270101/REPORT.md",
-   "src_short": "REPORT.md",
-   "ts": "2027-01-01 22:13",
+   "status": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/weekend_crypto_20270101/backtest.py 22:28",
+   "src": "research-work/weekend_crypto_20270101/backtest.py",
+   "src_short": "backtest.py",
+   "ts": "2027-01-01 22:28",
    "age_label": "1分钟前",
-   "detail": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/intraday3_20270101/REPORT.md 22:13"
+   "detail": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/weekend_crypto_20270101/backtest.py 22:28"
   },
   {
    "name": "审核员",
@@ -37,7 +37,7 @@
    "src": "status/状态_20270101.md",
    "src_short": "状态_20270101.md",
    "ts": "2027-01-01 21:54",
-   "age_label": "20分钟前",
+   "age_label": "35分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 6,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "22:14"
+   "state_mtime": "22:29"
   },
   {
    "id": "noise_qqq_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2027-01-01 22:15:01",
+  "last": "2027-01-01 22:30:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,

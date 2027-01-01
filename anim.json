@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2027-01-01 21:45:01",
+ "asof": "2027-01-01 22:00:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -13,12 +13,12 @@
   {
    "name": "策略研究员",
    "state": "on_duty",
-   "status": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/intraday3_20270101/fetch_adj.py 21:43",
-   "src": "research-work/intraday3_20270101/fetch_adj.py",
-   "src_short": "fetch_adj.py",
-   "ts": "2027-01-01 21:43",
+   "status": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/weekend_crypto_20270101/data/SOLUSD_1Hour.json 21:59",
+   "src": "research-work/weekend_crypto_20270101/data/SOLUSD_1Hour.json",
+   "src_short": "SOLUSD_1Hour.json",
+   "ts": "2027-01-01 21:59",
    "age_label": "刚刚",
-   "detail": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/intraday3_20270101/fetch_adj.py 21:43"
+   "detail": "预登记追加修订 1：ovn_open_exit_20261231 影子记账；最近写入 research-work/weekend_crypto_20270101/data/SOLUSD_1Hour.json 21:59"
   },
   {
    "name": "审核员",
@@ -27,7 +27,7 @@
    "src": "rulings/opt_ibs_rule13_20261231-review.md",
    "src_short": "opt_ibs_rule13_20261231-review.md",
    "ts": "2026-12-31 22:45",
-   "age_label": "22小时前",
+   "age_label": "23小时前",
    "detail": "最近裁定 12-31 22:45：复核：opt_ibs_pilot 第 13 条触发（2026-12-31）"
   },
   {
@@ -36,8 +36,8 @@
    "status": "无状态文件",
    "src": "status/状态_20270101.md",
    "src_short": "状态_20270101.md",
-   "ts": "2027-01-01 10:17",
-   "age_label": "11小时前",
+   "ts": "2027-01-01 21:54",
+   "age_label": "5分钟前",
    "detail": "无状态文件"
   }
  ],
@@ -50,7 +50,7 @@
    "go_live_file": true,
    "open": 2,
    "risk": "1%E=$10",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "crypto_tsmom",
@@ -70,7 +70,7 @@
    "go_live_file": true,
    "open": 6,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "ovn_up_pilot",
@@ -80,7 +80,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.5%E=$5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "noise_qqq_pilot",
@@ -90,7 +90,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "opt_ibs_pilot",
@@ -100,7 +100,7 @@
    "go_live_file": true,
    "open": 0,
    "risk": "最大亏损≤$25",
-   "state_mtime": "21:44"
+   "state_mtime": "21:59"
   },
   {
    "id": "alt_tsmom_pilot",
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2027-01-01 21:45:01",
+  "last": "2027-01-01 22:00:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,

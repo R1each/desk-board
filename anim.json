@@ -1,6 +1,6 @@
 {
  "schema": "new-team-v1",
- "asof": "2027-01-02 02:07:01",
+ "asof": "2027-01-02 03:07:01",
  "tz": "Europe/London",
  "market": "新交易团队 · Alpaca 模拟盘 · 0 DRY / 7 LIVE · 策略持仓 11",
  "paper": true,
@@ -27,7 +27,7 @@
    "src": "rulings/ovn_open_exit_20261231_amend1-review.md",
    "src_short": "ovn_open_exit_20261231_amend1-review.md",
    "ts": "2027-01-01 22:52",
-   "age_label": "3小时前",
+   "age_label": "4小时前",
    "detail": "最近裁定 01-01 22:52：审核：ovn_open_exit_20261231_amend1（影子记账修订）"
   },
   {
@@ -37,7 +37,7 @@
    "src": "status/状态_20270102.md",
    "src_short": "状态_20270102.md",
    "ts": "2027-01-02 00:48",
-   "age_label": "1小时前",
+   "age_label": "2小时前",
    "detail": "无状态文件"
   }
  ],
@@ -60,7 +60,7 @@
    "go_live_file": true,
    "open": 2,
    "risk": "1%E=$10",
-   "state_mtime": "02:05"
+   "state_mtime": "03:05"
   },
   {
    "id": "ovn_down_pilot",
@@ -110,7 +110,7 @@
    "go_live_file": true,
    "open": 1,
    "risk": "0.25%E=$2.5",
-   "state_mtime": "02:06"
+   "state_mtime": "03:06"
   }
  ],
  "totals": {
@@ -123,7 +123,7 @@
   "risk_cap": 300.0
  },
  "heartbeat": {
-  "last": "2027-01-02 02:07:01",
+  "last": "2027-01-02 03:07:01",
   "age_sec": 0,
   "ok": true,
   "gaps_today": 0,
